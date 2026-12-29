@@ -1,0 +1,521 @@
+[
+ {
+  "nombre": "Blinded",
+  "texto": "While you have the Blinded condition, you experience the following effects. Can’t See. You can’t see and automatically fail any ability check that requires sight. Attacks Affected. Attack rolls against you have Advantage, and your attack rolls have Disadvantage.",
+  "efectos": [
+   {
+    "etiqueta": "Can’t See",
+    "texto": "You can’t see and automatically fail any ability check that requires sight."
+   },
+   {
+    "etiqueta": "Attacks Affected",
+    "texto": "Attack rolls against you have Advantage, and your attack rolls have Disadvantage."
+   }
+  ],
+  "ataques_contra_ventaja": true,
+  "ataques_contra_desventaja": false,
+  "mis_ataques_ventaja": false,
+  "velocidad_cero": false,
+  "incapacitado": false,
+  "critico_a_cinco_pies": false,
+  "sin_concentracion": false,
+  "no_puede_actuar": false,
+  "mis_ataques_desventaja": true,
+  "mis_ataques_desventaja_si": null,
+  "contra_mi_depende_distancia": false,
+  "penaliza_d20_por_nivel": 0,
+  "reduce_velocidad_por_nivel": 0,
+  "acumulable": false,
+  "falla_salvaciones": []
+ },
+ {
+  "nombre": "Charmed",
+  "texto": "While you have the Charmed condition, you experience the following effects. Can’t Harm the Charmer. You can’t attack the charmer or target the charmer with damaging abilities or magical effects. Social Advantage. The charmer has Advantage on any ability check to interact with you socially.",
+  "efectos": [
+   {
+    "etiqueta": "Can’t Harm the Charmer",
+    "texto": "You can’t attack the charmer or target the charmer with damaging abilities or magical effects."
+   },
+   {
+    "etiqueta": "Social Advantage",
+    "texto": "The charmer has Advantage on any ability check to interact with you socially."
+   }
+  ],
+  "ataques_contra_ventaja": false,
+  "ataques_contra_desventaja": false,
+  "mis_ataques_ventaja": false,
+  "velocidad_cero": false,
+  "incapacitado": false,
+  "critico_a_cinco_pies": false,
+  "sin_concentracion": false,
+  "no_puede_actuar": false,
+  "mis_ataques_desventaja": false,
+  "mis_ataques_desventaja_si": null,
+  "contra_mi_depende_distancia": false,
+  "penaliza_d20_por_nivel": 0,
+  "reduce_velocidad_por_nivel": 0,
+  "acumulable": false,
+  "falla_salvaciones": []
+ },
+ {
+  "nombre": "Deafened",
+  "texto": "While you have the Deafened condition, you experience the following effect. Can’t Hear. You can’t hear and automatically fail any ability check that requires hearing.",
+  "efectos": [
+   {
+    "etiqueta": "Can’t Hear",
+    "texto": "You can’t hear and automatically fail any ability check that requires hearing."
+   }
+  ],
+  "ataques_contra_ventaja": false,
+  "ataques_contra_desventaja": false,
+  "mis_ataques_ventaja": false,
+  "velocidad_cero": false,
+  "incapacitado": false,
+  "critico_a_cinco_pies": false,
+  "sin_concentracion": false,
+  "no_puede_actuar": false,
+  "mis_ataques_desventaja": false,
+  "mis_ataques_desventaja_si": null,
+  "contra_mi_depende_distancia": false,
+  "penaliza_d20_por_nivel": 0,
+  "reduce_velocidad_por_nivel": 0,
+  "acumulable": false,
+  "falla_salvaciones": []
+ },
+ {
+  "nombre": "Exhaustion",
+  "texto": "While you have the Exhaustion condition, you experience the following effects. Exhaustion Levels. This condition is cumulative. Each time you receive it, you gain 1 Exhaustion level. You die if your Exhaustion level is 6. D20 Tests Affected. When you make a D20 Test, the roll is reduced by 2 times your Exhaustion level. Speed Reduced. Your Speed is reduced by a number of feet equal to 5 times your Exhaustion level. Removing Exhaustion Levels. Finishing a Long Rest removes 1 of your Exhaustion levels. When your Exhaustion level reaches 0, the condition ends.",
+  "efectos": [
+   {
+    "etiqueta": "Exhaustion Levels",
+    "texto": "This condition is cumulative. Each time you receive it, you gain 1 Exhaustion level. You die if your Exhaustion level is 6."
+   },
+   {
+    "etiqueta": "D20 Tests Affected",
+    "texto": "When you make a D20 Test, the roll is reduced by 2 times your Exhaustion level."
+   },
+   {
+    "etiqueta": "Speed Reduced",
+    "texto": "Your Speed is reduced by a number of feet equal to 5 times your Exhaustion level."
+   },
+   {
+    "etiqueta": "Removing Exhaustion Levels",
+    "texto": "Finishing a Long Rest removes 1 of your Exhaustion levels. When your Exhaustion level reaches 0, the condition ends."
+   }
+  ],
+  "ataques_contra_ventaja": false,
+  "ataques_contra_desventaja": false,
+  "mis_ataques_ventaja": false,
+  "velocidad_cero": false,
+  "incapacitado": false,
+  "critico_a_cinco_pies": false,
+  "sin_concentracion": false,
+  "no_puede_actuar": false,
+  "mis_ataques_desventaja": false,
+  "mis_ataques_desventaja_si": null,
+  "contra_mi_depende_distancia": false,
+  "penaliza_d20_por_nivel": 2,
+  "reduce_velocidad_por_nivel": 5,
+  "acumulable": true,
+  "falla_salvaciones": []
+ },
+ {
+  "nombre": "Frightened",
+  "texto": "While you have the Frightened condition, you experience the following effects. Ability Checks and Attacks Affected. You have Disadvantage on ability checks and attack rolls while the source of fear is within line of sight. Can’t Approach. You can’t willingly move closer to the source of fear.",
+  "efectos": [
+   {
+    "etiqueta": "Ability Checks and Attacks Affected",
+    "texto": "You have Disadvantage on ability checks and attack rolls while the source of fear is within line of sight."
+   },
+   {
+    "etiqueta": "Can’t Approach",
+    "texto": "You can’t willingly move closer to the source of fear."
+   }
+  ],
+  "ataques_contra_ventaja": false,
+  "ataques_contra_desventaja": false,
+  "mis_ataques_ventaja": false,
+  "velocidad_cero": false,
+  "incapacitado": false,
+  "critico_a_cinco_pies": false,
+  "sin_concentracion": false,
+  "no_puede_actuar": false,
+  "mis_ataques_desventaja": false,
+  "mis_ataques_desventaja_si": "You have Disadvantage on ability checks and attack rolls while the source of fear is within line of sight.",
+  "contra_mi_depende_distancia": false,
+  "penaliza_d20_por_nivel": 0,
+  "reduce_velocidad_por_nivel": 0,
+  "acumulable": false,
+  "falla_salvaciones": []
+ },
+ {
+  "nombre": "Grappled",
+  "texto": "While you have the Grappled condition, you experience the following effects. Speed 0. Your Speed is 0 and can’t increase. Attacks Affected. You have Disadvantage on attack rolls against any target other than the grappler. Movable. The grappler can drag or carry you when it moves, but every foot of movement costs it 1 extra foot unless you are Tiny or two or more sizes smaller than it.",
+  "efectos": [
+   {
+    "etiqueta": "Speed 0",
+    "texto": "Your Speed is 0 and can’t increase."
+   },
+   {
+    "etiqueta": "Attacks Affected",
+    "texto": "You have Disadvantage on attack rolls against any target other than the grappler."
+   },
+   {
+    "etiqueta": "Movable",
+    "texto": "The grappler can drag or carry you when it moves, but every foot of movement costs it 1 extra foot unless you are Tiny or two or more sizes smaller than it."
+   }
+  ],
+  "ataques_contra_ventaja": false,
+  "ataques_contra_desventaja": false,
+  "mis_ataques_ventaja": false,
+  "velocidad_cero": true,
+  "incapacitado": false,
+  "critico_a_cinco_pies": false,
+  "sin_concentracion": false,
+  "no_puede_actuar": false,
+  "mis_ataques_desventaja": false,
+  "mis_ataques_desventaja_si": "You have Disadvantage on attack rolls against any target other than the grappler.",
+  "contra_mi_depende_distancia": false,
+  "penaliza_d20_por_nivel": 0,
+  "reduce_velocidad_por_nivel": 0,
+  "acumulable": false,
+  "falla_salvaciones": []
+ },
+ {
+  "nombre": "Incapacitated",
+  "texto": "While you have the Incapacitated condition, you experience the following effects. Inactive. You can’t take any action, Bonus Action, or Reaction. No Concentration. Your Concentration is broken. Speechless. You can’t speak. Surprised. If you’re Incapacitated when you roll Initiative, you have Disadvantage on the roll.",
+  "efectos": [
+   {
+    "etiqueta": "Inactive",
+    "texto": "You can’t take any action, Bonus Action, or Reaction."
+   },
+   {
+    "etiqueta": "No Concentration",
+    "texto": "Your Concentration is broken."
+   },
+   {
+    "etiqueta": "Speechless",
+    "texto": "You can’t speak."
+   },
+   {
+    "etiqueta": "Surprised",
+    "texto": "If you’re Incapacitated when you roll Initiative, you have Disadvantage on the roll."
+   }
+  ],
+  "ataques_contra_ventaja": false,
+  "ataques_contra_desventaja": false,
+  "mis_ataques_ventaja": false,
+  "velocidad_cero": false,
+  "incapacitado": false,
+  "critico_a_cinco_pies": false,
+  "sin_concentracion": true,
+  "no_puede_actuar": true,
+  "mis_ataques_desventaja": false,
+  "mis_ataques_desventaja_si": null,
+  "contra_mi_depende_distancia": false,
+  "penaliza_d20_por_nivel": 0,
+  "reduce_velocidad_por_nivel": 0,
+  "acumulable": false,
+  "falla_salvaciones": []
+ },
+ {
+  "nombre": "Invisible",
+  "texto": "While you have the Invisible condition, you experience the following effects. Surprise. If you’re Invisible when you roll Initiative, you have Advantage on the roll. Concealed. You aren’t affected by any effect that requires its target to be seen unless the effect’s creator can somehow see you. Any equipment you are wearing or carrying is also concealed. Attacks Affected. Attack rolls against you have Disadvantage, and your attack rolls have Advantage. If a creature can somehow see you, you don’t gain this benefit against that creature.",
+  "efectos": [
+   {
+    "etiqueta": "Surprise",
+    "texto": "If you’re Invisible when you roll Initiative, you have Advantage on the roll."
+   },
+   {
+    "etiqueta": "Concealed",
+    "texto": "You aren’t affected by any effect that requires its target to be seen unless the effect’s creator can somehow see you. Any equipment you are wearing or carrying is also concealed."
+   },
+   {
+    "etiqueta": "Attacks Affected",
+    "texto": "Attack rolls against you have Disadvantage, and your attack rolls have Advantage. If a creature can somehow see you, you don’t gain this benefit against that creature."
+   }
+  ],
+  "ataques_contra_ventaja": false,
+  "ataques_contra_desventaja": true,
+  "mis_ataques_ventaja": true,
+  "velocidad_cero": false,
+  "incapacitado": false,
+  "critico_a_cinco_pies": false,
+  "sin_concentracion": false,
+  "no_puede_actuar": false,
+  "mis_ataques_desventaja": false,
+  "mis_ataques_desventaja_si": null,
+  "contra_mi_depende_distancia": false,
+  "penaliza_d20_por_nivel": 0,
+  "reduce_velocidad_por_nivel": 0,
+  "acumulable": false,
+  "falla_salvaciones": []
+ },
+ {
+  "nombre": "Paralyzed",
+  "texto": "While you have the Paralyzed condition, you experience the following effects. Incapacitated. You have the Incapacitated condition. Speed 0. Your Speed is 0 and can’t increase. Saving Throws Affected. You automatically fail Strength and Dexterity saving throws. Attacks Affected. Attack rolls against you have Advantage. Automatic Critical Hits. Any attack roll that hits you is a Critical Hit if the attacker is within 5 feet of you.",
+  "efectos": [
+   {
+    "etiqueta": "Incapacitated",
+    "texto": "You have the Incapacitated condition."
+   },
+   {
+    "etiqueta": "Speed 0",
+    "texto": "Your Speed is 0 and can’t increase."
+   },
+   {
+    "etiqueta": "Saving Throws Affected",
+    "texto": "You automatically fail Strength and Dexterity saving throws."
+   },
+   {
+    "etiqueta": "Attacks Affected",
+    "texto": "Attack rolls against you have Advantage."
+   },
+   {
+    "etiqueta": "Automatic Critical Hits",
+    "texto": "Any attack roll that hits you is a Critical Hit if the attacker is within 5 feet of you."
+   }
+  ],
+  "ataques_contra_ventaja": true,
+  "ataques_contra_desventaja": false,
+  "mis_ataques_ventaja": false,
+  "velocidad_cero": true,
+  "incapacitado": true,
+  "critico_a_cinco_pies": true,
+  "sin_concentracion": false,
+  "no_puede_actuar": false,
+  "mis_ataques_desventaja": false,
+  "mis_ataques_desventaja_si": null,
+  "contra_mi_depende_distancia": false,
+  "penaliza_d20_por_nivel": 0,
+  "reduce_velocidad_por_nivel": 0,
+  "acumulable": false,
+  "falla_salvaciones": [
+   "fue",
+   "des"
+  ]
+ },
+ {
+  "nombre": "Petrified",
+  "texto": "While you have the Petrified condition, you experience the following effects. Turned to Inanimate Substance. You are transformed, along with any nonmagical objects you are wearing and carrying, into a solid inanimate substance (usually stone). Your weight increases by a factor of ten, and you cease aging. Incapacitated. You have the Incapacitated condition. Speed 0. Your Speed is 0 and can’t increase. Attacks Affected. Attack rolls against you have Advantage. Saving Throws Affected. You automatically fail Strength and Dexterity saving throws. Resist Damage. You have Resistance to all damage. Poison Immunity. You have Immunity to the Poisoned condition.",
+  "efectos": [
+   {
+    "etiqueta": "Turned to Inanimate Substance",
+    "texto": "You are transformed, along with any nonmagical objects you are wearing and carrying, into a solid inanimate substance (usually stone). Your weight increases by a factor of ten, and you cease aging."
+   },
+   {
+    "etiqueta": "Incapacitated",
+    "texto": "You have the Incapacitated condition."
+   },
+   {
+    "etiqueta": "Speed 0",
+    "texto": "Your Speed is 0 and can’t increase."
+   },
+   {
+    "etiqueta": "Attacks Affected",
+    "texto": "Attack rolls against you have Advantage."
+   },
+   {
+    "etiqueta": "Saving Throws Affected",
+    "texto": "You automatically fail Strength and Dexterity saving throws."
+   },
+   {
+    "etiqueta": "Resist Damage",
+    "texto": "You have Resistance to all damage."
+   },
+   {
+    "etiqueta": "Poison Immunity",
+    "texto": "You have Immunity to the Poisoned condition."
+   }
+  ],
+  "ataques_contra_ventaja": true,
+  "ataques_contra_desventaja": false,
+  "mis_ataques_ventaja": false,
+  "velocidad_cero": true,
+  "incapacitado": true,
+  "critico_a_cinco_pies": false,
+  "sin_concentracion": false,
+  "no_puede_actuar": false,
+  "mis_ataques_desventaja": false,
+  "mis_ataques_desventaja_si": null,
+  "contra_mi_depende_distancia": false,
+  "penaliza_d20_por_nivel": 0,
+  "reduce_velocidad_por_nivel": 0,
+  "acumulable": false,
+  "falla_salvaciones": [
+   "fue",
+   "des"
+  ]
+ },
+ {
+  "nombre": "Poisoned",
+  "texto": "While you have the Poisoned condition, you experience the following effect. Ability Checks and Attacks Affected. You have Disadvantage on attack rolls and ability checks.",
+  "efectos": [
+   {
+    "etiqueta": "Ability Checks and Attacks Affected",
+    "texto": "You have Disadvantage on attack rolls and ability checks."
+   }
+  ],
+  "ataques_contra_ventaja": false,
+  "ataques_contra_desventaja": false,
+  "mis_ataques_ventaja": false,
+  "velocidad_cero": false,
+  "incapacitado": false,
+  "critico_a_cinco_pies": false,
+  "sin_concentracion": false,
+  "no_puede_actuar": false,
+  "mis_ataques_desventaja": true,
+  "mis_ataques_desventaja_si": null,
+  "contra_mi_depende_distancia": false,
+  "penaliza_d20_por_nivel": 0,
+  "reduce_velocidad_por_nivel": 0,
+  "acumulable": false,
+  "falla_salvaciones": []
+ },
+ {
+  "nombre": "Prone",
+  "texto": "While you have the Prone condition, you experience the following effects. Restricted Movement. Your only movement options are to crawl or to spend an amount of movement equal to half your Speed (round down) to right yourself and thereby end the condition. If your Speed is 0, you can’t right yourself. Attacks Affected. You have Disadvantage on attack rolls. An attack roll against you has Advantage if the attacker is within 5 feet of you. Otherwise, that attack roll has Disadvantage.",
+  "efectos": [
+   {
+    "etiqueta": "Restricted Movement",
+    "texto": "Your only movement options are to crawl or to spend an amount of movement equal to half your Speed (round down) to right yourself and thereby end the condition. If your Speed is 0, you can’t right yourself."
+   },
+   {
+    "etiqueta": "Attacks Affected",
+    "texto": "You have Disadvantage on attack rolls. An attack roll against you has Advantage if the attacker is within 5 feet of you. Otherwise, that attack roll has Disadvantage."
+   }
+  ],
+  "ataques_contra_ventaja": false,
+  "ataques_contra_desventaja": false,
+  "mis_ataques_ventaja": false,
+  "velocidad_cero": false,
+  "incapacitado": false,
+  "critico_a_cinco_pies": false,
+  "sin_concentracion": false,
+  "no_puede_actuar": false,
+  "mis_ataques_desventaja": true,
+  "mis_ataques_desventaja_si": null,
+  "contra_mi_depende_distancia": true,
+  "penaliza_d20_por_nivel": 0,
+  "reduce_velocidad_por_nivel": 0,
+  "acumulable": false,
+  "falla_salvaciones": []
+ },
+ {
+  "nombre": "Restrained",
+  "texto": "While you have the Restrained condition, you experience the following effects. Speed 0. Your Speed is 0 and can’t increase. Attacks Affected. Attack rolls against you have Advantage, and your attack rolls have Disadvantage. Saving Throws Affected. You have Disadvantage on Dexterity saving throws.",
+  "efectos": [
+   {
+    "etiqueta": "Speed 0",
+    "texto": "Your Speed is 0 and can’t increase."
+   },
+   {
+    "etiqueta": "Attacks Affected",
+    "texto": "Attack rolls against you have Advantage, and your attack rolls have Disadvantage."
+   },
+   {
+    "etiqueta": "Saving Throws Affected",
+    "texto": "You have Disadvantage on Dexterity saving throws."
+   }
+  ],
+  "ataques_contra_ventaja": true,
+  "ataques_contra_desventaja": false,
+  "mis_ataques_ventaja": false,
+  "velocidad_cero": true,
+  "incapacitado": false,
+  "critico_a_cinco_pies": false,
+  "sin_concentracion": false,
+  "no_puede_actuar": false,
+  "mis_ataques_desventaja": true,
+  "mis_ataques_desventaja_si": null,
+  "contra_mi_depende_distancia": false,
+  "penaliza_d20_por_nivel": 0,
+  "reduce_velocidad_por_nivel": 0,
+  "acumulable": false,
+  "falla_salvaciones": []
+ },
+ {
+  "nombre": "Stunned",
+  "texto": "While you have the Stunned condition, you experience the following effects. Incapacitated. You have the Incapacitated condition. Saving Throws Affected. You automatically fail Strength and Dexterity saving throws. Attacks Affected. Attack rolls against you have Advantage.",
+  "efectos": [
+   {
+    "etiqueta": "Incapacitated",
+    "texto": "You have the Incapacitated condition."
+   },
+   {
+    "etiqueta": "Saving Throws Affected",
+    "texto": "You automatically fail Strength and Dexterity saving throws."
+   },
+   {
+    "etiqueta": "Attacks Affected",
+    "texto": "Attack rolls against you have Advantage."
+   }
+  ],
+  "ataques_contra_ventaja": true,
+  "ataques_contra_desventaja": false,
+  "mis_ataques_ventaja": false,
+  "velocidad_cero": false,
+  "incapacitado": true,
+  "critico_a_cinco_pies": false,
+  "sin_concentracion": false,
+  "no_puede_actuar": false,
+  "mis_ataques_desventaja": false,
+  "mis_ataques_desventaja_si": null,
+  "contra_mi_depende_distancia": false,
+  "penaliza_d20_por_nivel": 0,
+  "reduce_velocidad_por_nivel": 0,
+  "acumulable": false,
+  "falla_salvaciones": [
+   "fue",
+   "des"
+  ]
+ },
+ {
+  "nombre": "Unconscious",
+  "texto": "While you have the Unconscious condition, you experience the following effects. Inert. You have the Incapacitated and Prone conditions, and you drop whatever you’re holding. When this condition ends, you remain Prone. Speed 0. Your Speed is 0 and can’t increase. Attacks Affected. Attack rolls against you have Advantage. Saving Throws Affected. You automatically fail Strength and Dexterity saving throws. Automatic Critical Hits. Any attack roll that hits you is a Critical Hit if the attacker is within 5 feet of you. Unaware. You’re unaware of your surroundings.",
+  "efectos": [
+   {
+    "etiqueta": "Inert",
+    "texto": "You have the Incapacitated and Prone conditions, and you drop whatever you’re holding. When this condition ends, you remain Prone."
+   },
+   {
+    "etiqueta": "Speed 0",
+    "texto": "Your Speed is 0 and can’t increase."
+   },
+   {
+    "etiqueta": "Attacks Affected",
+    "texto": "Attack rolls against you have Advantage."
+   },
+   {
+    "etiqueta": "Saving Throws Affected",
+    "texto": "You automatically fail Strength and Dexterity saving throws."
+   },
+   {
+    "etiqueta": "Automatic Critical Hits",
+    "texto": "Any attack roll that hits you is a Critical Hit if the attacker is within 5 feet of you."
+   },
+   {
+    "etiqueta": "Unaware",
+    "texto": "You’re unaware of your surroundings."
+   }
+  ],
+  "ataques_contra_ventaja": true,
+  "ataques_contra_desventaja": false,
+  "mis_ataques_ventaja": false,
+  "velocidad_cero": true,
+  "incapacitado": true,
+  "critico_a_cinco_pies": true,
+  "sin_concentracion": false,
+  "no_puede_actuar": false,
+  "mis_ataques_desventaja": false,
+  "mis_ataques_desventaja_si": null,
+  "contra_mi_depende_distancia": false,
+  "penaliza_d20_por_nivel": 0,
+  "reduce_velocidad_por_nivel": 0,
+  "acumulable": false,
+  "falla_salvaciones": [
+   "fue",
+   "des"
+  ]
+ }
+]

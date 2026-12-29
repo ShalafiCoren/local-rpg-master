@@ -1,0 +1,22 @@
+{
+ "diminuto": {
+  "carga": 7.5,
+  "arrastre": 15
+ },
+ "pequeno_mediano": {
+  "carga": 15,
+  "arrastre": 30
+ },
+ "grande": {
+  "carga": 30,
+  "arrastre": 60
+ },
+ "enorme": {
+  "carga": 60,
+  "arrastre": 120
+ },
+ "gargantuesco": {
+  "carga": 120,
+  "arrastre": 240
+ }
+}

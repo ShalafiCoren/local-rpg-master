@@ -1,0 +1,4533 @@
+{
+ "Animated Object": {
+  "tipo": "Autómata Enorme o más pequeño, sin alineamiento",
+  "inmunidades": "psíquico, veneno; asustado, cansancio, envenenado, hechizado, paralizado",
+  "sentidos": "visión ciega 9 m; Percepción pasiva 6",
+  "idiomas": "entiende los idiomas que conozcas",
+  "vd": "ninguno (0 PX; BC igual a tu bonificador por competencia)",
+  "rasgos": {
+   "Slam": "Golpe"
+  }
+ },
+ "Otherworldly Steed": {
+  "tipo": "Celestial, feérico o infernal Grande (a tu elección), neutral",
+  "sentidos": "Percepción pasiva 11",
+  "idiomas": "telepatía 1,5 km (solo funciona contigo)",
+  "vd": "ninguno (0 PX; BC igual a tu bonificador por competencia)",
+  "rasgos": {
+   "Life Bond": "Vínculo vital",
+   "Otherworldly Slam": "Golpetazo sobrenatural",
+   "Fell Glare (Fiend Only; Recharges after a Long Rest)": "Mirada siniestra (solo infernal; se recarga tras un descanso largo)",
+   "Fey Step (Fey Only; Recharges after a Long Rest)": "Paso feérico (solo feérico; se recarga tras un descanso largo)",
+   "Healing Touch (Celestial Only; Recharges after a Long Rest)": "Toque sanador (solo celestial; se recarga tras un descanso largo)"
+  }
+ },
+ "Giant Insect": {
+  "tipo": "Bestia Grande, sin alineamiento",
+  "sentidos": "visión en la oscuridad 18 m; Percepción pasiva 12",
+  "idiomas": "entiende los idiomas que conozcas",
+  "vd": "ninguno (0 PX; BC igual a tu bonificador por competencia)",
+  "rasgos": {
+   "Spider Climb": "Trepar cual arácnido",
+   "Multiattack": "Ataque múltiple",
+   "Poison Jab": "Punzada venenosa",
+   "Web Bolt (Spider Only)": "Proyectil de telarañas (solo araña)",
+   "Venomous Spew (Centipede Only)": "Escupitajo venenoso (solo ciempiés)"
+  }
+ },
+ "Draconic Spirit": {
+  "tipo": "Dragón Grande, neutral",
+  "resistencias": "ácido, frío, fuego, relámpago, veneno",
+  "inmunidades": "asustado, envenenado, hechizado",
+  "sentidos": "visión ciega 9 m, visión en la oscuridad 18 m; Percepción pasiva 12",
+  "idiomas": "dracónico, entiende los idiomas que conozcas",
+  "vd": "ninguno (0 PX; BC igual a tu bonificador por competencia)",
+  "rasgos": {
+   "Shared Resistances": "Resistencias compartidas",
+   "Multiattack": "Ataque múltiple",
+   "Rend": "Desgarro",
+   "Breath Weapon": "Ataque de aliento"
+  }
+ },
+ "Giant Fly": {
+  "tipo": "Bestia Grande, sin alineamiento",
+  "sentidos": "visión en la oscuridad 18 m, Percepción pasiva 10",
+  "idiomas": "ninguno",
+  "vd": "0 (0 PX; BC +2)",
+  "rasgos": {}
+ },
+ "Avatar of Death": {
+  "tipo": "Muerto viviente Mediano, neutral malvado",
+  "inmunidades": "necrótico, veneno; asustado, cansancio, envenenado, hechizado, inconsciente, paralizado, petrificado",
+  "sentidos": "visión verdadera 18 m, Percepción pasiva 13",
+  "idiomas": "todos los que conozca su invocador",
+  "vd": "ninguno (0 PX; BC igual al de su invocador)",
+  "rasgos": {
+   "Incorporeal Movement": "Movimiento incorpóreo",
+   "Multiattack": "Ataque múltiple",
+   "Reaping Scythe": "Guadaña segadora"
+  }
+ },
+ "Aboleth": {
+  "tipo": "Aberración Grande, legal malvada",
+  "habilidades": "Historia +12, Percepción +10",
+  "sentidos": "visión en la oscuridad 36 m; Percepción pasiva 20",
+  "idiomas": "habla de las profundidades; telepatía 36 m",
+  "vd": "10 (5900 PX o 7200 en la guarida; BC +4)",
+  "rasgos": {
+   "Amphibious": "Anfibio",
+   "Eldritch Restoration": "Recuperación sobrenatural",
+   "Legendary Resistance (3/Day, or 4/Day in Lair)": "Resistencia legendaria (3/día o 4/día en la guarida)",
+   "Mucus Cloud": "Nube mucosa",
+   "Probing Telepathy": "Telepatía inquisitiva",
+   "Multiattack": "Ataque múltiple",
+   "Tentacle": "Tentáculo",
+   "Consume Memories": "Consumir recuerdos",
+   "Dominate Mind (2/Day)": "Dominar la mente (2/día)",
+   "Lash": "Latigazo",
+   "Psychic Drain": "Drenaje psíquico"
+  }
+ },
+ "Air Elemental": {
+  "tipo": "Elemental Grande, neutral",
+  "resistencias": "contundente, cortante, perforante, relámpago",
+  "inmunidades": "trueno, veneno; agarrado, apresado, cansancio, derribado, envenenado, inconsciente, paralizado, petrificado",
+  "sentidos": "visión en la oscuridad 18 m; Percepción pasiva 10",
+  "idiomas": "primordial (aurano)",
+  "vd": "5 (1800 PX; BC +3)",
+  "rasgos": {
+   "Air Form": "Forma de aire",
+   "Multiattack": "Ataque múltiple",
+   "Thunderous Slam": "Golpe atronador",
+   "Whirlwind (Recharge 4–6)": "Torbellino (recarga 4–6)"
+  }
+ },
+ "Animated Armor": {
+  "tipo": "Autómata Mediano, sin alineamiento",
+  "inmunidades": "psíquico, veneno; asustado, cansancio, ensordecido, envenenado, hechizado, paralizado, petrificado",
+  "sentidos": "visión ciega 18 m; Percepción pasiva 6",
+  "idiomas": "ninguno",
+  "vd": "1 (200 PX; BC +2)",
+  "rasgos": {
+   "Multiattack": "Ataque múltiple",
+   "Slam": "Golpe"
+  }
+ },
+ "Animated Flying Sword": {
+  "tipo": "Autómata Pequeño, sin alineamiento",
+  "inmunidades": "psíquico, veneno; asustado, cansancio, ensordecido, envenenado, hechizado, paralizado, petrificado",
+  "sentidos": "visión ciega 18 m; Percepción pasiva 7",
+  "idiomas": "ninguno",
+  "vd": "1/4 (50 PX; BC +2)",
+  "rasgos": {
+   "Slash": "Corte"
+  }
+ },
+ "Animated Rug of Smothering": {
+  "tipo": "Autómata Grande, sin alineamiento",
+  "inmunidades": "psíquico, veneno; asustado, cansancio, ensordecido, envenenado, hechizado, paralizado, petrificado",
+  "sentidos": "visión ciega 18 m; Percepción pasiva 6",
+  "idiomas": "ninguno",
+  "vd": "2 (450 PX; BC +2)",
+  "rasgos": {
+   "Smother": "Ahogar"
+  }
+ },
+ "Ankheg": {
+  "tipo": "Monstruosidad Grande, sin alineamiento",
+  "sentidos": "sentir vibraciones 18 m, visión en la oscuridad 18 m; Percepción pasiva 11",
+  "idiomas": "ninguno",
+  "vd": "2 (450 PX; BC +2)",
+  "rasgos": {
+   "Tunneler": "Excavador",
+   "Bite": "Mordisco",
+   "Acid Spray (Recharge 6)": "Chorro de ácido (recarga 6)"
+  }
+ },
+ "Assassin": {
+  "tipo": "Humanoide Mediano o Pequeño, neutral",
+  "habilidades": "Acrobacias +7, Percepción +6, Sigilo +10",
+  "resistencias": "veneno",
+  "equipo": "armadura de cuero tachonado, ballesta ligera, espada corta",
+  "sentidos": "Percepción pasiva 16",
+  "idiomas": "común, jerga de ladrones",
+  "vd": "8 (3900 PX; BC +3)",
+  "rasgos": {
+   "Evasion": "Evasión",
+   "Multiattack": "Ataque múltiple",
+   "Shortsword": "Espada corta",
+   "Light Crossbow": "Ballesta ligera",
+   "Cunning Action": "Acción astuta"
+  }
+ },
+ "Awakened Shrub": {
+  "tipo": "Planta Pequeña, neutral",
+  "vulnerabilidades": "fuego",
+  "resistencias": "perforante",
+  "sentidos": "Percepción pasiva 10",
+  "idiomas": "común y otro cualquiera",
+  "vd": "0 (10 PX; BC +2)",
+  "rasgos": {
+   "Rake": "Desgarrar"
+  }
+ },
+ "Awakened Tree": {
+  "tipo": "Planta Enorme, neutral",
+  "vulnerabilidades": "fuego",
+  "resistencias": "contundente, perforante",
+  "sentidos": "Percepción pasiva 10",
+  "idiomas": "común y otro cualquiera",
+  "vd": "2 (450 PX; BC +2)",
+  "rasgos": {
+   "Slam": "Golpe"
+  }
+ },
+ "Axe Beak": {
+  "tipo": "Monstruosidad Grande, sin alineamiento",
+  "sentidos": "Percepción pasiva 10",
+  "idiomas": "ninguno",
+  "vd": "1/4 (50 PX; BC +2)",
+  "rasgos": {
+   "Beak": "Pico"
+  }
+ },
+ "Azer Sentinel": {
+  "tipo": "Elemental Mediano, legal neutral",
+  "inmunidades": "fuego, veneno; envenenado",
+  "sentidos": "Percepción pasiva 11",
+  "idiomas": "primordial (ígneo)",
+  "vd": "2 (450 PX; BC +2)",
+  "rasgos": {
+   "Fire Aura": "Aura de fuego",
+   "Illumination": "Iluminación",
+   "Burning Hammer": "Martillo ardiente"
+  }
+ },
+ "Balor": {
+  "tipo": "Infernal Enorme (demonio), caótico malvado",
+  "habilidades": "Percepción +9",
+  "resistencias": "frío, relámpago",
+  "inmunidades": "fuego, veneno; asustado, envenenado, hechizado",
+  "sentidos": "visión verdadera 36 m; Percepción pasiva 19",
+  "idiomas": "abisal; telepatía 36 m",
+  "vd": "19 (22 000 PX; BC +6)",
+  "rasgos": {
+   "Death Throes": "Últimos estertores",
+   "Fire Aura": "Aura de fuego",
+   "Legendary Resistance (3/Day)": "Resistencia legendaria (3/día)",
+   "Magic Resistance": "Resistencia mágica",
+   "Multiattack": "Ataque múltiple",
+   "Flame Whip": "Látigo de llamas",
+   "Lightning Blade": "Hoja de relámpago",
+   "Teleport": "Teletransporte"
+  }
+ },
+ "Bandit": {
+  "tipo": "Humanoide Mediano o Pequeño, neutral",
+  "equipo": "armadura de cuero, ballesta ligera, cimitarra",
+  "sentidos": "Percepción pasiva 10",
+  "idiomas": "común, jerga de ladrones",
+  "vd": "1/8 (25 PX; BC +2)",
+  "rasgos": {
+   "Scimitar": "Cimitarra",
+   "Light Crossbow": "Ballesta ligera"
+  }
+ },
+ "Bandit Captain": {
+  "tipo": "Humanoide Mediano o Pequeño, neutral",
+  "habilidades": "Atletismo +4, Engaño +4",
+  "equipo": "armadura de cuero tachonado, cimitarra, pistola",
+  "sentidos": "Percepción pasiva 10",
+  "idiomas": "común, jerga de ladrones",
+  "vd": "2 (450 PX; BC +2)",
+  "rasgos": {
+   "Multiattack": "Ataque múltiple",
+   "Scimitar": "Cimitarra",
+   "Pistol": "Pistola",
+   "Parry": "Parada"
+  }
+ },
+ "Barbed Devil": {
+  "tipo": "Infernal Mediano (diablo), legal malvado",
+  "habilidades": "Engaño +5, Percepción +8, Perspicacia +5",
+  "resistencias": "frío",
+  "inmunidades": "fuego, veneno; envenenado",
+  "sentidos": "visión en la oscuridad 36 m (no afectada por la oscuridad mágica); Percepción pasiva 18",
+  "idiomas": "infernal; telepatía 36 m",
+  "vd": "5 (1800 PX; BC +3)",
+  "rasgos": {
+   "Barbed Hide": "Piel espinosa",
+   "Diabolical Restoration": "Recuperación diabólica",
+   "Magic Resistance": "Resistencia mágica",
+   "Multiattack": "Ataque múltiple",
+   "Claws": "Garras",
+   "Tail": "Cola",
+   "Hurl Flame": "Arrojar llama"
+  }
+ },
+ "Basilisk": {
+  "tipo": "Monstruosidad Mediana, sin alineamiento",
+  "sentidos": "visión en la oscuridad 18 m; Percepción pasiva 9",
+  "idiomas": "ninguno",
+  "vd": "3 (700 PX; BC +2)",
+  "rasgos": {
+   "Bite": "Mordisco",
+   "Petrifying Gaze (Recharge 4–6)": "Mirada petrificadora (recarga 4–6)"
+  }
+ },
+ "Bearded Devil": {
+  "tipo": "Infernal Mediano (diablo), legal malvado",
+  "resistencias": "frío",
+  "inmunidades": "fuego, veneno; asustado, envenenado",
+  "sentidos": "visión en la oscuridad 36 m (no afectada por la oscuridad mágica); Percepción pasiva 10",
+  "idiomas": "infernal; telepatía 36 m",
+  "vd": "3 (700 PX; BC +2)",
+  "rasgos": {
+   "Magic Resistance": "Resistencia mágica",
+   "Multiattack": "Ataque múltiple",
+   "Beard": "Barba",
+   "Infernal Glaive": "Guja infernal"
+  }
+ },
+ "Behir": {
+  "tipo": "Monstruosidad Enorme, neutral malvada",
+  "habilidades": "Percepción +6, Sigilo +7",
+  "inmunidades": "relámpago",
+  "sentidos": "visión en la oscuridad 27 m; Percepción pasiva 16",
+  "idiomas": "dracónico",
+  "vd": "11 (7200 PX; BC +4)",
+  "rasgos": {
+   "Multiattack": "Ataque múltiple",
+   "Bite": "Mordisco",
+   "Constrict": "Constreñir",
+   "Lightning Breath (Recharge 5–6)": "Aliento de relámpago (recarga 5–6)",
+   "Swallow": "Engullir"
+  }
+ },
+ "Berserker": {
+  "tipo": "Humanoide Mediano o Pequeño, neutral",
+  "equipo": "armadura de pieles, hacha a dos manos",
+  "sentidos": "Percepción pasiva 10",
+  "idiomas": "común",
+  "vd": "2 (450 PX; BC +2)",
+  "rasgos": {
+   "Bloodied Frenzy": "Frenesí maltrecho",
+   "Greataxe": "Hacha a dos manos"
+  }
+ },
+ "Black Dragon Wyrmling": {
+  "tipo": "Dragón Mediano (cromático), caótico malvado",
+  "habilidades": "Percepción +4, Sigilo +4",
+  "inmunidades": "ácido",
+  "sentidos": "visión ciega 3 m, visión en la oscuridad 18 m; Percepción pasiva 14",
+  "idiomas": "dracónico",
+  "vd": "2 (450 PX; BC +2)",
+  "rasgos": {
+   "Amphibious": "Anfibio",
+   "Multiattack": "Ataque múltiple",
+   "Rend": "Desgarro",
+   "Acid Breath (Recharge 5–6)": "Aliento ácido (recarga 5–6)"
+  }
+ },
+ "Young Black Dragon": {
+  "tipo": "Dragón Grande (cromático), caótico malvado",
+  "habilidades": "Percepción +6, Sigilo +5",
+  "inmunidades": "ácido",
+  "sentidos": "visión ciega 9 m, visión en la oscuridad 36 m; Percepción pasiva 16",
+  "idiomas": "común, dracónico",
+  "vd": "7 (2900 PX; BC +3)",
+  "rasgos": {
+   "Amphibious": "Anfibio",
+   "Multiattack": "Ataque múltiple",
+   "Rend": "Desgarro",
+   "Acid Breath (Recharge 5–6)": "Aliento ácido (recarga 5–6)"
+  }
+ },
+ "Adult Black Dragon": {
+  "tipo": "Dragón Enorme (cromático), caótico malvado",
+  "habilidades": "Percepción +11, Sigilo +7",
+  "inmunidades": "ácido",
+  "sentidos": "visión ciega 18 m, visión en la oscuridad 36 m; Percepción pasiva 21",
+  "idiomas": "común, dracónico",
+  "vd": "14 (11 500 PX o 13 000 en la guarida; BC +5)",
+  "rasgos": {
+   "Amphibious": "Anfibio",
+   "Legendary Resistance (3/Day, or 4/Day in Lair)": "Resistencia legendaria (3/día o 4/día en la guarida)",
+   "Multiattack": "Ataque múltiple",
+   "Rend": "Desgarro",
+   "Acid Breath (Recharge 5–6)": "Aliento ácido (recarga 5–6)",
+   "Spellcasting": "Lanzamiento de conjuros",
+   "Cloud of Insects": "Nubarrón de insectos",
+   "Frightful Presence": "Presencia aterradora",
+   "Pounce": "Abalanzarse"
+  }
+ },
+ "Ancient Black Dragon": {
+  "tipo": "Dragón Gargantuesco (cromático), caótico malvado",
+  "habilidades": "Percepción +16, Sigilo +9",
+  "inmunidades": "ácido",
+  "sentidos": "visión ciega 18 m, visión en la oscuridad 36 m; Percepción pasiva 26",
+  "idiomas": "común, dracónico",
+  "vd": "21 (33 000 PX o 41 000 en la guarida; BC +7)",
+  "rasgos": {
+   "Amphibious": "Anfibio",
+   "Legendary Resistance (4/Day, or 5/Day in Lair)": "Resistencia legendaria (4/día o 5/día en la guarida)",
+   "Multiattack": "Ataque múltiple",
+   "Rend": "Desgarro",
+   "Acid Breath (Recharge 5–6)": "Aliento ácido (recarga 5–6)",
+   "Spellcasting": "Lanzamiento de conjuros",
+   "Cloud of Insects": "Nubarrón de insectos",
+   "Frightful Presence": "Presencia aterradora",
+   "Pounce": "Abalanzarse"
+  }
+ },
+ "Black Pudding": {
+  "tipo": "Cieno Grande, sin alineamiento",
+  "inmunidades": "ácido, cortante, frío, relámpago; agarrado, apresado, asustado, cansancio, derribado, ensordecido, hechizado",
+  "sentidos": "visión ciega 18 m; Percepción pasiva 8",
+  "idiomas": "ninguno",
+  "vd": "4 (1100 PX; BC +2)",
+  "rasgos": {
+   "Amorphous": "Amorfo",
+   "Corrosive Form": "Forma corrosiva",
+   "Spider Climb": "Trepar cual arácnido",
+   "Dissolving Pseudopod": "Pseudópodo disolvente",
+   "Split": "Dividirse"
+  }
+ },
+ "Blink Dog": {
+  "tipo": "Feérico Mediano, legal bueno",
+  "habilidades": "Percepción +5, Sigilo +5",
+  "sentidos": "visión en la oscuridad 18 m; Percepción pasiva 15",
+  "idiomas": "perro intermitente; entiende el elfo y el silvano, pero no puede hablarlos",
+  "vd": "1/4 (50 PX; BC +2)",
+  "rasgos": {
+   "Bite": "Mordisco",
+   "Teleport (Recharge 4–6)": "Teletransporte (recarga 4–6)"
+  }
+ },
+ "Blue Dragon Wyrmling": {
+  "tipo": "Dragón Mediano (cromático), legal malvado",
+  "habilidades": "Percepción +4, Sigilo +2",
+  "inmunidades": "relámpago",
+  "sentidos": "visión ciega 3 m, visión en la oscuridad 18 m; Percepción pasiva 14",
+  "idiomas": "dracónico",
+  "vd": "3 (700 PX; BC +2)",
+  "rasgos": {
+   "Multiattack": "Ataque múltiple",
+   "Rend": "Desgarro",
+   "Lightning Breath (Recharge 5–6)": "Aliento de relámpago (recarga 5–6)"
+  }
+ },
+ "Young Blue Dragon": {
+  "tipo": "Dragón Grande (cromático), legal malvado",
+  "habilidades": "Percepción +9, Sigilo +4",
+  "inmunidades": "relámpago",
+  "sentidos": "visión ciega 9 m, visión en la oscuridad 36 m; Percepción pasiva 19",
+  "idiomas": "común, dracónico",
+  "vd": "9 (5000 PX; BC +4)",
+  "rasgos": {
+   "Multiattack": "Ataque múltiple",
+   "Rend": "Desgarro",
+   "Lightning Breath (Recharge 5–6)": "Aliento de relámpago (recarga 5–6)"
+  }
+ },
+ "Adult Blue Dragon": {
+  "tipo": "Dragón Enorme (cromático), legal malvado",
+  "habilidades": "Percepción +12, Sigilo +5",
+  "inmunidades": "relámpago",
+  "sentidos": "visión ciega 18 m, visión en la oscuridad 36 m; Percepción pasiva 22",
+  "idiomas": "común, dracónico",
+  "vd": "16 (15 000 PX o 18 000 en la guarida; BC +5)",
+  "rasgos": {
+   "Legendary Resistance (3/Day, or 4/Day in Lair)": "Resistencia legendaria (3/día o 4/día en la guarida)",
+   "Multiattack": "Ataque múltiple",
+   "Rend": "Desgarro",
+   "Lightning Breath (Recharge 5–6)": "Aliento de relámpago (recarga 5–6)",
+   "Spellcasting": "Lanzamiento de conjuros",
+   "Cloaked Flight": "Vuelo encubierto",
+   "Sonic Boom": "Estallido sónico",
+   "Tail Swipe": "Coletazo"
+  }
+ },
+ "Ancient Blue Dragon": {
+  "tipo": "Dragón Gargantuesco (cromático), legal malvado",
+  "habilidades": "Percepción +17, Sigilo +7",
+  "inmunidades": "relámpago",
+  "sentidos": "visión ciega 18 m, visión en la oscuridad 36 m; Percepción pasiva 27",
+  "idiomas": "común, dracónico",
+  "vd": "23 (50 000 PX o 62 000 en la guarida; BC +7)",
+  "rasgos": {
+   "Legendary Resistance (4/Day, or 5/Day in Lair)": "Resistencia legendaria (4/día o 5/día en la guarida)",
+   "Multiattack": "Ataque múltiple",
+   "Rend": "Desgarro",
+   "Lightning Breath (Recharge 5–6)": "Aliento de relámpago (recarga 5–6)",
+   "Spellcasting": "Lanzamiento de conjuros",
+   "Cloaked Flight": "Vuelo encubierto",
+   "Sonic Boom": "Estallido sónico",
+   "Tail Swipe": "Coletazo"
+  }
+ },
+ "Bone Devil": {
+  "tipo": "Infernal Grande (diablo), legal malvado",
+  "habilidades": "Engaño +7, Perspicacia +6",
+  "resistencias": "frío",
+  "inmunidades": "fuego, veneno; envenenado",
+  "sentidos": "visión en la oscuridad 36 m (no afectada por la oscuridad mágica); Percepción pasiva 12",
+  "idiomas": "infernal; telepatía 36 m",
+  "vd": "9 (5000 PX; BC +4)",
+  "rasgos": {
+   "Diabolical Restoration": "Recuperación diabólica",
+   "Magic Resistance": "Resistencia mágica",
+   "Multiattack": "Ataque múltiple",
+   "Claw": "Garra",
+   "Infernal Sting": "Aguijón infernal"
+  }
+ },
+ "Brass Dragon Wyrmling": {
+  "tipo": "Dragón Mediano (metálico), caótico bueno",
+  "habilidades": "Percepción +4, Sigilo +2",
+  "inmunidades": "fuego",
+  "sentidos": "visión ciega 3 m, visión en la oscuridad 18 m; Percepción pasiva 14",
+  "idiomas": "dracónico",
+  "vd": "1 (200 PX; BC +2)",
+  "rasgos": {
+   "Rend": "Desgarro",
+   "Fire Breath (Recharge 5–6)": "Aliento de fuego (recarga 5–6)",
+   "Sleep Breath": "Aliento somnífero"
+  }
+ },
+ "Young Brass Dragon": {
+  "tipo": "Dragón Grande (metálico), caótico bueno",
+  "habilidades": "Percepción +6, Persuasión +5, Sigilo +3",
+  "inmunidades": "fuego",
+  "sentidos": "visión ciega 9 m, visión en la oscuridad 36 m; Percepción pasiva 16",
+  "idiomas": "común, dracónico",
+  "vd": "6 (2300 PX; BC +3)",
+  "rasgos": {
+   "Multiattack": "Ataque múltiple",
+   "Rend": "Desgarro",
+   "Fire Breath (Recharge 5–6)": "Aliento de fuego (recarga 5–6)",
+   "Sleep Breath": "Aliento somnífero"
+  }
+ },
+ "Adult Brass Dragon": {
+  "tipo": "Dragón Enorme (metálico), caótico bueno",
+  "habilidades": "Historia +7, Percepción +11, Persuasión +8, Sigilo +5",
+  "inmunidades": "fuego",
+  "sentidos": "visión ciega 18 m, visión en la oscuridad 36 m; Percepción pasiva 21",
+  "idiomas": "común, dracónico",
+  "vd": "13 (10 000 PX u 11 500 en la guarida; BC +5)",
+  "rasgos": {
+   "Legendary Resistance (3/Day, or 4/Day in Lair)": "Resistencia legendaria (3/día o 4/día en la guarida)",
+   "Multiattack": "Ataque múltiple",
+   "Rend": "Desgarro",
+   "Fire Breath (Recharge 5–6)": "Aliento de fuego (recarga 5–6)",
+   "Sleep Breath": "Aliento somnífero",
+   "Spellcasting": "Lanzamiento de conjuros",
+   "Blazing Light": "Luz calcinadora",
+   "Pounce": "Abalanzarse",
+   "Scorching Sands": "Arena abrasante"
+  }
+ },
+ "Ancient Brass Dragon": {
+  "tipo": "Dragón Gargantuesco (metálico), caótico bueno",
+  "habilidades": "Historia +9, Percepción +14, Persuasión +12, Sigilo +6",
+  "inmunidades": "fuego",
+  "sentidos": "visión ciega 18 m, visión en la oscuridad 36 m; Percepción pasiva 24",
+  "idiomas": "común, dracónico",
+  "vd": "20 (25 000 PX o 33 000 en la guarida; BC +6)",
+  "rasgos": {
+   "Legendary Resistance (4/Day, or 5/Day in Lair)": "Resistencia legendaria (4/día o 5/día en la guarida)",
+   "Multiattack": "Ataque múltiple",
+   "Rend": "Desgarro",
+   "Fire Breath (Recharge 5–6)": "Aliento de fuego (recarga 5–6)",
+   "Sleep Breath": "Aliento somnífero",
+   "Spellcasting": "Lanzamiento de conjuros",
+   "Blazing Light": "Luz calcinadora",
+   "Pounce": "Abalanzarse",
+   "Scorching Sands": "Arena abrasante"
+  }
+ },
+ "Bronze Dragon Wyrmling": {
+  "tipo": "Dragón Mediano (metálico), legal bueno",
+  "habilidades": "Percepción +4, Sigilo +2",
+  "inmunidades": "relámpago",
+  "sentidos": "visión ciega 3 m, visión en la oscuridad 18 m; Percepción pasiva 14",
+  "idiomas": "dracónico",
+  "vd": "2 (450 PX; BC +2)",
+  "rasgos": {
+   "Amphibious": "Anfibio",
+   "Multiattack": "Ataque múltiple",
+   "Rend": "Desgarro",
+   "Lightning Breath (Recharge 5–6)": "Aliento de relámpago (recarga 5–6)",
+   "Repulsion Breath": "Aliento repulsor"
+  }
+ },
+ "Young Bronze Dragon": {
+  "tipo": "Dragón Grande (metálico), legal bueno",
+  "habilidades": "Percepción +7, Perspicacia +4, Sigilo +3",
+  "inmunidades": "relámpago",
+  "sentidos": "visión ciega 9 m, visión en la oscuridad 36 m; Percepción pasiva 17",
+  "idiomas": "común, dracónico",
+  "vd": "8 (3900 PX; BC +3)",
+  "rasgos": {
+   "Amphibious": "Anfibio",
+   "Multiattack": "Ataque múltiple",
+   "Rend": "Desgarro",
+   "Lightning Breath (Recharge 5–6)": "Aliento de relámpago (recarga 5–6)",
+   "Repulsion Breath": "Aliento repulsor"
+  }
+ },
+ "Adult Bronze Dragon": {
+  "tipo": "Dragón Enorme (metálico), legal bueno",
+  "habilidades": "Percepción +12, Perspicacia +7, Sigilo +5",
+  "inmunidades": "relámpago",
+  "sentidos": "visión ciega 18 m, visión en la oscuridad 36 m; Percepción pasiva 22",
+  "idiomas": "común, dracónico",
+  "vd": "15 (13 000 PX o 15 000 en la guarida; BC +5)",
+  "rasgos": {
+   "Amphibious": "Anfibio",
+   "Legendary Resistance (3/Day, or 4/Day in Lair)": "Resistencia legendaria (3/día o 4/día en la guarida)",
+   "Multiattack": "Ataque múltiple",
+   "Rend": "Desgarro",
+   "Lightning Breath (Recharge 5–6)": "Aliento de relámpago (recarga 5–6)",
+   "Repulsion Breath": "Aliento repulsor",
+   "Spellcasting": "Lanzamiento de conjuros",
+   "Guiding Light": "Luz guía",
+   "Pounce": "Abalanzarse",
+   "Thunderclap": "Trueno"
+  }
+ },
+ "Ancient Bronze Dragon": {
+  "tipo": "Dragón Gargantuesco (metálico), legal bueno",
+  "habilidades": "Percepción +17, Perspicacia +10, Sigilo +7",
+  "inmunidades": "relámpago",
+  "sentidos": "visión ciega 18 m, visión en la oscuridad 36 m; Percepción pasiva 27",
+  "idiomas": "común, dracónico",
+  "vd": "22 (41 000 PX o 50 000 en la guarida; BC +7)",
+  "rasgos": {
+   "Amphibious": "Anfibio",
+   "Legendary Resistance (4/Day, or 5/Day in Lair)": "Resistencia legendaria (4/día o 5/día en la guarida)",
+   "Multiattack": "Ataque múltiple",
+   "Rend": "Desgarro",
+   "Lightning Breath (Recharge 5–6)": "Aliento de relámpago (recarga 5–6)",
+   "Repulsion Breath": "Aliento repulsor",
+   "Spellcasting": "Lanzamiento de conjuros",
+   "Guiding Light": "Luz guía",
+   "Pounce": "Abalanzarse",
+   "Thunderclap": "Trueno"
+  }
+ },
+ "Bugbear Stalker": {
+  "tipo": "Feérico Mediano (trasgo), caótico malvado",
+  "habilidades": "Sigilo +6, Supervivencia +3",
+  "equipo": "camisa de malla, jabalinas (6), lucero del alba",
+  "sentidos": "visión en la oscuridad 18 m; Percepción pasiva 11",
+  "idiomas": "común, goblin",
+  "vd": "3 (700 PX; BC +2)",
+  "rasgos": {
+   "Abduct": "Rapto",
+   "Multiattack": "Ataque múltiple",
+   "Javelin": "Jabalina",
+   "Morningstar": "Lucero del alba",
+   "Quick Grapple": "Agarre rápido"
+  }
+ },
+ "Bugbear Warrior": {
+  "tipo": "Feérico Mediano (trasgo), caótico malvado",
+  "habilidades": "Sigilo +6, Supervivencia +2",
+  "equipo": "armadura de pieles, martillos ligeros (3)",
+  "sentidos": "visión en la oscuridad 18 m; Percepción pasiva 10",
+  "idiomas": "común, goblin",
+  "vd": "1 (200 PX; BC +2)",
+  "rasgos": {
+   "Abduct": "Rapto",
+   "Grab": "Agarre",
+   "Light Hammer": "Martillo ligero"
+  }
+ },
+ "Bulette": {
+  "tipo": "Monstruosidad Grande, sin alineamiento",
+  "habilidades": "Percepción +6",
+  "sentidos": "sentir vibraciones 36 m, visión en la oscuridad 18 m; Percepción pasiva 16",
+  "idiomas": "ninguno",
+  "vd": "5 (1800 PX; BC +3)",
+  "rasgos": {
+   "Multiattack": "Ataque múltiple",
+   "Bite": "Mordisco",
+   "Deadly Leap": "Salto mortífero",
+   "Leap": "Salto"
+  }
+ },
+ "Centaur Trooper": {
+  "tipo": "Feérico Grande, neutral bueno",
+  "habilidades": "Atletismo +6, Percepción +3",
+  "equipo": "arco largo, coraza, pica",
+  "sentidos": "Percepción pasiva 13",
+  "idiomas": "elfo, silvano",
+  "vd": "2 (450 PX; BC +2)",
+  "rasgos": {
+   "Multiattack": "Ataque múltiple",
+   "Pike": "Pica",
+   "Longbow": "Arco largo",
+   "Trampling Charge (Recharge 5–6)": "Carga pisoteadora (recarga 5–6)"
+  }
+ },
+ "Chain Devil": {
+  "tipo": "Infernal Mediano (diablo), legal malvado",
+  "resistencias": "contundente, cortante, frío, perforante",
+  "inmunidades": "fuego, veneno; envenenado",
+  "sentidos": "visión en la oscuridad 36 m (no afectada por la oscuridad mágica); Percepción pasiva 11",
+  "idiomas": "infernal; telepatía 36 m",
+  "vd": "8 (3900 PX; BC +3)",
+  "rasgos": {
+   "Diabolical Restoration": "Recuperación diabólica",
+   "Magic Resistance": "Resistencia mágica",
+   "Multiattack": "Ataque múltiple",
+   "Chain": "Cadena",
+   "Conjure Infernal Chain": "Conjurar cadena infernal",
+   "Unnerving Gaze": "Mirada inquietante"
+  }
+ },
+ "Chimera": {
+  "tipo": "Monstruosidad Grande, caótica malvada",
+  "habilidades": "Percepción +8",
+  "sentidos": "visión en la oscuridad 18 m; Percepción pasiva 18",
+  "idiomas": "entiende dracónico, pero no puede hablar",
+  "vd": "6 (2300 PX; BC +3)",
+  "rasgos": {
+   "Multiattack": "Ataque múltiple",
+   "Bite": "Mordisco",
+   "Claw": "Garra",
+   "Ram": "Embestir",
+   "Fire Breath (Recharge 5–6)": "Aliento de fuego (recarga 5–6)"
+  }
+ },
+ "Chuul": {
+  "tipo": "Aberración Grande, caótica malvada",
+  "habilidades": "Percepción +4",
+  "inmunidades": "veneno; envenenado",
+  "sentidos": "visión en la oscuridad 18 m; Percepción pasiva 14",
+  "idiomas": "entiende habla de las profundidades, pero no puede hablar",
+  "vd": "4 (1100 PX; BC +2)",
+  "rasgos": {
+   "Amphibious": "Anfibio",
+   "Sense Magic": "Sentir magia",
+   "Multiattack": "Ataque múltiple",
+   "Pincer": "Tenaza",
+   "Paralyzing Tentacles": "Tentáculos paralizadores"
+  }
+ },
+ "Clay Golem": {
+  "tipo": "Autómata Grande, sin alineamiento",
+  "resistencias": "contundente, cortante, perforante",
+  "inmunidades": "ácido, psíquico, veneno; asustado, cansancio, envenenado, hechizado, paralizado, petrificado",
+  "sentidos": "visión en la oscuridad 18 m; Percepción pasiva 9",
+  "idiomas": "común y otro cualquiera",
+  "vd": "9 (5000 PX; BC +4)",
+  "rasgos": {
+   "Acid Absorption": "Absorción de ácido",
+   "Berserk": "Berserk",
+   "Immutable Form": "Forma inmutable",
+   "Magic Resistance": "Resistencia mágica",
+   "Multiattack": "Ataque múltiple",
+   "Slam": "Golpe",
+   "Hasten (Recharge 5–6)": "Prisa (recarga 5–6)"
+  }
+ },
+ "Cloaker": {
+  "tipo": "Aberración Grande, caótica neutral",
+  "habilidades": "Sigilo +5",
+  "inmunidades": "asustado",
+  "sentidos": "visión en la oscuridad 36 m; Percepción pasiva 12",
+  "idiomas": "habla de las profundidades, infracomún",
+  "vd": "8 (3900 PX; BC +3)",
+  "rasgos": {
+   "Light Sensitivity": "Sensibilidad a la luz",
+   "Multiattack": "Ataque múltiple",
+   "Attach": "Adherirse",
+   "Tail": "Cola",
+   "Moan": "Gemido",
+   "Phantasms (Recharge after a Short or Long Rest)": "Fantasmas (se recarga tras un descanso corto o largo)"
+  }
+ },
+ "Cloud Giant": {
+  "tipo": "Gigante Enorme, neutral",
+  "habilidades": "Percepción +11, Perspicacia +7",
+  "sentidos": "Percepción pasiva 21",
+  "idiomas": "común, gigante",
+  "vd": "9 (5000 PX; BC +4)",
+  "rasgos": {
+   "Multiattack": "Ataque múltiple",
+   "Thunderous Mace": "Maza atronadora",
+   "Thundercloud": "Nube de tormenta",
+   "Spellcasting": "Lanzamiento de conjuros",
+   "Misty Step": "Paso brumoso"
+  }
+ },
+ "Cockatrice": {
+  "tipo": "Monstruosidad Pequeña, sin alineamiento",
+  "inmunidades": "petrificado",
+  "sentidos": "visión en la oscuridad 18 m; Percepción pasiva 11",
+  "idiomas": "ninguno",
+  "vd": "1/2 (100 PX; BC +2)",
+  "rasgos": {
+   "Petrifying Bite": "Mordisco petrificador"
+  }
+ },
+ "Commoner": {
+  "tipo": "Humanoide Mediano o Pequeño, neutral",
+  "equipo": "garrote",
+  "sentidos": "Percepción pasiva 10",
+  "idiomas": "común",
+  "vd": "0 (10 PX; BC +2)",
+  "rasgos": {
+   "Training": "Entrenamiento",
+   "Club": "Garrote"
+  }
+ },
+ "Copper Dragon Wyrmling": {
+  "tipo": "Dragón Mediano (metálico), caótico bueno",
+  "habilidades": "Percepción +4, Sigilo +3",
+  "inmunidades": "ácido",
+  "sentidos": "visión ciega 3 m, visión en la oscuridad 18 m; Percepción pasiva 14",
+  "idiomas": "dracónico",
+  "vd": "1 (200 PX; BC +2)",
+  "rasgos": {
+   "Rend": "Desgarro",
+   "Acid Breath (Recharge 5–6)": "Aliento ácido (recarga 5–6)",
+   "Slowing Breath": "Aliento ralentizador"
+  }
+ },
+ "Young Copper Dragon": {
+  "tipo": "Dragón Grande (metálico), caótico bueno",
+  "habilidades": "Engaño +5, Percepción +7, Sigilo +4",
+  "inmunidades": "ácido",
+  "sentidos": "visión ciega 9 m, visión en la oscuridad 36 m; Percepción pasiva 17",
+  "idiomas": "común, dracónico",
+  "vd": "7 (2900 PX; BC +3)",
+  "rasgos": {
+   "Multiattack": "Ataque múltiple",
+   "Rend": "Desgarro",
+   "Acid Breath (Recharge 5–6)": "Aliento ácido (recarga 5–6)",
+   "Slowing Breath": "Aliento ralentizador"
+  }
+ },
+ "Adult Copper Dragon": {
+  "tipo": "Dragón Enorme (metálico), caótico bueno",
+  "habilidades": "Engaño +9, Percepción +12, Sigilo +6",
+  "inmunidades": "ácido",
+  "sentidos": "visión ciega 18 m, visión en la oscuridad 36 m; Percepción pasiva 22",
+  "idiomas": "común, dracónico",
+  "vd": "14 (11 500 PX o 13 000 en la guarida; BC +5)",
+  "rasgos": {
+   "Legendary Resistance (3/Day, or 4/Day in Lair)": "Resistencia legendaria (3/día o 4/día en la guarida)",
+   "Multiattack": "Ataque múltiple",
+   "Rend": "Desgarro",
+   "Acid Breath (Recharge 5–6)": "Aliento ácido (recarga 5–6)",
+   "Slowing Breath": "Aliento ralentizador",
+   "Spellcasting": "Lanzamiento de conjuros",
+   "Giggling Magic": "Magia de la risa",
+   "Mind Jolt": "Sacudida mental",
+   "Pounce": "Abalanzarse"
+  }
+ },
+ "Ancient Copper Dragon": {
+  "tipo": "Dragón Gargantuesco (metálico), caótico bueno",
+  "habilidades": "Engaño +13, Percepción +17, Sigilo +8",
+  "inmunidades": "ácido",
+  "sentidos": "visión ciega 18 m, visión en la oscuridad 36 m; Percepción pasiva 27",
+  "idiomas": "común, dracónico",
+  "vd": "21 (33 000 PX o 41 000 en la guarida; BC +7)",
+  "rasgos": {
+   "Legendary Resistance (4/Day, or 5/Day in Lair)": "Resistencia legendaria (4/día o 5/día en la guarida)",
+   "Multiattack": "Ataque múltiple",
+   "Rend": "Desgarro",
+   "Acid Breath (Recharge 5–6)": "Aliento ácido (recarga 5–6)",
+   "Slowing Breath": "Aliento ralentizador",
+   "Spellcasting": "Lanzamiento de conjuros",
+   "Giggling Magic": "Magia de la risa",
+   "Mind Jolt": "Sacudida mental",
+   "Pounce": "Abalanzarse"
+  }
+ },
+ "Couatl": {
+  "tipo": "Celestial Mediano, legal bueno",
+  "resistencias": "contundente, cortante, perforante",
+  "inmunidades": "psíquico, radiante",
+  "sentidos": "visión verdadera 36 m; Percepción pasiva 15",
+  "idiomas": "todos; telepatía 36 m",
+  "vd": "4 (1100 PX; BC +2)",
+  "rasgos": {
+   "Shielded Mind": "Mente protegida",
+   "Bite": "Mordisco",
+   "Constrict": "Constreñir",
+   "Spellcasting": "Lanzamiento de conjuros",
+   "Divine Aid (2/Day)": "Auxilio divino (2/día)"
+  }
+ },
+ "Swarm of Crawling Claws": {
+  "tipo": "Enjambre Mediano de muertos vivientes Diminutos, neutral malvado",
+  "resistencias": "contundente, cortante, perforante",
+  "inmunidades": "necrótico, veneno; agarrado, apresado, asustado, aturdido, cansancio, derribado, envenenado, hechizado, incapacitado, paralizado, petrificado",
+  "sentidos": "visión ciega 9 m; Percepción pasiva 10",
+  "idiomas": "entiende común, pero no puede hablar",
+  "vd": "3 (700 PX; BC +2)",
+  "rasgos": {
+   "Swarm": "Enjambre",
+   "Swarm of Grasping Hands": "Enjambre de manos apresadoras"
+  }
+ },
+ "Cultist": {
+  "tipo": "Humanoide Mediano o Pequeño, neutral",
+  "habilidades": "Engaño +2, Religión +2",
+  "equipo": "armadura de cuero, hoz",
+  "sentidos": "Percepción pasiva 10",
+  "idiomas": "común",
+  "vd": "1/8 (25 PX; BC +2)",
+  "rasgos": {
+   "Ritual Sickle": "Hoz ritual"
+  }
+ },
+ "Cultist Fanatic": {
+  "tipo": "Humanoide Mediano o Pequeño, neutral",
+  "habilidades": "Engaño +3, Persuasión +3, Religión +2",
+  "equipo": "armadura de cuero, símbolo sagrado",
+  "sentidos": "Percepción pasiva 12",
+  "idiomas": "común",
+  "vd": "2 (450 PX; BC +2)",
+  "rasgos": {
+   "Pact Blade": "Cuchilla de pacto",
+   "Spellcasting": "Lanzamiento de conjuros",
+   "Spiritual Weapon (2/Day)": "Arma espiritual (2/día)"
+  }
+ },
+ "Darkmantle": {
+  "tipo": "Aberración Pequeña, sin alineamiento",
+  "habilidades": "Sigilo +3",
+  "sentidos": "visión ciega 18 m; Percepción pasiva 10",
+  "idiomas": "ninguno",
+  "vd": "1/2 (100 PX; BC +2)",
+  "rasgos": {
+   "Crush": "Aplastar",
+   "Darkness Aura (1/Day)": "Aura de oscuridad (1/día)"
+  }
+ },
+ "Death Dog": {
+  "tipo": "Monstruosidad Mediana, neutral malvada",
+  "habilidades": "Percepción +5, Sigilo +4",
+  "inmunidades": "asustado, aturdido, cegado, ensordecido, hechizado, inconsciente",
+  "sentidos": "visión en la oscuridad 36 m; Percepción pasiva 15",
+  "idiomas": "ninguno",
+  "vd": "1 (200 PX; BC +2)",
+  "rasgos": {
+   "Multiattack": "Ataque múltiple",
+   "Bite": "Mordisco"
+  }
+ },
+ "Deva": {
+  "tipo": "Celestial Mediano (ángel), legal bueno",
+  "habilidades": "Percepción +9, Perspicacia +9",
+  "resistencias": "radiante",
+  "inmunidades": "asustado, cansancio, hechizado",
+  "sentidos": "visión en la oscuridad 36 m; Percepción pasiva 19",
+  "idiomas": "todos; telepatía 36 m",
+  "vd": "10 (5900 PX; BC +4)",
+  "rasgos": {
+   "Exalted Restoration": "Recuperación exaltada",
+   "Magic Resistance": "Resistencia mágica",
+   "Multiattack": "Ataque múltiple",
+   "Holy Mace": "Maza sagrada",
+   "Spellcasting": "Lanzamiento de conjuros",
+   "Divine Aid (2/Day)": "Auxilio divino (2/día)"
+  }
+ },
+ "Djinni": {
+  "tipo": "Elemental Grande (genio), neutral",
+  "inmunidades": "relámpago, trueno",
+  "sentidos": "visión en la oscuridad 36 m; Percepción pasiva 13",
+  "idiomas": "primordial (aurano)",
+  "vd": "11 (7200 PX; BC +4)",
+  "rasgos": {
+   "Elemental Restoration": "Recuperación elemental",
+   "Magic Resistance": "Resistencia mágica",
+   "Wishes": "Deseos",
+   "Multiattack": "Ataque múltiple",
+   "Storm Blade": "Hoja tormentosa",
+   "Storm Bolt": "Golpe de tormenta",
+   "Create Whirlwind": "Crear torbellino",
+   "Spellcasting": "Lanzamiento de conjuros"
+  }
+ },
+ "Doppelganger": {
+  "tipo": "Monstruosidad Mediana, neutral",
+  "habilidades": "Engaño +6, Perspicacia +3",
+  "inmunidades": "hechizado",
+  "sentidos": "visión en la oscuridad 18 m; Percepción pasiva 11",
+  "idiomas": "común y otros tres idiomas",
+  "vd": "3 (700 PX; BC +2)",
+  "rasgos": {
+   "Multiattack": "Ataque múltiple",
+   "Slam": "Golpe",
+   "Read Thoughts": "Leer pensamientos",
+   "Unsettling Visage (Recharge 6)": "Rostro inquietante (recarga 6)",
+   "Shape-Shift": "Cambio de forma"
+  }
+ },
+ "Dragon Turtle": {
+  "tipo": "Dragón Gargantuesco, neutral",
+  "resistencias": "fuego",
+  "sentidos": "visión en la oscuridad 36 m; Percepción pasiva 11",
+  "idiomas": "dracónico, primordial (acuano)",
+  "vd": "17 (18 000 PX; BC +6)",
+  "rasgos": {
+   "Amphibious": "Anfibio",
+   "Multiattack": "Ataque múltiple",
+   "Bite": "Mordisco",
+   "Tail": "Cola",
+   "Steam Breath (Recharge 5–6)": "Aliento de vapor (recarga 5–6)"
+  }
+ },
+ "Dretch": {
+  "tipo": "Infernal Pequeño (demonio), caótico malvado",
+  "resistencias": "frío, fuego, relámpago",
+  "inmunidades": "veneno; envenenado",
+  "sentidos": "visión en la oscuridad 18 m; Percepción pasiva 9",
+  "idiomas": "abisal; telepatía 18 m (solo funciona con criaturas que entiendan abisal)",
+  "vd": "1/4 (50 PX; BC +2)",
+  "rasgos": {
+   "Rend": "Desgarro",
+   "Fetid Cloud (1/Day)": "Nube fétida (1/día)"
+  }
+ },
+ "Drider": {
+  "tipo": "Monstruosidad Grande, caótica malvada",
+  "habilidades": "Percepción +6, Sigilo +10",
+  "sentidos": "visión en la oscuridad 36 m; Percepción pasiva 16",
+  "idiomas": "elfo, infracomún",
+  "vd": "6 (2300 PX; BC +3)",
+  "rasgos": {
+   "Spider Climb": "Trepar cual arácnido",
+   "Sunlight Sensitivity": "Sensibilidad a la luz solar",
+   "Web Walker": "Caminar por telarañas",
+   "Multiattack": "Ataque múltiple",
+   "Foreleg": "Pata delantera",
+   "Poison Burst": "Estallido venenoso",
+   "Magic of the Spider Queen (Recharge 5–6)": "Magia de la Reina Araña (recarga 5–6)"
+  }
+ },
+ "Druid": {
+  "tipo": "Humanoide Mediano o Pequeño (druida), neutral",
+  "habilidades": "Medicina +5, Naturaleza +3, Percepción +5",
+  "equipo": "armadura de cuero tachonado",
+  "sentidos": "Percepción pasiva 15",
+  "idiomas": "común, druídico, silvano",
+  "vd": "2 (450 PX; BC +2)",
+  "rasgos": {
+   "Multiattack": "Ataque múltiple",
+   "Vine Staff": "Bastón de enredaderas",
+   "Verdant Wisp": "Voluta verdeante",
+   "Spellcasting": "Lanzamiento de conjuros"
+  }
+ },
+ "Dryad": {
+  "tipo": "Feérico Mediano, neutral",
+  "habilidades": "Percepción +4, Sigilo +5",
+  "sentidos": "visión en la oscuridad 18 m; Percepción pasiva 14",
+  "idiomas": "elfo, silvano",
+  "vd": "1 (200 PX; BC +2)",
+  "rasgos": {
+   "Magic Resistance": "Resistencia mágica",
+   "Speak with Beasts and Plants": "Hablar con las bestias y las plantas",
+   "Multiattack": "Ataque múltiple",
+   "Vine Lash": "Latigazo de enredadera",
+   "Thorn Burst": "Estallido de espinas",
+   "Spellcasting": "Lanzamiento de conjuros",
+   "Tree Stride": "Paso arbóreo"
+  }
+ },
+ "Earth Elemental": {
+  "tipo": "Elemental Grande, neutral",
+  "vulnerabilidades": "trueno",
+  "inmunidades": "veneno; cansancio, envenenado, inconsciente, paralizado, petrificado",
+  "sentidos": "sentir vibraciones 18 m, visión en la oscuridad 18 m; Percepción pasiva 10",
+  "idiomas": "primordial (terrano)",
+  "vd": "5 (1800 PX; BC +3)",
+  "rasgos": {
+   "Earth Glide": "Deslizarse por la tierra",
+   "Siege Monster": "Monstruo de asedio",
+   "Multiattack": "Ataque múltiple",
+   "Slam": "Golpe",
+   "Rock Launch": "Lanzamiento de rocas"
+  }
+ },
+ "Efreeti": {
+  "tipo": "Elemental Grande (genio), neutral",
+  "inmunidades": "fuego",
+  "sentidos": "visión en la oscuridad 36 m; Percepción pasiva 12",
+  "idiomas": "primordial (ígneo)",
+  "vd": "11 (7200 PX; BC +4)",
+  "rasgos": {
+   "Elemental Restoration": "Recuperación elemental",
+   "Magic Resistance": "Resistencia mágica",
+   "Wishes": "Deseos",
+   "Multiattack": "Ataque múltiple",
+   "Heated Blade": "Hoja candente",
+   "Hurl Flame": "Arrojar llama",
+   "Spellcasting": "Lanzamiento de conjuros"
+  }
+ },
+ "Erinyes": {
+  "tipo": "Infernal Mediano (diablo), legal malvado",
+  "habilidades": "Percepción +6, Persuasión +8",
+  "resistencias": "frío",
+  "inmunidades": "fuego, veneno; envenenado",
+  "sentidos": "visión verdadera 36 m; Percepción pasiva 16",
+  "idiomas": "infernal; telepatía 36 m",
+  "vd": "12 (8400 PX; BC +4)",
+  "rasgos": {
+   "Diabolical Restoration": "Recuperación diabólica",
+   "Magic Resistance": "Resistencia mágica",
+   "Magic Rope": "Cuerda mágica",
+   "Multiattack": "Ataque múltiple",
+   "Withering Sword": "Espada marchitadora",
+   "Entangling Rope (Requires Magic Rope)": "Cuerda enmarañadora (requiere la cuerda mágica)",
+   "Parry": "Parada"
+  }
+ },
+ "Ettercap": {
+  "tipo": "Monstruosidad Mediana, neutral malvada",
+  "habilidades": "Percepción +3, Sigilo +4, Supervivencia +3",
+  "sentidos": "visión en la oscuridad 18 m; Percepción pasiva 13",
+  "idiomas": "ninguno",
+  "vd": "2 (450 PX; BC +2)",
+  "rasgos": {
+   "Spider Climb": "Trepar cual arácnido",
+   "Web Walker": "Caminar por telarañas",
+   "Multiattack": "Ataque múltiple",
+   "Bite": "Mordisco",
+   "Claw": "Garra",
+   "Web Strand (Recharge 5–6)": "Hebra de telaraña (recarga 5–6)",
+   "Reel": "Atraer"
+  }
+ },
+ "Ettin": {
+  "tipo": "Gigante Grande, caótico malvado",
+  "habilidades": "Percepción +4",
+  "inmunidades": "asustado, aturdido, cegado, ensordecido, hechizado, inconsciente",
+  "equipo": "hacha de guerra, lucero del alba",
+  "sentidos": "visión en la oscuridad 18 m; Percepción pasiva 14",
+  "idiomas": "gigante",
+  "vd": "4 (1100 PX; BC +2)",
+  "rasgos": {
+   "Multiattack": "Ataque múltiple",
+   "Battleaxe": "Hacha de guerra",
+   "Morningstar": "Lucero del alba"
+  }
+ },
+ "Fire Elemental": {
+  "tipo": "Elemental Grande, neutral",
+  "resistencias": "contundente, cortante, perforante",
+  "inmunidades": "fuego, veneno; agarrado, apresado, cansancio, derribado, envenenado, inconsciente, paralizado, petrificado",
+  "sentidos": "visión en la oscuridad 18 m; Percepción pasiva 10",
+  "idiomas": "primordial (ígneo)",
+  "vd": "5 (1800 PX; BC +3)",
+  "rasgos": {
+   "Fire Aura": "Aura de fuego",
+   "Fire Form": "Forma de fuego",
+   "Illumination": "Iluminación",
+   "Water Susceptibility": "Susceptibilidad al agua",
+   "Multiattack": "Ataque múltiple",
+   "Burn": "Quemadura"
+  }
+ },
+ "Fire Giant": {
+  "tipo": "Gigante Enorme, legal malvado",
+  "habilidades": "Atletismo +11, Percepción +6",
+  "inmunidades": "fuego",
+  "sentidos": "Percepción pasiva 16",
+  "idiomas": "gigante",
+  "vd": "9 (5000 PX; BC +4)",
+  "rasgos": {
+   "Multiattack": "Ataque múltiple",
+   "Flame Sword": "Espada flamígera",
+   "Hammer Throw": "Lanzamiento de martillo"
+  }
+ },
+ "Flesh Golem": {
+  "tipo": "Autómata Mediano, neutral",
+  "inmunidades": "relámpago, veneno; asustado, cansancio, envenenado, hechizado, paralizado, petrificado",
+  "sentidos": "visión en la oscuridad 18 m; Percepción pasiva 10",
+  "idiomas": "entiende común y otro idioma, pero no puede hablar",
+  "vd": "5 (1800 PX; BC +3)",
+  "rasgos": {
+   "Aversion to Fire": "Aversión al fuego",
+   "Berserk": "Berserk",
+   "Immutable Form": "Forma inmutable",
+   "Lightning Absorption": "Absorción de relámpago",
+   "Magic Resistance": "Resistencia mágica",
+   "Multiattack": "Ataque múltiple",
+   "Slam": "Golpe"
+  }
+ },
+ "Frost Giant": {
+  "tipo": "Gigante Enorme, neutral malvado",
+  "habilidades": "Atletismo +9, Percepción +3",
+  "inmunidades": "frío",
+  "sentidos": "Percepción pasiva 13",
+  "idiomas": "gigante",
+  "vd": "8 (3900 PX; BC +3)",
+  "rasgos": {
+   "Multiattack": "Ataque múltiple",
+   "Frost Axe": "Hacha escarchada",
+   "Great Bow": "Gran arco",
+   "War Cry (Recharge 5–6)": "Grito de guerra (recarga 5–6)"
+  }
+ },
+ "Shrieker Fungus": {
+  "tipo": "Planta Mediana, sin alineamiento",
+  "inmunidades": "asustado, cegado, ensordecido, hechizado",
+  "sentidos": "visión ciega 9 m; Percepción pasiva 6",
+  "idiomas": "ninguno",
+  "vd": "0 (0 PX; BC +2)",
+  "rasgos": {
+   "Shriek": "Chillar"
+  }
+ },
+ "Violet Fungus": {
+  "tipo": "Planta Mediana, sin alineamiento",
+  "inmunidades": "asustado, cegado, ensordecido, hechizado",
+  "sentidos": "visión ciega 9 m; Percepción pasiva 6",
+  "idiomas": "ninguno",
+  "vd": "1/4 (50 PX; BC +2)",
+  "rasgos": {
+   "Multiattack": "Ataque múltiple",
+   "Rotting Touch": "Toque putrefacto"
+  }
+ },
+ "Gargoyle": {
+  "tipo": "Elemental Mediano, caótico malvado",
+  "habilidades": "Sigilo +4",
+  "inmunidades": "veneno; cansancio, envenenado, petrificado",
+  "sentidos": "visión en la oscuridad 18 m; Percepción pasiva 10",
+  "idiomas": "primordial (terrano)",
+  "vd": "2 (450 PX; BC +2)",
+  "rasgos": {
+   "Flyby": "Pasar volando",
+   "Multiattack": "Ataque múltiple",
+   "Claw": "Garra"
+  }
+ },
+ "Gelatinous Cube": {
+  "tipo": "Cieno Grande, sin alineamiento",
+  "inmunidades": "ácido; asustado, cansancio, cegado, derribado, ensordecido, hechizado",
+  "sentidos": "visión ciega 18 m; Percepción pasiva 8",
+  "idiomas": "ninguno",
+  "vd": "2 (450 PX; BC +2)",
+  "rasgos": {
+   "Ooze Cube": "Cubo de cieno",
+   "Transparent": "Transparente",
+   "Pseudopod": "Pseudópodo",
+   "Engulf": "Absorber"
+  }
+ },
+ "Ghast": {
+  "tipo": "Muerto viviente Mediano, caótico malvado",
+  "resistencias": "necrótico",
+  "inmunidades": "veneno; cansancio, envenenado, hechizado",
+  "sentidos": "visión en la oscuridad 18 m; Percepción pasiva 10",
+  "idiomas": "común",
+  "vd": "2 (450 PX; BC +2)",
+  "rasgos": {
+   "Stench": "Hedor",
+   "Bite": "Mordisco",
+   "Claw": "Garra"
+  }
+ },
+ "Ghost": {
+  "tipo": "Muerto viviente Mediano, neutral",
+  "resistencias": "ácido, contundente, cortante, frío, fuego, perforante, relámpago, trueno",
+  "inmunidades": "necrótico, veneno; agarrado, apresado, asustado, cansancio, derribado, envenenado, hechizado, paralizado, petrificado",
+  "sentidos": "visión en la oscuridad 18 m; Percepción pasiva 11",
+  "idiomas": "común y otro cualquiera",
+  "vd": "4 (1100 PX; BC +2)",
+  "rasgos": {
+   "Ethereal Sight": "Visión etérea",
+   "Incorporeal Movement": "Movimiento incorpóreo",
+   "Multiattack": "Ataque múltiple",
+   "Withering Touch": "Toque marchitador",
+   "Etherealness": "Etéreo",
+   "Horrific Visage": "Rostro horripilante",
+   "Possession (Recharge 6)": "Poseer (recarga 6)"
+  }
+ },
+ "Ghoul": {
+  "tipo": "Muerto viviente Mediano, caótico malvado",
+  "inmunidades": "veneno; cansancio, envenenado, hechizado",
+  "sentidos": "visión en la oscuridad 18 m; Percepción pasiva 10",
+  "idiomas": "común",
+  "vd": "1 (200 PX; BC +2)",
+  "rasgos": {
+   "Multiattack": "Ataque múltiple",
+   "Bite": "Mordisco",
+   "Claw": "Garra"
+  }
+ },
+ "Gibbering Mouther": {
+  "tipo": "Aberración Mediana, caótica neutral",
+  "inmunidades": "derribado",
+  "sentidos": "visión en la oscuridad 18 m; Percepción pasiva 10",
+  "idiomas": "ninguno",
+  "vd": "2 (450 PX; BC +2)",
+  "rasgos": {
+   "Aberrant Ground": "Suelo aberrante",
+   "Gibbering": "Barbotar",
+   "Bite": "Mordisco",
+   "Blinding Spittle (Recharge 5–6)": "Baba cegadora (recarga 5–6)"
+  }
+ },
+ "Glabrezu": {
+  "tipo": "Infernal Grande (demonio), caótico malvado",
+  "habilidades": "Engaño +7, Percepción +7",
+  "resistencias": "frío, fuego, relámpago",
+  "inmunidades": "veneno; envenenado",
+  "sentidos": "visión verdadera 36 m; Percepción pasiva 17",
+  "idiomas": "abisal; telepatía 36 m",
+  "vd": "9 (5000 PX; BC +4)",
+  "rasgos": {
+   "Demonic Restoration": "Recuperación demoníaca",
+   "Magic Resistance": "Resistencia mágica",
+   "Multiattack": "Ataque múltiple",
+   "Pincer": "Tenaza",
+   "Pummel": "Aporrear",
+   "Spellcasting": "Lanzamiento de conjuros"
+  }
+ },
+ "Gladiator": {
+  "tipo": "Humanoide Mediano o Pequeño, neutral",
+  "habilidades": "Atletismo +10, Interpretación +5",
+  "equipo": "armadura de cuero tachonado, escudo, lanzas (3)",
+  "sentidos": "Percepción pasiva 11",
+  "idiomas": "común",
+  "vd": "5 (1800 PX; BC +3)",
+  "rasgos": {
+   "Multiattack": "Ataque múltiple",
+   "Spear": "Lanza",
+   "Shield Bash": "Golpe con escudo",
+   "Parry": "Parada"
+  }
+ },
+ "Gnoll Warrior": {
+  "tipo": "Infernal Mediano, caótico malvado",
+  "sentidos": "visión en la oscuridad 18 m; Percepción pasiva 10",
+  "idiomas": "gnoll",
+  "vd": "1/2 (100 PX; BC +2)",
+  "rasgos": {
+   "Rend": "Desgarro",
+   "Bone Bow": "Arco óseo",
+   "Rampage (1/Day)": "Rabia (1/día)"
+  }
+ },
+ "Goblin Minion": {
+  "tipo": "Feérico Pequeño (trasgo), caótico neutral",
+  "habilidades": "Sigilo +6",
+  "equipo": "dagas (3)",
+  "sentidos": "visión en la oscuridad 18 m; Percepción pasiva 9",
+  "idiomas": "común, goblin",
+  "vd": "1/8 (25 PX; BC +2)",
+  "rasgos": {
+   "Dagger": "Daga",
+   "Nimble Escape": "Huida veloz"
+  }
+ },
+ "Goblin Warrior": {
+  "tipo": "Feérico Pequeño (trasgo), caótico neutral",
+  "habilidades": "Sigilo +6",
+  "equipo": "arco corto, armadura de cuero, cimitarra, escudo",
+  "sentidos": "visión en la oscuridad 18 m; Percepción pasiva 9",
+  "idiomas": "común, goblin",
+  "vd": "1/4 (50 PX; BC +2)",
+  "rasgos": {
+   "Scimitar": "Cimitarra",
+   "Shortbow": "Arco corto",
+   "Nimble Escape": "Huida veloz"
+  }
+ },
+ "Goblin Boss": {
+  "tipo": "Feérico Pequeño (trasgo), caótico neutral",
+  "habilidades": "Sigilo +6",
+  "equipo": "arco corto, camisa de malla, cimitarra, escudo",
+  "sentidos": "visión en la oscuridad 18 m; Percepción pasiva 9",
+  "idiomas": "común, goblin",
+  "vd": "1 (200 PX; BC +2)",
+  "rasgos": {
+   "Multiattack": "Ataque múltiple",
+   "Scimitar": "Cimitarra",
+   "Shortbow": "Arco corto",
+   "Nimble Escape": "Huida veloz",
+   "Redirect Attack": "Redirigir ataque"
+  }
+ },
+ "Gold Dragon Wyrmling": {
+  "tipo": "Dragón Mediano (metálico), legal bueno",
+  "habilidades": "Percepción +4, Sigilo +4",
+  "inmunidades": "fuego",
+  "sentidos": "visión ciega 3 m, visión en la oscuridad 18 m; Percepción pasiva 14",
+  "idiomas": "dracónico",
+  "vd": "3 (700 PX; BC +2)",
+  "rasgos": {
+   "Amphibious": "Anfibio",
+   "Multiattack": "Ataque múltiple",
+   "Rend": "Desgarro",
+   "Fire Breath (Recharge 5–6)": "Aliento de fuego (recarga 5–6)",
+   "Weakening Breath": "Aliento debilitador"
+  }
+ },
+ "Young Gold Dragon": {
+  "tipo": "Dragón Grande (metálico), legal bueno",
+  "habilidades": "Percepción +9, Perspicacia +5, Persuasión +9, Sigilo +6",
+  "inmunidades": "fuego",
+  "sentidos": "visión ciega 9 m, visión en la oscuridad 36 m; Percepción pasiva 19",
+  "idiomas": "común, dracónico",
+  "vd": "10 (5900 PX; BC +4)",
+  "rasgos": {
+   "Amphibious": "Anfibio",
+   "Multiattack": "Ataque múltiple",
+   "Rend": "Desgarro",
+   "Fire Breath (Recharge 5–6)": "Aliento de fuego (recarga 5–6)",
+   "Weakening Breath": "Aliento debilitador"
+  }
+ },
+ "Adult Gold Dragon": {
+  "tipo": "Dragón Enorme (metálico), legal bueno",
+  "habilidades": "Percepción +14, Perspicacia +8, Persuasión +13, Sigilo +8",
+  "inmunidades": "fuego",
+  "sentidos": "visión ciega 18 m, visión en la oscuridad 36 m; Percepción pasiva 24",
+  "idiomas": "común, dracónico",
+  "vd": "17 (18 000 PX o 20 000 en la guarida; BC +6)",
+  "rasgos": {
+   "Amphibious": "Anfibio",
+   "Legendary Resistance (3/Day, or 4/Day in Lair)": "Resistencia legendaria (3/día o 4/día en la guarida)",
+   "Multiattack": "Ataque múltiple",
+   "Rend": "Desgarro",
+   "Fire Breath (Recharge 5–6)": "Aliento de fuego (recarga 5–6)",
+   "Spellcasting": "Lanzamiento de conjuros",
+   "Weakening Breath": "Aliento debilitador",
+   "Banish": "Desterrar",
+   "Guiding Light": "Luz guía",
+   "Pounce": "Abalanzarse"
+  }
+ },
+ "Ancient Gold Dragon": {
+  "tipo": "Dragón Gargantuesco (metálico), legal bueno",
+  "habilidades": "Percepción +17, Perspicacia +10, Persuasión +16, Sigilo +9",
+  "inmunidades": "fuego",
+  "sentidos": "visión ciega 18 m, visión en la oscuridad 36 m; Percepción pasiva 27",
+  "idiomas": "común, dracónico",
+  "vd": "24 (62 000 PX o 75 000 en la guarida; BC +7)",
+  "rasgos": {
+   "Amphibious": "Anfibio",
+   "Legendary Resistance (4/Day, or 5/Day in Lair)": "Resistencia legendaria (4/día o 5/día en la guarida)",
+   "Multiattack": "Ataque múltiple",
+   "Rend": "Desgarro",
+   "Fire Breath (Recharge 5–6)": "Aliento de fuego (recarga 5–6)",
+   "Spellcasting": "Lanzamiento de conjuros",
+   "Weakening Breath": "Aliento debilitador",
+   "Banish": "Desterrar",
+   "Guiding Light": "Luz guía",
+   "Pounce": "Abalanzarse"
+  }
+ },
+ "Gorgon": {
+  "tipo": "Autómata Grande, sin alineamiento",
+  "habilidades": "Percepción +7",
+  "inmunidades": "cansancio, petrificado",
+  "sentidos": "visión en la oscuridad 18 m; Percepción pasiva 17",
+  "idiomas": "ninguno",
+  "vd": "5 (1800 PX; BC +3)",
+  "rasgos": {
+   "Gore": "Cornada",
+   "Petrifying Breath (Recharge 5–6)": "Aliento petrificador (recarga 5–6)",
+   "Trample": "Arrollar"
+  }
+ },
+ "Gray Ooze": {
+  "tipo": "Cieno Mediano, sin alineamiento",
+  "habilidades": "Sigilo +2",
+  "resistencias": "ácido, frío, fuego",
+  "inmunidades": "agarrado, apresado, asustado, cansancio, cegado, derribado, ensordecido, hechizado",
+  "sentidos": "visión ciega 18 m; Percepción pasiva 8",
+  "idiomas": "ninguno",
+  "vd": "1/2 (100 PX; BC +2)",
+  "rasgos": {
+   "Amorphous": "Amorfo",
+   "Corrosive Form": "Forma corrosiva",
+   "Pseudopod": "Pseudópodo"
+  }
+ },
+ "Green Dragon Wyrmling": {
+  "tipo": "Dragón Mediano (cromático), legal malvado",
+  "habilidades": "Percepción +4, Sigilo +3",
+  "inmunidades": "veneno; envenenado",
+  "sentidos": "visión ciega 3 m, visión en la oscuridad 18 m; Percepción pasiva 14",
+  "idiomas": "dracónico",
+  "vd": "2 (450 PX; BC +2)",
+  "rasgos": {
+   "Amphibious": "Anfibio",
+   "Multiattack": "Ataque múltiple",
+   "Rend": "Desgarro",
+   "Poison Breath (Recharge 5–6)": "Aliento venenoso (recarga 5–6)"
+  }
+ },
+ "Young Green Dragon": {
+  "tipo": "Dragón Grande (cromático), legal malvado",
+  "habilidades": "Engaño +5, Percepción +7, Sigilo +4",
+  "inmunidades": "veneno; envenenado",
+  "sentidos": "visión ciega 9 m, visión en la oscuridad 36 m; Percepción pasiva 17",
+  "idiomas": "común, dracónico",
+  "vd": "8 (3900 PX; BC +3)",
+  "rasgos": {
+   "Amphibious": "Anfibio",
+   "Multiattack": "Ataque múltiple",
+   "Rend": "Desgarro",
+   "Poison Breath (Recharge 5–6)": "Aliento venenoso (recarga 5–6)"
+  }
+ },
+ "Adult Green Dragon": {
+  "tipo": "Dragón Enorme (cromático), legal malvado",
+  "habilidades": "Engaño +9, Percepción +12, Persuasión +9, Sigilo +6",
+  "inmunidades": "veneno; envenenado",
+  "sentidos": "visión ciega 18 m, visión en la oscuridad 36 m; Percepción pasiva 22",
+  "idiomas": "común, dracónico",
+  "vd": "15 (13 000 PX o 15 000 en la guarida; BC +5)",
+  "rasgos": {
+   "Amphibious": "Anfibio",
+   "Legendary Resistance (3/Day, or 4/Day in Lair)": "Resistencia legendaria (3/día o 4/día en la guarida)",
+   "Multiattack": "Ataque múltiple",
+   "Rend": "Desgarro",
+   "Poison Breath (Recharge 5–6)": "Aliento venenoso (recarga 5–6)",
+   "Spellcasting": "Lanzamiento de conjuros",
+   "Mind Invasion": "Invasión mental",
+   "Noxious Miasma": "Miasma venenoso",
+   "Pounce": "Abalanzarse"
+  }
+ },
+ "Ancient Green Dragon": {
+  "tipo": "Dragón Gargantuesco (cromático), legal malvado",
+  "habilidades": "Engaño +13, Percepción +17, Persuasión +13, Sigilo +8",
+  "inmunidades": "veneno; envenenado",
+  "sentidos": "visión ciega 18 m, visión en la oscuridad 36 m; Percepción pasiva 27",
+  "idiomas": "común, dracónico",
+  "vd": "22 (41 000 PX o 50 000 en la guarida; BC +7)",
+  "rasgos": {
+   "Amphibious": "Anfibio",
+   "Legendary Resistance (4/Day, or 5/Day in Lair)": "Resistencia legendaria (4/día o 5/día en la guarida)",
+   "Multiattack": "Ataque múltiple",
+   "Rend": "Desgarro",
+   "Poison Breath (Recharge 5–6)": "Aliento venenoso (recarga 5–6)",
+   "Spellcasting": "Lanzamiento de conjuros",
+   "Mind Invasion": "Invasión mental",
+   "Noxious Miasma": "Miasma venenoso",
+   "Pounce": "Abalanzarse"
+  }
+ },
+ "Green Hag": {
+  "tipo": "Feérico Mediano, neutral malvado",
+  "habilidades": "Conocimiento arcano +5, Engaño +4, Percepción +4, Sigilo +3",
+  "sentidos": "visión en la oscuridad 18 m; Percepción pasiva 14",
+  "idiomas": "común, elfo, silvano",
+  "vd": "3 (700 PX; BC +2)",
+  "rasgos": {
+   "Amphibious": "Anfibia",
+   "Coven Magic": "Magia del aquelarre",
+   "Mimicry": "Imitación",
+   "Multiattack": "Ataque múltiple",
+   "Claw": "Garra",
+   "Spellcasting": "Lanzamiento de conjuros"
+  }
+ },
+ "Grick": {
+  "tipo": "Aberración Mediana, sin alineamiento",
+  "habilidades": "Sigilo +4",
+  "sentidos": "visión en la oscuridad 18 m; Percepción pasiva 12",
+  "idiomas": "ninguno",
+  "vd": "2 (450 PX; BC +2)",
+  "rasgos": {
+   "Multiattack": "Ataque múltiple",
+   "Beak": "Pico",
+   "Tentacles": "Tentáculos"
+  }
+ },
+ "Griffon": {
+  "tipo": "Monstruosidad Grande, sin alineamiento",
+  "habilidades": "Percepción +5",
+  "sentidos": "visión en la oscuridad 18 m; Percepción pasiva 15",
+  "idiomas": "ninguno",
+  "vd": "2 (450 PX; BC +2)",
+  "rasgos": {
+   "Multiattack": "Ataque múltiple",
+   "Rend": "Desgarro"
+  }
+ },
+ "Grimlock": {
+  "tipo": "Aberración Mediana, neutral malvada",
+  "habilidades": "Atletismo +5, Percepción +3, Sigilo +5",
+  "sentidos": "visión ciega 9 m; Percepción pasiva 13",
+  "idiomas": "ninguno",
+  "vd": "1/4 (50 PX; BC +2)",
+  "rasgos": {
+   "Bone Cudgel": "Garrote óseo"
+  }
+ },
+ "Guardian Naga": {
+  "tipo": "Celestial Grande, legal bueno",
+  "habilidades": "Conocimiento arcano +11, Historia +11, Religión +11",
+  "inmunidades": "veneno; apresado, envenenado, hechizado, paralizado",
+  "sentidos": "visión en la oscuridad 18 m; Percepción pasiva 14",
+  "idiomas": "celestial, común",
+  "vd": "10 (5900 PX; BC +4)",
+  "rasgos": {
+   "Celestial Restoration": "Recuperación celestial",
+   "Multiattack": "Ataque múltiple",
+   "Bite": "Mordisco",
+   "Poisonous Spittle": "Saliva venenosa",
+   "Spellcasting": "Lanzamiento de conjuros"
+  }
+ },
+ "Guard": {
+  "tipo": "Humanoide Mediano o Pequeño, neutral",
+  "habilidades": "Percepción +2",
+  "equipo": "camisa de malla, escudo, lanza",
+  "sentidos": "Percepción pasiva 12",
+  "idiomas": "común",
+  "vd": "1/8 (25 PX; BC +2)",
+  "rasgos": {
+   "Spear": "Lanza"
+  }
+ },
+ "Guard Captain": {
+  "tipo": "Humanoide Mediano o Pequeño, neutral",
+  "habilidades": "Atletismo +6, Percepción +4",
+  "equipo": "coraza, escudo, espada larga, jabalinas (6)",
+  "sentidos": "Percepción pasiva 14",
+  "idiomas": "común",
+  "vd": "4 (1100 PX; BC +2)",
+  "rasgos": {
+   "Multiattack": "Ataque múltiple",
+   "Javelin": "Jabalina",
+   "Longsword": "Espada larga"
+  }
+ },
+ "Half-Dragon": {
+  "tipo": "Dragón Mediano, neutral",
+  "habilidades": "Atletismo +7, Percepción +5, Sigilo +5",
+  "resistencias": "tipo de daño elegido para el atributo Origen dracónico más adelante",
+  "sentidos": "visión ciega 3 m, visión en la oscuridad 18 m; Percepción pasiva 15",
+  "idiomas": "común, dracónico",
+  "vd": "5 (1800 PX; BC +3)",
+  "rasgos": {
+   "Draconic Origin": "Origen dracónico",
+   "Multiattack": "Ataque múltiple",
+   "Claw": "Garra",
+   "Dragon’s Breath (Recharge 5–6)": "Aliento de dragón (recarga 5–6)",
+   "Leap": "Salto"
+  }
+ },
+ "Harpy": {
+  "tipo": "Monstruosidad Mediana, caótica malvada",
+  "sentidos": "Percepción pasiva 10",
+  "idiomas": "común",
+  "vd": "1 (200 PX; BC +2)",
+  "rasgos": {
+   "Claw": "Garra",
+   "Luring Song": "Canción tentadora"
+  }
+ },
+ "Hell Hound": {
+  "tipo": "Infernal Mediano, legal malvado",
+  "habilidades": "Percepción +5",
+  "inmunidades": "fuego",
+  "sentidos": "visión en la oscuridad 18 m; Percepción pasiva 15",
+  "idiomas": "entiende infernal, pero no puede hablar",
+  "vd": "3 (700 PX; BC +2)",
+  "rasgos": {
+   "Pack Tactics": "Atacar en manada",
+   "Multiattack": "Ataque múltiple",
+   "Bite": "Mordisco",
+   "Fire Breath (Recharge 5–6)": "Aliento de fuego (recarga 5–6)"
+  }
+ },
+ "Hezrou": {
+  "tipo": "Infernal Grande (demonio), caótico malvado",
+  "resistencias": "frío, fuego, relámpago",
+  "inmunidades": "veneno; envenenado",
+  "sentidos": "visión en la oscuridad 36 m; Percepción pasiva 11",
+  "idiomas": "abisal; telepatía 36 m",
+  "vd": "8 (3900 PX; BC +3)",
+  "rasgos": {
+   "Demonic Restoration": "Recuperación demoníaca",
+   "Magic Resistance": "Resistencia mágica",
+   "Stench": "Hedor",
+   "Multiattack": "Ataque múltiple",
+   "Rend": "Desgarro",
+   "Leap": "Salto"
+  }
+ },
+ "Hill Giant": {
+  "tipo": "Gigante Enorme, caótico malvado",
+  "habilidades": "Percepción +2",
+  "sentidos": "Percepción pasiva 12",
+  "idiomas": "gigante",
+  "vd": "5 (1800 PX; BC +3)",
+  "rasgos": {
+   "Multiattack": "Ataque múltiple",
+   "Tree Club": "Árbol garrote",
+   "Trash Lob": "Lanzamiento de basura"
+  }
+ },
+ "Hippogriff": {
+  "tipo": "Monstruosidad Grande, sin alineamiento",
+  "habilidades": "Percepción +5",
+  "sentidos": "Percepción pasiva 15",
+  "idiomas": "ninguno",
+  "vd": "1 (200 PX; BC +2)",
+  "rasgos": {
+   "Flyby": "Pasar volando",
+   "Multiattack": "Ataque múltiple",
+   "Rend": "Desgarro"
+  }
+ },
+ "Hobgoblin Warrior": {
+  "tipo": "Feérico Mediano (trasgo), legal malvado",
+  "equipo": "arco largo, escudo, espada larga, media armadura",
+  "sentidos": "visión en la oscuridad 18 m; Percepción pasiva 10",
+  "idiomas": "común, goblin",
+  "vd": "1/2 (100 PX; BC +2)",
+  "rasgos": {
+   "Pack Tactics": "Atacar en grupo",
+   "Longsword": "Espada larga",
+   "Longbow": "Arco largo"
+  }
+ },
+ "Hobgoblin Captain": {
+  "tipo": "Feérico Mediano (trasgo), legal malvado",
+  "equipo": "arco largo, espadón, media armadura",
+  "sentidos": "visión en la oscuridad 18 m; Percepción pasiva 10",
+  "idiomas": "común, goblin",
+  "vd": "3 (700 PX; BC +2)",
+  "rasgos": {
+   "Aura of Authority": "Aura de autoridad",
+   "Multiattack": "Ataque múltiple",
+   "Greatsword": "Espadón",
+   "Longbow": "Arco largo"
+  }
+ },
+ "Homunculus": {
+  "tipo": "Autómata Diminuto, neutral",
+  "inmunidades": "veneno; envenenado, hechizado",
+  "sentidos": "visión en la oscuridad 18 m; Percepción pasiva 10",
+  "idiomas": "entiende común y otro idioma, pero no puede hablar",
+  "vd": "0 (10 PX; BC +2)",
+  "rasgos": {
+   "Telepathic Bond": "Enlace telepático",
+   "Bite": "Mordisco"
+  }
+ },
+ "Horned Devil": {
+  "tipo": "Infernal Grande (diablo), legal malvado",
+  "resistencias": "frío",
+  "inmunidades": "fuego, veneno; envenenado",
+  "sentidos": "visión en la oscuridad 45 m (no afectada por la oscuridad mágica); Percepción pasiva 13",
+  "idiomas": "infernal; telepatía 36 m",
+  "vd": "11 (7200 PX; BC +4)",
+  "rasgos": {
+   "Diabolical Restoration": "Recuperación diabólica",
+   "Magic Resistance": "Resistencia mágica",
+   "Multiattack": "Ataque múltiple",
+   "Searing Fork": "Horca abrasadora",
+   "Hurl Flame": "Arrojar llama",
+   "Infernal Tail": "Cola infernal"
+  }
+ },
+ "Hydra": {
+  "tipo": "Monstruosidad Enorme, sin alineamiento",
+  "habilidades": "Percepción +6",
+  "inmunidades": "asustado, aturdido, cegado, ensordecido, hechizado, inconsciente",
+  "sentidos": "visión en la oscuridad 18 m; Percepción pasiva 16",
+  "idiomas": "ninguno",
+  "vd": "8 (3900 PX; BC +3)",
+  "rasgos": {
+   "Hold Breath": "Aguantar la respiración",
+   "Multiple Heads": "Múltiples cabezas",
+   "Reactive Heads": "Cabezas reactivas",
+   "Multiattack": "Ataque múltiple",
+   "Bite": "Mordisco"
+  }
+ },
+ "Ice Devil": {
+  "tipo": "Infernal Grande (diablo), legal malvado",
+  "habilidades": "Percepción +7, Perspicacia +7, Persuasión +9",
+  "inmunidades": "frío, fuego, veneno; envenenado",
+  "sentidos": "visión ciega 36 m; Percepción pasiva 17",
+  "idiomas": "infernal; telepatía 36 m",
+  "vd": "14 (11 500 PX; BC +5)",
+  "rasgos": {
+   "Diabolical Restoration": "Recuperación diabólica",
+   "Magic Resistance": "Resistencia mágica",
+   "Multiattack": "Ataque múltiple",
+   "Ice Spear": "Lanza de hielo",
+   "Tail": "Cola",
+   "Ice Wall (Recharge 6)": "Muro gélido (recarga 6)"
+  }
+ },
+ "Imp": {
+  "tipo": "Infernal Diminuto (diablo), legal malvado",
+  "habilidades": "Engaño +4, Perspicacia +3, Sigilo +5",
+  "resistencias": "frío",
+  "inmunidades": "fuego, veneno; envenenado",
+  "sentidos": "visión en la oscuridad 36 m (no afectada por la oscuridad mágica); Percepción pasiva 11",
+  "idiomas": "común, infernal",
+  "vd": "1 (200 PX; BC +2)",
+  "rasgos": {
+   "Magic Resistance": "Resistencia mágica",
+   "Sting": "Aguijón",
+   "Invisibility": "Invisibilidad",
+   "Shape-Shift": "Cambio de forma"
+  }
+ },
+ "Incubus": {
+  "tipo": "Infernal Mediano, neutral malvado",
+  "habilidades": "Engaño +9, Percepción +5, Perspicacia +5, Persuasión +9, Sigilo +7",
+  "resistencias": "frío, fuego, psíquico, veneno",
+  "sentidos": "visión en la oscuridad 18 m; Percepción pasiva 15",
+  "idiomas": "abisal, común, infernal; telepatía 18 m",
+  "vd": "4 (1100 PX; BC +2)",
+  "rasgos": {
+   "Succubus Form": "Forma de súcubo",
+   "Multiattack": "Ataque múltiple",
+   "Restless Touch": "Toque inquietante",
+   "Spellcasting": "Lanzamiento de conjuros",
+   "Nightmare (Recharge 6)": "Pesadilla (recarga 6)"
+  }
+ },
+ "Invisible Stalker": {
+  "tipo": "Elemental Grande, neutral",
+  "habilidades": "Percepción +8, Sigilo +10",
+  "resistencias": "contundente, cortante, perforante",
+  "inmunidades": "veneno; agarrado, apresado, cansancio, derribado, envenenado, inconsciente, paralizado, petrificado",
+  "sentidos": "visión en la oscuridad 18 m; Percepción pasiva 18",
+  "idiomas": "común, primordial (aurano)",
+  "vd": "6 (2300 PX; BC +3)",
+  "rasgos": {
+   "Air Form": "Forma de aire",
+   "Invisibility": "Invisibilidad",
+   "Multiattack": "Ataque múltiple",
+   "Wind Swipe": "Zarpazo de viento",
+   "Vortex": "Vórtice"
+  }
+ },
+ "Iron Golem": {
+  "tipo": "Autómata Grande, sin alineamiento",
+  "inmunidades": "fuego, psíquico, veneno; asustado, cansancio, envenenado, hechizado, paralizado, petrificado",
+  "sentidos": "visión en la oscuridad 36 m; Percepción pasiva 10",
+  "idiomas": "entiende común y otros dos idiomas, pero no puede hablar",
+  "vd": "16 (15 000 PX; BC +5)",
+  "rasgos": {
+   "Fire Absorption": "Absorción de fuego",
+   "Immutable Form": "Forma inmutable",
+   "Magic Resistance": "Resistencia mágica",
+   "Multiattack": "Ataque múltiple",
+   "Bladed Arm": "Brazo cuchilla",
+   "Fiery Bolt": "Rayo ardiente",
+   "Poison Breath (Recharge 6)": "Aliento venenoso (recarga 6)"
+  }
+ },
+ "Knight": {
+  "tipo": "Humanoide Mediano o Pequeño, neutral",
+  "inmunidades": "asustado",
+  "equipo": "armadura de placas, ballesta pesada, espadón",
+  "sentidos": "Percepción pasiva 10",
+  "idiomas": "común y otro cualquiera",
+  "vd": "3 (700 PX; BC +2)",
+  "rasgos": {
+   "Multiattack": "Ataque múltiple",
+   "Greatsword": "Espadón",
+   "Heavy Crossbow": "Ballesta pesada",
+   "Parry": "Parada"
+  }
+ },
+ "Kobold Warrior": {
+  "tipo": "Dragón Pequeño, neutral",
+  "equipo": "dagas (3)",
+  "sentidos": "visión en la oscuridad 18 m; Percepción pasiva 8",
+  "idiomas": "común, dracónico",
+  "vd": "1/8 (25 PX; BC +2)",
+  "rasgos": {
+   "Pack Tactics": "Atacar en manada",
+   "Sunlight Sensitivity": "Sensibilidad a la luz solar",
+   "Dagger": "Daga"
+  }
+ },
+ "Kraken": {
+  "tipo": "Monstruosidad Gargantuesca (titán), caótica malvada",
+  "habilidades": "Historia +13, Percepción +11",
+  "inmunidades": "frío, relámpago; agarrado, apresado, asustado, paralizado",
+  "sentidos": "visión verdadera 36 m; Percepción pasiva 21",
+  "idiomas": "entiende abisal, celestial, infernal y primordial, pero no puede hablar; telepatía 36 m",
+  "vd": "23 (50 000 PX o 62 000 en la guarida; BC +7)",
+  "rasgos": {
+   "Amphibious": "Anfibio",
+   "Legendary Resistance (4/Day, or 5/Day in Lair)": "Resistencia legendaria (4/día o 5/día en la guarida)",
+   "Siege Monster": "Monstruo de asedio",
+   "Multiattack": "Ataque múltiple",
+   "Tentacle": "Tentáculo",
+   "Fling": "Lanzar",
+   "Lightning Strike": "Relámpago",
+   "Swallow": "Engullir",
+   "Storm Bolt": "Golpe de tormenta",
+   "Toxic Ink": "Tinta tóxica"
+  }
+ },
+ "Lamia": {
+  "tipo": "Infernal Grande, caótico malvado",
+  "habilidades": "Engaño +7, Perspicacia +4, Sigilo +5",
+  "sentidos": "visión en la oscuridad 18 m; Percepción pasiva 12",
+  "idiomas": "abisal, común",
+  "vd": "4 (1100 PX; BC +2)",
+  "rasgos": {
+   "Multiattack": "Ataque múltiple",
+   "Claw": "Garra",
+   "Corrupting Touch": "Toque corruptor",
+   "Spellcasting": "Lanzamiento de conjuros",
+   "Leap": "Salto"
+  }
+ },
+ "Lemure": {
+  "tipo": "Infernal Mediano (diablo), legal malvado",
+  "resistencias": "frío",
+  "inmunidades": "fuego, veneno; asustado, envenenado, hechizado",
+  "sentidos": "visión en la oscuridad 36 m (no afectada por la oscuridad mágica); Percepción pasiva 10",
+  "idiomas": "entiende infernal, pero no puede hablar",
+  "vd": "0 (10 PX; BC +2)",
+  "rasgos": {
+   "Hellish Restoration": "Recuperación en los Infiernos",
+   "Vile Slime": "Baba repulsiva"
+  }
+ },
+ "Lich": {
+  "tipo": "Muerto viviente Mediano (mago), neutral malvado",
+  "habilidades": "Conocimiento arcano +19, Historia +12, Percepción +9, Perspicacia +9",
+  "resistencias": "frío, relámpago",
+  "inmunidades": "necrótico, veneno; asustado, cansancio, envenenado, hechizado, paralizado",
+  "equipo": "saquito de componentes",
+  "sentidos": "visión verdadera 36 m; Percepción pasiva 19",
+  "idiomas": "todos",
+  "vd": "21 (33 000 PX o 41 000 en la guarida; BC +7)",
+  "rasgos": {
+   "Legendary Resistance (4/Day, or 5/Day in Lair)": "Resistencia legendaria (4/día o 5/día en la guarida)",
+   "Spirit Jar": "Recipiente espiritual",
+   "Multiattack": "Ataque múltiple",
+   "Eldritch Burst": "Estallido sobrenatural",
+   "Paralyzing Touch": "Toque paralizante",
+   "Spellcasting": "Lanzamiento de conjuros",
+   "Protective Magic": "Magia protectora",
+   "Deathly Teleport": "Teletransporte letal",
+   "Disrupt Life": "Perturbar vida",
+   "Frightening Gaze": "Mirada aterradora"
+  }
+ },
+ "Mage": {
+  "tipo": "Humanoide Mediano o Pequeño (mago), neutral",
+  "habilidades": "Conocimiento arcano +6, Historia +6, Percepción +4",
+  "equipo": "varita",
+  "sentidos": "Percepción pasiva 14",
+  "idiomas": "común y otros tres idiomas",
+  "vd": "6 (2300 PX; BC +3)",
+  "rasgos": {
+   "Multiattack": "Ataque múltiple",
+   "Arcane Burst": "Estallido arcano",
+   "Spellcasting": "Lanzamiento de conjuros",
+   "Misty Step (3/Day)": "Paso brumoso (3/día)",
+   "Protective Magic (3/Day)": "Magia protectora (3/día)"
+  }
+ },
+ "Archmage": {
+  "tipo": "Humanoide Mediano o Pequeño (mago), neutral",
+  "habilidades": "Conocimiento arcano +13, Historia +9, Percepción +6",
+  "inmunidades": "psíquico; hechizado (con mente en blanco)",
+  "equipo": "varita",
+  "sentidos": "Percepción pasiva 16",
+  "idiomas": "común y otros cinco idiomas",
+  "vd": "12 (8000 PX; BC +4)",
+  "rasgos": {
+   "Magic Resistance": "Resistencia mágica",
+   "Multiattack": "Ataque múltiple",
+   "Arcane Burst": "Estallido arcano",
+   "Spellcasting": "Lanzamiento de conjuros",
+   "Misty Step (3/Day)": "Paso brumoso (3/día)",
+   "Protective Magic (3/Day)": "Magia protectora (3/día)"
+  }
+ },
+ "Magmin": {
+  "tipo": "Elemental Pequeño, caótico neutral",
+  "inmunidades": "fuego",
+  "sentidos": "visión en la oscuridad 18 m; Percepción pasiva 10",
+  "idiomas": "primordial (ígneo)",
+  "vd": "1/2 (100 PX; BC +2)",
+  "rasgos": {
+   "Death Burst": "Explotar al morir",
+   "Touch": "Toque",
+   "Ignited Illumination": "Iluminación ardiente"
+  }
+ },
+ "Manticore": {
+  "tipo": "Monstruosidad Grande, legal malvada",
+  "sentidos": "visión en la oscuridad 18 m; Percepción pasiva 11",
+  "idiomas": "común",
+  "vd": "3 (700 PX; BC +2)",
+  "rasgos": {
+   "Multiattack": "Ataque múltiple",
+   "Rend": "Desgarro",
+   "Tail Spike": "Púas de cola"
+  }
+ },
+ "Marilith": {
+  "tipo": "Infernal Grande (demonio), caótico malvado",
+  "habilidades": "Percepción +8",
+  "resistencias": "frío, fuego, relámpago",
+  "inmunidades": "veneno; envenenado",
+  "sentidos": "visión verdadera 36 m; Percepción pasiva 18",
+  "idiomas": "abisal; telepatía 36 m",
+  "vd": "16 (15 000 PX; BC +5)",
+  "rasgos": {
+   "Demonic Restoration": "Recuperación demoníaca",
+   "Magic Resistance": "Resistencia mágica",
+   "Reactive": "Reactiva",
+   "Multiattack": "Ataque múltiple",
+   "Pact Blade": "Cuchilla de pacto",
+   "Constrict": "Constreñir",
+   "Teleport (Recharge 5–6)": "Teletransporte (recarga 5–6)",
+   "Parry": "Parada"
+  }
+ },
+ "Medusa": {
+  "tipo": "Monstruosidad Mediana, legal malvada",
+  "habilidades": "Engaño +5, Percepción +4, Sigilo +6",
+  "sentidos": "visión en la oscuridad 45 m; Percepción pasiva 14",
+  "idiomas": "común y otro cualquiera",
+  "vd": "6 (2300 PX; BC +3)",
+  "rasgos": {
+   "Multiattack": "Ataque múltiple",
+   "Claw": "Garra",
+   "Snake Hair": "Pelo de serpientes",
+   "Poison Ray": "Rayo venenoso",
+   "Petrifying Gaze (Recharge 5–6)": "Mirada petrificadora (recarga 5–6)"
+  }
+ },
+ "Dust Mephit": {
+  "tipo": "Elemental Pequeño, neutral malvado",
+  "habilidades": "Percepción +2, Sigilo +4",
+  "vulnerabilidades": "fuego",
+  "inmunidades": "veneno; cansancio, envenenado",
+  "sentidos": "visión en la oscuridad 18 m; Percepción pasiva 12",
+  "idiomas": "primordial (aurano, terrano)",
+  "vd": "1/2 (100 PX; BC +2)",
+  "rasgos": {
+   "Death Burst": "Explotar al morir",
+   "Claw": "Garra",
+   "Blinding Breath (Recharge 6)": "Aliento cegador (recarga 6)",
+   "Sleep (1/Day)": "Dormir (1/día)"
+  }
+ },
+ "Ice Mephit": {
+  "tipo": "Elemental Pequeño, neutral malvado",
+  "habilidades": "Percepción +2, Sigilo +3",
+  "vulnerabilidades": "fuego",
+  "inmunidades": "frío, veneno; cansancio, envenenado",
+  "sentidos": "visión en la oscuridad 18 m; Percepción pasiva 12",
+  "idiomas": "primordial (acuano, aurano)",
+  "vd": "1/2 (100 PX; BC +2)",
+  "rasgos": {
+   "Death Burst": "Explotar al morir",
+   "Claw": "Garra",
+   "Fog Cloud (1/Day)": "Nube de oscurecimiento (1/día)",
+   "Frost Breath (Recharge 6)": "Aliento de escarcha (recarga 6)"
+  }
+ },
+ "Magma Mephit": {
+  "tipo": "Elemental Pequeño, neutral malvado",
+  "habilidades": "Sigilo +3",
+  "vulnerabilidades": "frío",
+  "inmunidades": "fuego, veneno; cansancio, envenenado",
+  "sentidos": "visión en la oscuridad 18 m; Percepción pasiva 10",
+  "idiomas": "primordial (ígneo, terrano)",
+  "vd": "1/2 (100 PX; BC +2)",
+  "rasgos": {
+   "Death Burst": "Explotar al morir",
+   "Claw": "Garra",
+   "Fire Breath (Recharge 6)": "Aliento de fuego (recarga 6)"
+  }
+ },
+ "Steam Mephit": {
+  "tipo": "Elemental Pequeño, neutral malvado",
+  "habilidades": "Sigilo +2",
+  "inmunidades": "fuego, veneno; cansancio, envenenado",
+  "sentidos": "visión en la oscuridad 18 m; Percepción pasiva 10",
+  "idiomas": "primordial (acuano, ígneo)",
+  "vd": "1/4 (50 PX; BC +2)",
+  "rasgos": {
+   "Blurred Form": "Forma borrosa",
+   "Death Burst": "Explotar al morir",
+   "Claw": "Garra",
+   "Steam Breath (Recharge 6)": "Aliento de vapor (recarga 6)"
+  }
+ },
+ "Merfolk Skirmisher": {
+  "tipo": "Elemental Mediano, neutral",
+  "sentidos": "Percepción pasiva 12",
+  "idiomas": "común, primordial (acuano)",
+  "vd": "1/8 (25 PX; BC +2)",
+  "rasgos": {
+   "Amphibious": "Anfibio",
+   "Ocean Spear": "Lanza marina"
+  }
+ },
+ "Merrow": {
+  "tipo": "Monstruosidad Grande, caótica malvada",
+  "sentidos": "visión en la oscuridad 18 m; Percepción pasiva 10",
+  "idiomas": "abisal, primordial (acuano)",
+  "vd": "2 (450 PX; BC +2)",
+  "rasgos": {
+   "Amphibious": "Anfibio",
+   "Multiattack": "Ataque múltiple",
+   "Bite": "Mordisco",
+   "Claw": "Garra",
+   "Harpoon": "Arpón"
+  }
+ },
+ "Mimic": {
+  "tipo": "Monstruosidad Mediana, neutral",
+  "habilidades": "Sigilo +5",
+  "inmunidades": "ácido; derribado",
+  "sentidos": "visión en la oscuridad 18 m; Percepción pasiva 11",
+  "idiomas": "ninguno",
+  "vd": "2 (450 PX; BC +2)",
+  "rasgos": {
+   "Adhesive (Object Form Only)": "Adhesivo (solo con forma de objeto)",
+   "Bite": "Mordisco",
+   "Pseudopod": "Pseudópodo",
+   "Shape-Shift": "Cambio de forma"
+  }
+ },
+ "Minotaur of Baphomet": {
+  "tipo": "Monstruosidad Grande, caótica malvada",
+  "habilidades": "Percepción +7, Supervivencia +7",
+  "sentidos": "visión en la oscuridad 18 m; Percepción pasiva 17",
+  "idiomas": "abisal",
+  "vd": "3 (700 PX; BC +2)",
+  "rasgos": {
+   "Abyssal Glaive": "Guja abisal",
+   "Gore (Recharge 5–6)": "Cornada (recarga 5–6)"
+  }
+ },
+ "Mummy": {
+  "tipo": "Muerto viviente Mediano o Pequeño, legal malvado",
+  "vulnerabilidades": "fuego",
+  "inmunidades": "necrótico, veneno; asustado, cansancio, envenenado, hechizado, paralizado",
+  "sentidos": "visión en la oscuridad 18 m; Percepción pasiva 11",
+  "idiomas": "común y otros dos idiomas",
+  "vd": "3 (700 PX; BC +2)",
+  "rasgos": {
+   "Multiattack": "Ataque múltiple",
+   "Rotting Fist": "Puño putrefacto",
+   "Dreadful Glare": "Mirada espantosa"
+  }
+ },
+ "Mummy Lord": {
+  "tipo": "Muerto viviente Mediano o Pequeño (clérigo), legal malvado",
+  "habilidades": "Historia +5, Percepción +9, Religión +5",
+  "vulnerabilidades": "fuego",
+  "inmunidades": "necrótico, veneno; asustado, cansancio, envenenado, hechizado, paralizado",
+  "sentidos": "visión verdadera 18 m; Percepción pasiva 19",
+  "idiomas": "común y otros tres idiomas",
+  "vd": "15 (13 000 PX o 15 000 en la guarida; BC +5)",
+  "rasgos": {
+   "Legendary Resistance (3/Day, or 4/Day in Lair)": "Resistencia legendaria (3/día o 4/día en la guarida)",
+   "Magic Resistance": "Resistencia mágica",
+   "Undead Restoration": "Recuperación de muerto viviente",
+   "Multiattack": "Ataque múltiple",
+   "Rotting Fist": "Puño putrefacto",
+   "Channel Negative Energy": "Canalizar energía negativa",
+   "Dreadful Glare": "Mirada espantosa",
+   "Spellcasting": "Lanzamiento de conjuros",
+   "Whirlwind of Sand": "Torbellino de arena",
+   "Dread Command": "Orden terrorífica",
+   "Glare": "Mirar con furia",
+   "Necrotic Strike": "Golpe necrótico"
+  }
+ },
+ "Nalfeshnee": {
+  "tipo": "Infernal Grande (demonio), caótico malvado",
+  "resistencias": "frío, fuego, relámpago",
+  "inmunidades": "veneno; asustado, envenenado",
+  "sentidos": "visión verdadera 36 m; Percepción pasiva 11",
+  "idiomas": "abisal; telepatía 36 m",
+  "vd": "13 (10 000 PX; BC +5)",
+  "rasgos": {
+   "Demonic Restoration": "Recuperación demoníaca",
+   "Magic Resistance": "Resistencia mágica",
+   "Multiattack": "Ataque múltiple",
+   "Rend": "Desgarro",
+   "Teleport": "Teletransporte",
+   "Horror Nimbus (Recharge 5–6)": "Nimbo horrible (recarga 5–6)",
+   "Pursuit": "Persecución"
+  }
+ },
+ "Night Hag": {
+  "tipo": "Infernal Mediano, neutral malvado",
+  "habilidades": "Engaño +6, Percepción +5, Perspicacia +5, Sigilo +5",
+  "resistencias": "frío, fuego",
+  "inmunidades": "hechizado",
+  "sentidos": "visión en la oscuridad 36 m; Percepción pasiva 15",
+  "idiomas": "abisal, común, infernal, primordial",
+  "vd": "5 (1800 PX; BC +3)",
+  "rasgos": {
+   "Coven Magic": "Magia del aquelarre",
+   "Magic Resistance": "Resistencia mágica",
+   "Soul Bag": "Bolsa de almas",
+   "Multiattack": "Ataque múltiple",
+   "Claw": "Garra",
+   "Nightmare Haunting (1/Day; Requires Soul Bag)": "Provocar pesadillas (1/día; requiere una bolsa de almas)",
+   "Spellcasting": "Lanzamiento de conjuros",
+   "Shape-Shift": "Cambio de forma"
+  }
+ },
+ "Nightmare": {
+  "tipo": "Infernal Grande, neutral malvado",
+  "inmunidades": "fuego",
+  "sentidos": "Percepción pasiva 11",
+  "idiomas": "entiende abisal, común e infernal, pero no puede hablar",
+  "vd": "3 (700 PX; BC +2)",
+  "rasgos": {
+   "Confer Fire Resistance": "Otorgar resistencia al fuego",
+   "Illumination": "Iluminación",
+   "Hooves": "Cascos",
+   "Ethereal Stride": "Trote etéreo"
+  }
+ },
+ "Noble": {
+  "tipo": "Humanoide Mediano o Pequeño, neutral",
+  "habilidades": "Engaño +5, Perspicacia +4, Persuasión +5",
+  "equipo": "coraza, estoque",
+  "sentidos": "Percepción pasiva 12",
+  "idiomas": "común y otros dos idiomas",
+  "vd": "1/8 (25 PX; BC +2)",
+  "rasgos": {
+   "Rapier": "Estoque",
+   "Parry": "Parada"
+  }
+ },
+ "Ochre Jelly": {
+  "tipo": "Cieno Grande, sin alineamiento",
+  "resistencias": "ácido",
+  "inmunidades": "cortante, relámpago; agarrado, apresado, asustado, cansancio, derribado, ensordecido, hechizado",
+  "sentidos": "visión ciega 18 m; Percepción pasiva 8",
+  "idiomas": "ninguno",
+  "vd": "2 (450 PX; BC +2)",
+  "rasgos": {
+   "Amorphous": "Amorfa",
+   "Spider Climb": "Trepar cual arácnido",
+   "Pseudopod": "Pseudópodo",
+   "Split": "Dividirse"
+  }
+ },
+ "Ogre": {
+  "tipo": "Gigante Grande, caótico malvado",
+  "equipo": "garrote grande, jabalinas (3)",
+  "sentidos": "visión en la oscuridad 18 m; Percepción pasiva 8",
+  "idiomas": "común, gigante",
+  "vd": "2 (450 PX; BC +2)",
+  "rasgos": {
+   "Greatclub": "Garrote grande",
+   "Javelin": "Jabalina"
+  }
+ },
+ "Oni": {
+  "tipo": "Infernal Grande, legal malvado",
+  "habilidades": "Conocimiento arcano +5, Engaño +8, Percepción +4",
+  "resistencias": "frío",
+  "sentidos": "visión en la oscuridad 18 m; Percepción pasiva 14",
+  "idiomas": "común, gigante",
+  "vd": "7 (2900 PX; BC +3)",
+  "rasgos": {
+   "Regeneration": "Regeneración",
+   "Multiattack": "Ataque múltiple",
+   "Claw": "Garra",
+   "Nightmare Ray": "Rayo de pesadilla",
+   "Shape-Shift": "Cambio de forma",
+   "Spellcasting": "Lanzamiento de conjuros",
+   "Invisibility": "Invisibilidad"
+  }
+ },
+ "Otyugh": {
+  "tipo": "Aberración Grande, neutral",
+  "sentidos": "visión en la oscuridad 36 m; Percepción pasiva 11",
+  "idiomas": "otyugh; telepatía 36 m (no permite que la criatura receptora responda telepáticamente)",
+  "vd": "5 (1800 PX; BC +3)",
+  "rasgos": {
+   "Multiattack": "Ataque múltiple",
+   "Bite": "Mordisco",
+   "Tentacle": "Tentáculo",
+   "Tentacle Slam": "Golpe con tentáculo"
+  }
+ },
+ "Owlbear": {
+  "tipo": "Monstruosidad Grande, sin alineamiento",
+  "habilidades": "Percepción +5",
+  "sentidos": "visión en la oscuridad 18 m; Percepción pasiva 15",
+  "idiomas": "ninguno",
+  "vd": "3 (700 PX; BC +2)",
+  "rasgos": {
+   "Multiattack": "Ataque múltiple",
+   "Rend": "Desgarro"
+  }
+ },
+ "Pegasus": {
+  "tipo": "Celestial Grande, caótico bueno",
+  "habilidades": "Percepción +6",
+  "sentidos": "Percepción pasiva 16",
+  "idiomas": "entiende celestial, común, elfo y silvano, pero no puede hablar",
+  "vd": "2 (450 PX; BC +2)",
+  "rasgos": {
+   "Hooves": "Cascos"
+  }
+ },
+ "Phase Spider": {
+  "tipo": "Monstruosidad Grande, sin alineamiento",
+  "habilidades": "Sigilo +7",
+  "sentidos": "visión en la oscuridad 18 m; Percepción pasiva 10",
+  "idiomas": "ninguno",
+  "vd": "3 (700 PX; BC +2)",
+  "rasgos": {
+   "Ethereal Sight": "Visión etérea",
+   "Spider Climb": "Trepar cual arácnido",
+   "Web Walker": "Caminar por telarañas",
+   "Multiattack": "Ataque múltiple",
+   "Bite": "Mordisco",
+   "Ethereal Jaunt": "Salto etéreo"
+  }
+ },
+ "Pirate": {
+  "tipo": "Humanoide Mediano o Pequeño, neutral",
+  "equipo": "armadura de cuero, dagas (6)",
+  "sentidos": "Percepción pasiva 11",
+  "idiomas": "común y otro cualquiera",
+  "vd": "1 (200 PX; BC +2)",
+  "rasgos": {
+   "Multiattack": "Ataque múltiple",
+   "Dagger": "Daga",
+   "Enthralling Panache": "Garbo cautivador"
+  }
+ },
+ "Pirate Captain": {
+  "tipo": "Humanoide Mediano o Pequeño, neutral",
+  "habilidades": "Acrobacias +7, Percepción +5",
+  "equipo": "estoque, pistola",
+  "sentidos": "Percepción pasiva 15",
+  "idiomas": "común y otro cualquiera",
+  "vd": "6 (2300 PX; BC +3)",
+  "rasgos": {
+   "Multiattack": "Ataque múltiple",
+   "Rapier": "Estoque",
+   "Pistol": "Pistola",
+   "Captain’s Charm": "Encanto de capitán",
+   "Riposte": "Contraataque"
+  }
+ },
+ "Pit Fiend": {
+  "tipo": "Infernal Grande (diablo), legal malvado",
+  "habilidades": "Percepción +10, Persuasión +19",
+  "resistencias": "frío",
+  "inmunidades": "fuego, veneno; envenenado",
+  "sentidos": "visión verdadera 36 m; Percepción pasiva 20",
+  "idiomas": "infernal; telepatía 36 m",
+  "vd": "20 (25 000 PX; BC +6)",
+  "rasgos": {
+   "Diabolical Restoration": "Recuperación diabólica",
+   "Fear Aura": "Aura de miedo",
+   "Legendary Resistance (4/Day)": "Resistencia legendaria (4/día)",
+   "Magic Resistance": "Resistencia mágica",
+   "Multiattack": "Ataque múltiple",
+   "Bite": "Mordisco",
+   "Devilish Claw": "Garra diabólica",
+   "Fiery Mace": "Maza ardiente",
+   "Hellfire Spellcasting (Recharge 4–6)": "Lanzamiento de conjuros de fuego infernal (recarga 4–6)"
+  }
+ },
+ "Planetar": {
+  "tipo": "Celestial Grande (ángel), legal bueno",
+  "habilidades": "Percepción +11",
+  "resistencias": "radiante",
+  "inmunidades": "asustado, cansancio, hechizado",
+  "sentidos": "visión verdadera 36 m; Percepción pasiva 21",
+  "idiomas": "todos; telepatía 36 m",
+  "vd": "16 (15 000 PX; BC +5)",
+  "rasgos": {
+   "Divine Awareness": "Percepción divina",
+   "Exalted Restoration": "Recuperación exaltada",
+   "Magic Resistance": "Resistencia mágica",
+   "Multiattack": "Ataque múltiple",
+   "Radiant Sword": "Espada radiante",
+   "Holy Burst": "Estallido sagrado",
+   "Spellcasting": "Lanzamiento de conjuros",
+   "Divine Aid (2/Day)": "Auxilio divino (2/día)"
+  }
+ },
+ "Priest Acolyte": {
+  "tipo": "Humanoide Mediano o Pequeño (clérigo), neutral",
+  "habilidades": "Medicina +4, Religión +2",
+  "equipo": "camisa de malla, maza, símbolo sagrado",
+  "sentidos": "Percepción pasiva 12",
+  "idiomas": "común",
+  "vd": "1/4 (50 PX; BC +2)",
+  "rasgos": {
+   "Mace": "Maza",
+   "Radiant Flame": "Llama radiante",
+   "Spellcasting": "Lanzamiento de conjuros",
+   "Divine Aid (1/Day)": "Auxilio divino (1/día)"
+  }
+ },
+ "Priest": {
+  "tipo": "Humanoide Mediano o Pequeño (clérigo), neutral",
+  "habilidades": "Medicina +7, Percepción +5, Religión +5",
+  "equipo": "camisa de malla, maza, símbolo sagrado",
+  "sentidos": "Percepción pasiva 15",
+  "idiomas": "común y otro cualquiera",
+  "vd": "2 (450 PX; BC +2)",
+  "rasgos": {
+   "Multiattack": "Ataque múltiple",
+   "Mace": "Maza",
+   "Radiant Flame": "Llama radiante",
+   "Spellcasting": "Lanzamiento de conjuros",
+   "Divine Aid (3/Day)": "Auxilio divino (3/día)"
+  }
+ },
+ "Pseudodragon": {
+  "tipo": "Dragón Diminuto, neutral bueno",
+  "habilidades": "Percepción +5, Sigilo +4",
+  "sentidos": "visión ciega 3 m, visión en la oscuridad 18 m; Percepción pasiva 15",
+  "idiomas": "entiende común y dracónico, pero no puede hablar",
+  "vd": "1/4 (50 PX; BC +2)",
+  "rasgos": {
+   "Magic Resistance": "Resistencia mágica",
+   "Multiattack": "Ataque múltiple",
+   "Bite": "Mordisco",
+   "Sting": "Aguijón"
+  }
+ },
+ "Purple Worm": {
+  "tipo": "Monstruosidad Gargantuesca, sin alineamiento",
+  "sentidos": "sentir vibraciones 18 m, visión ciega 9 m; Percepción pasiva 9",
+  "idiomas": "ninguno",
+  "vd": "15 (13 000 PX; BC +5)",
+  "rasgos": {
+   "Tunneler": "Excavador",
+   "Multiattack": "Ataque múltiple",
+   "Bite": "Mordisco",
+   "Tail Stinger": "Aguijón de la cola",
+   "Swallow": "Engullir"
+  }
+ },
+ "Quasit": {
+  "tipo": "Infernal Diminuto (demonio), caótico malvado",
+  "habilidades": "Sigilo +5",
+  "resistencias": "frío, fuego, relámpago",
+  "inmunidades": "veneno; envenenado",
+  "sentidos": "visión en la oscuridad 36 m; Percepción pasiva 10",
+  "idiomas": "abisal, común",
+  "vd": "1 (200 PX; BC +2)",
+  "rasgos": {
+   "Magic Resistance": "Resistencia mágica",
+   "Rend": "Desgarro",
+   "Invisibility": "Invisibilidad",
+   "Scare (1/Day)": "Asustar (1/día)",
+   "Shape-Shift": "Cambio de forma"
+  }
+ },
+ "Rakshasa": {
+  "tipo": "Infernal Mediano, legal malvado",
+  "habilidades": "Engaño +10, Percepción +8, Perspicacia +8",
+  "vulnerabilidades": "daño perforante de armas empuñadas por criaturas bajo el efecto de un conjuro bendición",
+  "inmunidades": "asustado, hechizado",
+  "sentidos": "visión verdadera 18 m; Percepción pasiva 18",
+  "idiomas": "común, infernal",
+  "vd": "13 (10 000 PX; BC +5)",
+  "rasgos": {
+   "Greater Magic Resistance": "Resistencia mágica superior",
+   "Fiendish Restoration": "Recuperación infernal",
+   "Multiattack": "Ataque múltiple",
+   "Cursed Touch": "Toque maldito",
+   "Baleful Command (Recharge 5–6)": "Orden siniestra (recarga 5–6)",
+   "Spellcasting": "Lanzamiento de conjuros"
+  }
+ },
+ "Red Dragon Wyrmling": {
+  "tipo": "Dragón Mediano (cromático), caótico malvado",
+  "habilidades": "Percepción +4, Sigilo +2",
+  "inmunidades": "fuego",
+  "sentidos": "visión ciega 3 m, visión en la oscuridad 18 m; Percepción pasiva 14",
+  "idiomas": "dracónico",
+  "vd": "4 (1100 PX; BC +2)",
+  "rasgos": {
+   "Multiattack": "Ataque múltiple",
+   "Rend": "Desgarro",
+   "Fire Breath (Recharge 5–6)": "Aliento de fuego (recarga 5–6)"
+  }
+ },
+ "Young Red Dragon": {
+  "tipo": "Dragón Grande (cromático), caótico malvado",
+  "habilidades": "Percepción +8, Sigilo +4",
+  "inmunidades": "fuego",
+  "sentidos": "visión ciega 9 m, visión en la oscuridad 36 m; Percepción pasiva 18",
+  "idiomas": "común, dracónico",
+  "vd": "10 (5900 PX; BC +4)",
+  "rasgos": {
+   "Multiattack": "Ataque múltiple",
+   "Rend": "Desgarro",
+   "Fire Breath (Recharge 5–6)": "Aliento de fuego (recarga 5–6)"
+  }
+ },
+ "Adult Red Dragon": {
+  "tipo": "Dragón Enorme (cromático), caótico malvado",
+  "habilidades": "Percepción +13, Sigilo +6",
+  "inmunidades": "fuego",
+  "sentidos": "visión ciega 18 m, visión en la oscuridad 36 m; Percepción pasiva 23",
+  "idiomas": "común, dracónico",
+  "vd": "17 (18 000 PX o 20 000 en la guarida; BC +6)",
+  "rasgos": {
+   "Legendary Resistance (3/Day, or 4/Day in Lair)": "Resistencia legendaria (3/día o 4/día en la guarida)",
+   "Multiattack": "Ataque múltiple",
+   "Rend": "Desgarro",
+   "Fire Breath (Recharge 5–6)": "Aliento de fuego (recarga 5–6)",
+   "Spellcasting": "Lanzamiento de conjuros",
+   "Commanding Presence": "Presencia imponente",
+   "Fiery Rays": "Rayos ardientes",
+   "Pounce": "Abalanzarse"
+  }
+ },
+ "Ancient Red Dragon": {
+  "tipo": "Dragón Gargantuesco (cromático), caótico malvado",
+  "habilidades": "Percepción +16, Sigilo +7",
+  "inmunidades": "fuego",
+  "sentidos": "visión ciega 18 m, visión en la oscuridad 36 m; Percepción pasiva 26",
+  "idiomas": "común, dracónico",
+  "vd": "24 (62 000 PX o 75 000 en la guarida; BC +7)",
+  "rasgos": {
+   "Legendary Resistance (4/Day, or 5/Day in Lair)": "Resistencia legendaria (4/día o 5/día en la guarida)",
+   "Multiattack": "Ataque múltiple",
+   "Rend": "Desgarro",
+   "Fire Breath (Recharge 5–6)": "Aliento de fuego (recarga 5–6)",
+   "Spellcasting": "Lanzamiento de conjuros",
+   "Commanding Presence": "Presencia imponente",
+   "Fiery Rays": "Rayos ardientes",
+   "Pounce": "Abalanzarse"
+  }
+ },
+ "Remorhaz": {
+  "tipo": "Monstruosidad Enorme, sin alineamiento",
+  "inmunidades": "frío, fuego",
+  "sentidos": "sentir vibraciones 18 m, visión en la oscuridad 18 m; Percepción pasiva 10",
+  "idiomas": "ninguno",
+  "vd": "11 (7200 PX; BC +4)",
+  "rasgos": {
+   "Heat Aura": "Aura de calor",
+   "Bite": "Mordisco",
+   "Swallow": "Engullir"
+  }
+ },
+ "Roc": {
+  "tipo": "Monstruosidad Gargantuesca, sin alineamiento",
+  "habilidades": "Percepción +8",
+  "sentidos": "Percepción pasiva 18",
+  "idiomas": "ninguno",
+  "vd": "11 (7200 PX; BC +4)",
+  "rasgos": {
+   "Multiattack": "Ataque múltiple",
+   "Beak": "Pico",
+   "Talons": "Garras",
+   "Swoop (Recharge 5–6)": "Caída en picado (recarga 5–6)"
+  }
+ },
+ "Roper": {
+  "tipo": "Aberración Grande, neutral malvada",
+  "habilidades": "Percepción +6, Sigilo +5",
+  "sentidos": "visión en la oscuridad 18 m; Percepción pasiva 16",
+  "idiomas": "ninguno",
+  "vd": "5 (1800 PX; BC +3)",
+  "rasgos": {
+   "Spider Climb": "Trepar cual arácnido",
+   "Multiattack": "Ataque múltiple",
+   "Bite": "Mordisco",
+   "Tentacle": "Tentáculo",
+   "Reel": "Atraer"
+  }
+ },
+ "Rust Monster": {
+  "tipo": "Monstruosidad Mediana, sin alineamiento",
+  "sentidos": "visión en la oscuridad 18 m; Percepción pasiva 11",
+  "idiomas": "ninguno",
+  "vd": "1/2 (100 PX; BC +2)",
+  "rasgos": {
+   "Iron Scent": "Olfatear hierro",
+   "Multiattack": "Ataque múltiple",
+   "Bite": "Mordisco",
+   "Antennae": "Antenas",
+   "Destroy Metal": "Destruir metal",
+   "Reflexive Antennae": "Antenas reflexivas"
+  }
+ },
+ "Sahuagin Warrior": {
+  "tipo": "Infernal Mediano, legal malvado",
+  "habilidades": "Percepción +5",
+  "resistencias": "ácido, frío",
+  "sentidos": "visión en la oscuridad 36 m; Percepción pasiva 15",
+  "idiomas": "sahuagin",
+  "vd": "1/2 (100 PX; BC +2)",
+  "rasgos": {
+   "Blood Frenzy": "Frenesí sangriento",
+   "Limited Amphibiousness": "Parcialmente anfibio",
+   "Shark Telepathy": "Telepatía con tiburones",
+   "Multiattack": "Ataque múltiple",
+   "Claw": "Garra",
+   "Aquatic Charge": "Carga acuática"
+  }
+ },
+ "Salamander": {
+  "tipo": "Elemental Grande, neutral malvado",
+  "vulnerabilidades": "frío",
+  "inmunidades": "fuego",
+  "sentidos": "visión en la oscuridad 18 m; Percepción pasiva 10",
+  "idiomas": "primordial (ígneo)",
+  "vd": "5 (1800 PX; BC +3)",
+  "rasgos": {
+   "Fire Aura": "Aura de fuego",
+   "Multiattack": "Ataque múltiple",
+   "Flame Spear": "Lanza de llamas",
+   "Constrict": "Constreñir"
+  }
+ },
+ "Satyr": {
+  "tipo": "Feérico Mediano, caótico neutral",
+  "habilidades": "Interpretación +6, Percepción +2, Sigilo +5",
+  "sentidos": "Percepción pasiva 12",
+  "idiomas": "común, elfo, silvano",
+  "vd": "1/2 (100 PX; BC +2)",
+  "rasgos": {
+   "Magic Resistance": "Resistencia mágica",
+   "Hooves": "Cascos",
+   "Mockery": "Burla"
+  }
+ },
+ "Scout": {
+  "tipo": "Humanoide Mediano o Pequeño, neutral",
+  "habilidades": "Naturaleza +4, Percepción +5, Sigilo +6, Supervivencia +5",
+  "equipo": "arco largo, armadura de cuero, espada corta",
+  "sentidos": "Percepción pasiva 15",
+  "idiomas": "común y otro cualquiera",
+  "vd": "1/2 (100 PX; BC +2)",
+  "rasgos": {
+   "Multiattack": "Ataque múltiple",
+   "Shortsword": "Espada corta",
+   "Longbow": "Arco largo"
+  }
+ },
+ "Sea Hag": {
+  "tipo": "Feérico Mediano, caótico malvado",
+  "sentidos": "visión en la oscuridad 18 m; Percepción pasiva 11",
+  "idiomas": "común, gigante, primordial (acuano)",
+  "vd": "2 (450 PX; BC +2)",
+  "rasgos": {
+   "Amphibious": "Anfibia",
+   "Coven Magic": "Magia del aquelarre",
+   "Vile Appearance": "Apariencia vil",
+   "Claw": "Garra",
+   "Death Glare (Recharge 5–6)": "Mirada mortal (recarga 5–6)",
+   "Illusory Appearance": "Apariencia ilusoria"
+  }
+ },
+ "Shadow": {
+  "tipo": "Muerto viviente Mediano, caótico malvado",
+  "habilidades": "Sigilo +6",
+  "vulnerabilidades": "radiante",
+  "resistencias": "ácido, frío, fuego, relámpago, trueno",
+  "inmunidades": "necrótico, veneno; agarrado, apresado, asustado, cansancio, derribado, envenenado, inconsciente, paralizado, petrificado",
+  "sentidos": "visión en la oscuridad 18 m; Percepción pasiva 10",
+  "idiomas": "ninguno",
+  "vd": "1/2 (100 PX; BC +2)",
+  "rasgos": {
+   "Amorphous": "Amorfa",
+   "Sunlight Weakness": "Debilidad a la luz solar",
+   "Draining Swipe": "Zarpazo debilitador",
+   "Shadow Stealth": "Esconderse en las sombras"
+  }
+ },
+ "Shambling Mound": {
+  "tipo": "Planta Grande, sin alineamiento",
+  "habilidades": "Sigilo +3",
+  "resistencias": "frío, fuego",
+  "inmunidades": "relámpago; cansancio, ensordecido",
+  "sentidos": "visión ciega 18 m; Percepción pasiva 10",
+  "idiomas": "ninguno",
+  "vd": "5 (1800 PX; BC +3)",
+  "rasgos": {
+   "Lightning Absorption": "Absorción de relámpago",
+   "Multiattack": "Ataque múltiple",
+   "Charged Tendril": "Zarcillo cargado",
+   "Engulf": "Absorber"
+  }
+ },
+ "Shield Guardian": {
+  "tipo": "Autómata Grande, sin alineamiento",
+  "inmunidades": "veneno; asustado, cansancio, envenenado, hechizado, paralizado, petrificado",
+  "sentidos": "visión ciega 3 m, visión en la oscuridad 18 m; Percepción pasiva 10",
+  "idiomas": "entiende las órdenes recibidas en cualquier idioma, pero no puede hablar",
+  "vd": "7 (2900 PX; BC +3)",
+  "rasgos": {
+   "Bound": "Vínculo",
+   "Regeneration": "Regeneración",
+   "Spell Storing": "Almacenar conjuros",
+   "Multiattack": "Ataque múltiple",
+   "Fist": "Puñetazo",
+   "Protection": "Protección"
+  }
+ },
+ "Silver Dragon Wyrmling": {
+  "tipo": "Dragón Mediano (metálico), legal bueno",
+  "habilidades": "Percepción +4, Sigilo +2",
+  "inmunidades": "frío",
+  "sentidos": "visión ciega 3 m, visión en la oscuridad 18 m; Percepción pasiva 14",
+  "idiomas": "dracónico",
+  "vd": "2 (450 PX; BC +2)",
+  "rasgos": {
+   "Multiattack": "Ataque múltiple",
+   "Rend": "Desgarro",
+   "Cold Breath (Recharge 5–6)": "Aliento gélido (recarga 5–6)",
+   "Paralyzing Breath": "Aliento paralizante"
+  }
+ },
+ "Young Silver Dragon": {
+  "tipo": "Dragón Grande (metálico), legal bueno",
+  "habilidades": "Historia +6, Percepción +8, Sigilo +4",
+  "inmunidades": "frío",
+  "sentidos": "visión ciega 9 m, visión en la oscuridad 36 m; Percepción pasiva 18",
+  "idiomas": "común, dracónico",
+  "vd": "9 (5000 PX; BC +4)",
+  "rasgos": {
+   "Multiattack": "Ataque múltiple",
+   "Rend": "Desgarro",
+   "Cold Breath (Recharge 5–6)": "Aliento gélido (recarga 5–6)",
+   "Paralyzing Breath": "Aliento paralizante"
+  }
+ },
+ "Adult Silver Dragon": {
+  "tipo": "Dragón Enorme (metálico), legal bueno",
+  "habilidades": "Historia +8, Percepción +11, Sigilo +5",
+  "inmunidades": "frío",
+  "sentidos": "visión ciega 18 m, visión en la oscuridad 36 m; Percepción pasiva 21",
+  "idiomas": "común, dracónico",
+  "vd": "16 (15 000 PX o 18 000 en la guarida; BC +5)",
+  "rasgos": {
+   "Legendary Resistance (3/Day, or 4/Day in Lair)": "Resistencia legendaria (3/día o 4/día en la guarida)",
+   "Multiattack": "Ataque múltiple",
+   "Rend": "Desgarro",
+   "Cold Breath (Recharge 5–6)": "Aliento gélido (recarga 5–6)",
+   "Paralyzing Breath": "Aliento paralizante",
+   "Spellcasting": "Lanzamiento de conjuros",
+   "Chill": "Congelar",
+   "Cold Gale": "Vendaval helado",
+   "Pounce": "Abalanzarse"
+  }
+ },
+ "Ancient Silver Dragon": {
+  "tipo": "Dragón Gargantuesco (metálico), legal bueno",
+  "habilidades": "Historia +11, Percepción +16, Sigilo +7",
+  "inmunidades": "frío",
+  "sentidos": "visión ciega 18 m, visión en la oscuridad 36 m; Percepción pasiva 26",
+  "idiomas": "común, dracónico",
+  "vd": "23 (50 000 PX o 62 000 en la guarida; BC +7)",
+  "rasgos": {
+   "Legendary Resistance (4/Day, or 5/Day in Lair)": "Resistencia legendaria (4/día o 5/día en la guarida)",
+   "Multiattack": "Ataque múltiple",
+   "Rend": "Desgarro",
+   "Cold Breath (Recharge 5–6)": "Aliento gélido (recarga 5–6)",
+   "Paralyzing Breath": "Aliento paralizante",
+   "Spellcasting": "Lanzamiento de conjuros",
+   "Chill": "Congelar",
+   "Cold Gale": "Vendaval helado",
+   "Pounce": "Abalanzarse"
+  }
+ },
+ "Skeleton": {
+  "tipo": "Muerto viviente Mediano, legal malvado",
+  "vulnerabilidades": "contundente",
+  "inmunidades": "veneno; cansancio, envenenado",
+  "equipo": "arco corto, espada corta",
+  "sentidos": "visión en la oscuridad 18 m; Percepción pasiva 9",
+  "idiomas": "entiende común y otro idioma, pero no puede hablar",
+  "vd": "1/4 (50 PX; BC +2)",
+  "rasgos": {
+   "Shortsword": "Espada corta",
+   "Shortbow": "Arco corto"
+  }
+ },
+ "Warhorse Skeleton": {
+  "tipo": "Muerto viviente Grande, legal malvado",
+  "vulnerabilidades": "contundente",
+  "inmunidades": "veneno; cansancio, envenenado",
+  "sentidos": "visión en la oscuridad 18 m; Percepción pasiva 9",
+  "idiomas": "ninguno",
+  "vd": "1/2 (100 PX; BC +2)",
+  "rasgos": {
+   "Hooves": "Cascos"
+  }
+ },
+ "Minotaur Skeleton": {
+  "tipo": "Muerto viviente Grande, legal malvado",
+  "vulnerabilidades": "contundente",
+  "inmunidades": "veneno; cansancio, envenenado",
+  "sentidos": "visión en la oscuridad 18 m; Percepción pasiva 9",
+  "idiomas": "entiende abisal, pero no puede hablar",
+  "vd": "2 (450 PX; BC +2)",
+  "rasgos": {
+   "Gore": "Cornada",
+   "Slam": "Golpe"
+  }
+ },
+ "Solar": {
+  "tipo": "Celestial Grande (ángel), legal bueno",
+  "habilidades": "Percepción +14",
+  "inmunidades": "veneno, radiante; asustado, cansancio, envenenado, hechizado",
+  "sentidos": "visión verdadera 36 m; Percepción pasiva 24",
+  "idiomas": "todos; telepatía 36 m",
+  "vd": "21 (33 000 PX; BC +7)",
+  "rasgos": {
+   "Divine Awareness": "Percepción divina",
+   "Exalted Restoration": "Recuperación exaltada",
+   "Legendary Resistance (4/Day)": "Resistencia legendaria (4/día)",
+   "Magic Resistance": "Resistencia mágica",
+   "Multiattack": "Ataque múltiple",
+   "Flying Sword": "Espada voladora",
+   "Slaying Bow": "Arco asesino",
+   "Spellcasting": "Lanzamiento de conjuros",
+   "Divine Aid (3/Day)": "Auxilio divino (3/día)",
+   "Blinding Gaze": "Mirada cegadora",
+   "Radiant Teleport": "Teletransporte radiante"
+  }
+ },
+ "Specter": {
+  "tipo": "Muerto viviente Mediano, caótico malvado",
+  "resistencias": "ácido, contundente, cortante, frío, fuego, perforante, relámpago, trueno",
+  "inmunidades": "necrótico, veneno; agarrado, apresado, cansancio, derribado, envenenado, hechizado, inconsciente, paralizado, petrificado",
+  "sentidos": "visión en la oscuridad 18 m; Percepción pasiva 10",
+  "idiomas": "entiende común y otro idioma, pero no puede hablar",
+  "vd": "1 (200 PX; BC +2)",
+  "rasgos": {
+   "Incorporeal Movement": "Movimiento incorpóreo",
+   "Sunlight Sensitivity": "Sensibilidad a la luz solar",
+   "Life Drain": "Consumir vida"
+  }
+ },
+ "Sphinx of Wonder": {
+  "tipo": "Celestial Diminuto, legal bueno",
+  "habilidades": "Conocimiento arcano +4, Religión +4, Sigilo +5",
+  "resistencias": "necrótico, psíquico, radiante",
+  "sentidos": "visión en la oscuridad 18 m; Percepción pasiva 11",
+  "idiomas": "celestial, común",
+  "vd": "1 (200 PX; BC +2)",
+  "rasgos": {
+   "Magic Resistance": "Resistencia mágica",
+   "Rend": "Desgarro",
+   "Burst of Ingenuity (2/Day)": "Arranque de ingenio (2/día)"
+  }
+ },
+ "Sphinx of Lore": {
+  "tipo": "Celestial Grande, legal neutral",
+  "habilidades": "Conocimiento arcano +12, Historia +12, Percepción +8, Religión +12",
+  "resistencias": "necrótico, radiante",
+  "inmunidades": "psíquico; asustado, hechizado",
+  "sentidos": "visión verdadera 36 m; Percepción pasiva 18",
+  "idiomas": "celestial, común",
+  "vd": "11 (7200 PX u 8400 en la guarida; BC +4)",
+  "rasgos": {
+   "Inscrutable": "Inescrutable",
+   "Legendary Resistance (3/Day, or 4/Day in Lair)": "Resistencia legendaria (3/día o 4/día en la guarida)",
+   "Multiattack": "Ataque múltiple",
+   "Claw": "Garra",
+   "Mind-Rending Roar (Recharge 5–6)": "Rugido desgarramentes (recarga 5–6)",
+   "Spellcasting": "Lanzamiento de conjuros",
+   "Arcane Prowl": "Merodeo arcano",
+   "Weight of Years": "Peso de los años"
+  }
+ },
+ "Sphinx of Valor": {
+  "tipo": "Celestial Grande, legal neutral",
+  "habilidades": "Conocimiento arcano +9, Percepción +12, Religión +15",
+  "resistencias": "necrótico, radiante",
+  "inmunidades": "psíquico; asustado, hechizado",
+  "sentidos": "visión verdadera 36 m; Percepción pasiva 22",
+  "idiomas": "celestial, común",
+  "vd": "17 (18 000 PX o 20 000 en la guarida; BC +6)",
+  "rasgos": {
+   "Inscrutable": "Inescrutable",
+   "Legendary Resistance (3/Day, or 4/Day in Lair)": "Resistencia legendaria (3/día o 4/día en la guarida)",
+   "Multiattack": "Ataque múltiple",
+   "Claw": "Garra",
+   "Roar (3/Day)": "Rugido (3/día)",
+   "First Roar": "Primer rugido",
+   "Second Roar": "Segundo rugido",
+   "Third Roar": "Tercer rugido",
+   "Spellcasting": "Lanzamiento de conjuros",
+   "Arcane Prowl": "Merodeo arcano",
+   "Weight of Years": "Peso de los años"
+  }
+ },
+ "Spirit Naga": {
+  "tipo": "Infernal Grande, caótico malvado",
+  "inmunidades": "veneno; envenenado, hechizado",
+  "sentidos": "visión en la oscuridad 18 m; Percepción pasiva 12",
+  "idiomas": "abisal, común",
+  "vd": "8 (3900 PX; BC +3)",
+  "rasgos": {
+   "Fiendish Restoration": "Recuperación infernal",
+   "Multiattack": "Ataque múltiple",
+   "Bite": "Mordisco",
+   "Necrotic Ray": "Rayo necrótico",
+   "Spellcasting": "Lanzamiento de conjuros"
+  }
+ },
+ "Sprite": {
+  "tipo": "Feérico Diminuto, neutral bueno",
+  "habilidades": "Percepción +3, Sigilo +8",
+  "sentidos": "Percepción pasiva 13",
+  "idiomas": "común, elfo, silvano",
+  "vd": "1/4 (50 PX; BC +2)",
+  "rasgos": {
+   "Needle Sword": "Espada aguja",
+   "Enchanting Bow": "Arco encantador",
+   "Heart Sight": "Visión del corazón",
+   "Invisibility": "Invisibilidad"
+  }
+ },
+ "Spy": {
+  "tipo": "Humanoide Mediano o Pequeño, neutral",
+  "habilidades": "Engaño +5, Investigación +5, Juego de manos +4, Percepción +6, Perspicacia +4, Sigilo +6",
+  "equipo": "ballesta de mano, espada corta, herramientas de ladrón",
+  "sentidos": "Percepción pasiva 16",
+  "idiomas": "común y otro cualquiera",
+  "vd": "1 (200 PX; BC +2)",
+  "rasgos": {
+   "Shortsword": "Espada corta",
+   "Hand Crossbow": "Ballesta de mano",
+   "Cunning Action": "Acción astuta"
+  }
+ },
+ "Stirge": {
+  "tipo": "Monstruosidad Diminuta, sin alineamiento",
+  "sentidos": "visión en la oscuridad 18 m; Percepción pasiva 9",
+  "idiomas": "ninguno",
+  "vd": "1/8 (25 PX; BC +2)",
+  "rasgos": {
+   "Proboscis": "Probóscide"
+  }
+ },
+ "Stone Giant": {
+  "tipo": "Gigante Enorme, neutral",
+  "habilidades": "Atletismo +12, Percepción +4, Sigilo +5",
+  "sentidos": "visión en la oscuridad 18 m; Percepción pasiva 14",
+  "idiomas": "gigante",
+  "vd": "7 (2900 PX; BC +3)",
+  "rasgos": {
+   "Multiattack": "Ataque múltiple",
+   "Stone Club": "Garrote de piedra",
+   "Boulder": "Pedrusco",
+   "Deflect Missile (Recharge 5–6)": "Desviar proyectiles (recarga 5–6)"
+  }
+ },
+ "Stone Golem": {
+  "tipo": "Autómata Grande, sin alineamiento",
+  "inmunidades": "psíquico, veneno; asustado, cansancio, envenenado, hechizado, paralizado, petrificado",
+  "sentidos": "visión en la oscuridad 36 m; Percepción pasiva 10",
+  "idiomas": "entiende común y otros dos idiomas, pero no puede hablar",
+  "vd": "10 (5900 PX; BC +4)",
+  "rasgos": {
+   "Immutable Form": "Forma inmutable",
+   "Magic Resistance": "Resistencia mágica",
+   "Multiattack": "Ataque múltiple",
+   "Slam": "Golpe",
+   "Force Bolt": "Rayo de fuerza",
+   "Slow (Recharge 5–6)": "Ralentizar (recarga 5–6)"
+  }
+ },
+ "Storm Giant": {
+  "tipo": "Gigante Enorme, caótico bueno",
+  "habilidades": "Atletismo +14, Conocimiento arcano +8, Historia +8, Percepción +10",
+  "resistencias": "frío",
+  "inmunidades": "relámpago, trueno",
+  "sentidos": "visión en la oscuridad 36 m, visión verdadera 9 m; Percepción pasiva 20",
+  "idiomas": "común, gigante",
+  "vd": "13 (10 000 PX; BC +5)",
+  "rasgos": {
+   "Amphibious": "Anfibio",
+   "Multiattack": "Ataque múltiple",
+   "Storm Sword": "Espada tormentosa",
+   "Thunderbolt": "Rayo",
+   "Lightning Storm (Recharge 5–6)": "Tormenta de relámpagos (recarga 5–6)",
+   "Spellcasting": "Lanzamiento de conjuros"
+  }
+ },
+ "Succubus": {
+  "tipo": "Infernal Mediano, neutral malvado",
+  "habilidades": "Engaño +9, Percepción +5, Perspicacia +5, Persuasión +9, Sigilo +7",
+  "resistencias": "frío, fuego, psíquico, veneno",
+  "sentidos": "visión en la oscuridad 18 m; Percepción pasiva 15",
+  "idiomas": "abisal, común, infernal; telepatía 18 m",
+  "vd": "4 (1100 PX; BC +2)",
+  "rasgos": {
+   "Incubus Form": "Forma de íncubo",
+   "Multiattack": "Ataque múltiple",
+   "Fiendish Touch": "Toque infernal",
+   "Charm": "Hechizar",
+   "Draining Kiss": "Beso debilitador",
+   "Shape-Shift": "Cambio de forma"
+  }
+ },
+ "Tarrasque": {
+  "tipo": "Monstruosidad Gargantuesca (titán), sin alineamiento",
+  "habilidades": "Percepción +9",
+  "resistencias": "contundente, cortante, perforante",
+  "inmunidades": "fuego, veneno; asustado, ensordecido, envenenado, hechizado, paralizado",
+  "sentidos": "visión ciega 36 m; Percepción pasiva 19",
+  "idiomas": "ninguno",
+  "vd": "30 (155 000 PX; BC +9)",
+  "rasgos": {
+   "Legendary Resistance (6/Day)": "Resistencia legendaria (6/día)",
+   "Magic Resistance": "Resistencia mágica",
+   "Reflective Carapace": "Caparazón reflectante",
+   "Siege Monster": "Monstruo de asedio",
+   "Multiattack": "Ataque múltiple",
+   "Bite": "Mordisco",
+   "Claw": "Garra",
+   "Tail": "Cola",
+   "Thunderous Bellow (Recharge 5–6)": "Bramido atronador (recarga 5–6)",
+   "Swallow": "Engullir",
+   "Onslaught": "Arremetida",
+   "World-Shaking Movement": "Movimiento estremecedor"
+  }
+ },
+ "Tough": {
+  "tipo": "Humanoide Mediano o Pequeño, neutral",
+  "equipo": "armadura de cuero, ballesta pesada, maza",
+  "sentidos": "Percepción pasiva 10",
+  "idiomas": "común",
+  "vd": "1/2 (100 PX; BC +2)",
+  "rasgos": {
+   "Pack Tactics": "Atacar en grupo",
+   "Mace": "Maza",
+   "Heavy Crossbow": "Ballesta pesada"
+  }
+ },
+ "Tough Boss": {
+  "tipo": "Humanoide Mediano o Pequeño, neutral",
+  "equipo": "ballesta pesada, cota de malla, martillo de guerra",
+  "sentidos": "Percepción pasiva 10",
+  "idiomas": "común y otro cualquiera",
+  "vd": "4 (1100 PX; BC +2)",
+  "rasgos": {
+   "Pack Tactics": "Atacar en grupo",
+   "Multiattack": "Ataque múltiple",
+   "Warhammer": "Martillo de guerra",
+   "Heavy Crossbow": "Ballesta pesada"
+  }
+ },
+ "Treant": {
+  "tipo": "Planta Enorme, caótica buena",
+  "vulnerabilidades": "fuego",
+  "resistencias": "contundente, perforante",
+  "sentidos": "Percepción pasiva 13",
+  "idiomas": "común, druídico, elfo, silvano",
+  "vd": "9 (5000 PX; BC +4)",
+  "rasgos": {
+   "Siege Monster": "Monstruo de asedio",
+   "Multiattack": "Ataque múltiple",
+   "Slam": "Golpe",
+   "Hail of Bark": "Lluvia de corteza",
+   "Animate Trees (1/Day)": "Animar árboles (1/día)"
+  }
+ },
+ "Troll": {
+  "tipo": "Gigante Grande, caótico malvado",
+  "habilidades": "Percepción +5",
+  "sentidos": "visión en la oscuridad 18 m; Percepción pasiva 15",
+  "idiomas": "gigante",
+  "vd": "5 (1800 PX; BC +3)",
+  "rasgos": {
+   "Loathsome Limbs (4/Day)": "Miembros repugnantes (4/día)",
+   "Regeneration": "Regeneración",
+   "Multiattack": "Ataque múltiple",
+   "Rend": "Desgarro",
+   "Charge": "Carga"
+  }
+ },
+ "Troll Limb": {
+  "tipo": "Gigante Pequeño, caótico malvado",
+  "sentidos": "visión en la oscuridad 18 m; Percepción pasiva 9",
+  "idiomas": "ninguno",
+  "vd": "1/2 (100 PX; BC +2)",
+  "rasgos": {
+   "Regeneration": "Regeneración",
+   "Troll Spawn": "Engendro de troll",
+   "Rend": "Desgarro"
+  }
+ },
+ "Unicorn": {
+  "tipo": "Celestial Grande, legal bueno",
+  "inmunidades": "veneno; envenenado, hechizado, paralizado",
+  "sentidos": "visión en la oscuridad 18 m; Percepción pasiva 13",
+  "idiomas": "celestial, elfo, silvano; telepatía 36 m",
+  "vd": "5 (1800 PX; BC +3)",
+  "rasgos": {
+   "Legendary Resistance (3/Day)": "Resistencia legendaria (3/día)",
+   "Magic Resistance": "Resistencia mágica",
+   "Multiattack": "Ataque múltiple",
+   "Hooves": "Cascos",
+   "Radiant Horn": "Cuerno radiante",
+   "Spellcasting": "Lanzamiento de conjuros",
+   "Unicorn’s Blessing (3/Day)": "Bendición de unicornio (3/día)",
+   "Charging Horn": "Cuerno embestidor",
+   "Shimmering Shield": "Escudo resplandeciente"
+  }
+ },
+ "Vampire Familiar": {
+  "tipo": "Humanoide Mediano o Pequeño, neutral malvado",
+  "habilidades": "Percepción +4, Persuasión +4, Sigilo +7",
+  "resistencias": "necrótico",
+  "inmunidades": "hechizado (salvo por parte de su amo vampiro)",
+  "equipo": "dagas (10)",
+  "sentidos": "visión en la oscuridad 18 m; Percepción pasiva 14",
+  "idiomas": "común y otro cualquiera",
+  "vd": "3 (700 PX; BC +2)",
+  "rasgos": {
+   "Vampiric Connection": "Conexión vampírica",
+   "Multiattack": "Ataque múltiple",
+   "Umbral Dagger": "Daga sombría",
+   "Deathless Agility": "Agilidad de inmortal"
+  }
+ },
+ "Vampire Spawn": {
+  "tipo": "Muerto viviente Mediano o Pequeño, neutral malvado",
+  "habilidades": "Percepción +3, Sigilo +6",
+  "resistencias": "necrótico",
+  "sentidos": "visión en la oscuridad 18 m; Percepción pasiva 13",
+  "idiomas": "común y otro cualquiera",
+  "vd": "5 (1800 PX; BC +3)",
+  "rasgos": {
+   "Spider Climb": "Trepar cual arácnido",
+   "Vampire Weakness": "Debilidad vampírica",
+   "Forbiddance": "Prohibición",
+   "Running Water": "Agua corriente",
+   "Stake to the Heart": "Estaca en el corazón",
+   "Sunlight": "Luz solar",
+   "Multiattack": "Ataque múltiple",
+   "Claw": "Garra",
+   "Bite": "Mordisco",
+   "Deathless Agility": "Agilidad de inmortal"
+  }
+ },
+ "Vampire": {
+  "tipo": "Muerto viviente Mediano o Pequeño, legal malvado",
+  "habilidades": "Percepción +7, Sigilo +9",
+  "resistencias": "necrótico",
+  "sentidos": "visión en la oscuridad 36 m; Percepción pasiva 17",
+  "idiomas": "común y otros dos idiomas",
+  "vd": "13 (10 000 PX u 11 500 en la guarida; BC +5)",
+  "rasgos": {
+   "Legendary Resistance (3/Day, or 4/Day in Lair)": "Resistencia legendaria (3/día o 4/día en la guarida)",
+   "Misty Escape": "Escape brumoso",
+   "Spider Climb": "Trepar cual arácnido",
+   "Vampire Weakness": "Debilidad vampírica",
+   "Forbiddance": "Prohibición",
+   "Running Water": "Agua corriente",
+   "Stake to the Heart": "Estaca en el corazón",
+   "Sunlight": "Luz solar",
+   "Multiattack (Vampire Form Only)": "Ataque múltiple (solo en forma de vampiro)",
+   "Grave Strike (Vampire Form Only)": "Golpe sepulcral (solo en forma de vampiro)",
+   "Bite (Bat or Vampire Form Only)": "Mordisco (solo en forma de murciélago o vampiro)",
+   "Charm (Recharge 5–6)": "Hechizar (recarga 5–6)",
+   "Shape-Shift": "Cambio de forma",
+   "Beguile": "Cautivar",
+   "Deathless Strike": "Golpe inmortal"
+  }
+ },
+ "Vrock": {
+  "tipo": "Infernal Grande (demonio), caótico malvado",
+  "resistencias": "frío, fuego, relámpago",
+  "inmunidades": "veneno; envenenado",
+  "sentidos": "visión en la oscuridad 36 m; Percepción pasiva 11",
+  "idiomas": "abisal; telepatía 36 m",
+  "vd": "6 (2300 PX; BC +3)",
+  "rasgos": {
+   "Demonic Restoration": "Recuperación demoníaca",
+   "Magic Resistance": "Resistencia mágica",
+   "Multiattack": "Ataque múltiple",
+   "Shred": "Desgarrar",
+   "Spores (Recharge 6)": "Esporas (recarga 6)",
+   "Stunning Screech (1/Day)": "Chillido aturdidor (1/día)"
+  }
+ },
+ "Warrior Infantry": {
+  "tipo": "Humanoide Mediano o Pequeño, neutral",
+  "equipo": "camisa de malla, lanza",
+  "sentidos": "Percepción pasiva 10",
+  "idiomas": "común",
+  "vd": "1/8 (25 PX; BC +2)",
+  "rasgos": {
+   "Pack Tactics": "Atacar en grupo",
+   "Spear": "Lanza"
+  }
+ },
+ "Warrior Veteran": {
+  "tipo": "Humanoide Mediano o Pequeño, neutral",
+  "habilidades": "Atletismo +5, Percepción +2",
+  "equipo": "armadura de bandas, ballesta pesada, espadón",
+  "sentidos": "Percepción pasiva 12",
+  "idiomas": "común y otro cualquiera",
+  "vd": "3 (700 PX; BC +2)",
+  "rasgos": {
+   "Multiattack": "Ataque múltiple",
+   "Greatsword": "Espadón",
+   "Heavy Crossbow": "Ballesta pesada",
+   "Parry": "Parada"
+  }
+ },
+ "Water Elemental": {
+  "tipo": "Elemental Grande, neutral",
+  "resistencias": "ácido, fuego",
+  "inmunidades": "veneno; agarrado, apresado, cansancio, derribado, envenenado, inconsciente, paralizado, petrificado",
+  "sentidos": "visión en la oscuridad 18 m; Percepción pasiva 10",
+  "idiomas": "primordial (acuano)",
+  "vd": "5 (1800 PX; BC +3)",
+  "rasgos": {
+   "Freeze": "Congelarse",
+   "Water Form": "Forma de agua",
+   "Multiattack": "Ataque múltiple",
+   "Slam": "Golpe",
+   "Whelm (Recharge 4–6)": "Anegar (recarga 4–6)"
+  }
+ },
+ "Werebear": {
+  "tipo": "Monstruosidad Mediana o Pequeña (licántropo), neutral buena",
+  "habilidades": "Percepción +7",
+  "equipo": "hachas de mano (4)",
+  "sentidos": "visión en la oscuridad 18 m; Percepción pasiva 17",
+  "idiomas": "común (no puede hablar en forma de oso)",
+  "vd": "5 (1800 PX; BC +3)",
+  "rasgos": {
+   "Multiattack": "Ataque múltiple",
+   "Bite (Bear or Hybrid Form Only)": "Mordisco (solo en forma de oso o híbrida)",
+   "Handaxe (Humanoid or Hybrid Form Only)": "Hacha de mano (solo en forma humanoide o híbrida)",
+   "Rend (Bear or Hybrid Form Only)": "Desgarro (solo en forma de oso o híbrida)",
+   "Shape-Shift": "Cambio de forma"
+  }
+ },
+ "Wereboar": {
+  "tipo": "Monstruosidad Mediana o Pequeña (licántropo), neutral malvada",
+  "habilidades": "Percepción +2",
+  "equipo": "jabalinas (6)",
+  "sentidos": "Percepción pasiva 12",
+  "idiomas": "común (no puede hablar en forma de jabalí)",
+  "vd": "4 (1100 PX; BC +2)",
+  "rasgos": {
+   "Multiattack": "Ataque múltiple",
+   "Gore (Boar or Hybrid Form Only)": "Mordisco (solo en forma de jabalí o híbrida)",
+   "Javelin (Humanoid or Hybrid Form Only)": "Jabalina (solo en forma humanoide o híbrida)",
+   "Tusk (Boar or Hybrid Form Only)": "Colmillos (solo en forma de jabalí o híbrida)",
+   "Shape-Shift": "Cambio de forma"
+  }
+ },
+ "Wererat": {
+  "tipo": "Monstruosidad Mediana o Pequeña (licántropo), legal malvada",
+  "habilidades": "Percepción +4, Sigilo +5",
+  "equipo": "ballesta de mano",
+  "sentidos": "visión en la oscuridad 18 m; Percepción pasiva 14",
+  "idiomas": "común (no puede hablar en forma de rata)",
+  "vd": "2 (450 PX; BC +2)",
+  "rasgos": {
+   "Multiattack": "Ataque múltiple",
+   "Bite (Rat or Hybrid Form Only)": "Mordisco (solo en forma de rata o híbrida)",
+   "Scratch": "Arañazo",
+   "Hand Crossbow (Humanoid or Hybrid Form Only)": "Ballesta de mano (solo en forma humanoide o híbrida)",
+   "Shape-Shift": "Cambio de forma"
+  }
+ },
+ "Weretiger": {
+  "tipo": "Monstruosidad Mediana o Pequeña (licántropo), neutral",
+  "habilidades": "Percepción +5, Sigilo +4",
+  "equipo": "arco largo",
+  "sentidos": "visión en la oscuridad 18 m; Percepción pasiva 15",
+  "idiomas": "común (no puede hablar en forma de tigre)",
+  "vd": "4 (1100 PX; BC +2)",
+  "rasgos": {
+   "Multiattack": "Ataque múltiple",
+   "Bite (Tiger or Hybrid Form Only)": "Mordisco (solo en forma de tigre o híbrida)",
+   "Scratch": "Arañazo",
+   "Longbow (Humanoid or Hybrid Form Only)": "Arco largo (solo en forma humanoide o híbrida)",
+   "Prowl (Tiger or Hybrid Form Only)": "Merodear (solo en forma de tigre o híbrida)",
+   "Shape-Shift": "Cambio de forma"
+  }
+ },
+ "Werewolf": {
+  "tipo": "Monstruosidad Mediana o Pequeña (licántropo), caótica malvada",
+  "habilidades": "Percepción +4, Sigilo +4",
+  "equipo": "arco largo",
+  "sentidos": "visión en la oscuridad 18 m; Percepción pasiva 14",
+  "idiomas": "común (no puede hablar en forma de lobo)",
+  "vd": "3 (700 PX; BC +2)",
+  "rasgos": {
+   "Pack Tactics": "Atacar en manada",
+   "Multiattack": "Ataque múltiple",
+   "Bite (Wolf or Hybrid Form Only)": "Mordisco (solo en forma de lobo o híbrida)",
+   "Scratch": "Arañazo",
+   "Longbow (Humanoid or Hybrid Form Only)": "Arco largo (solo en forma humanoide o híbrida)",
+   "Shape-Shift": "Cambio de forma"
+  }
+ },
+ "White Dragon Wyrmling": {
+  "tipo": "Dragón Mediano (cromático), caótico malvado",
+  "habilidades": "Percepción +4, Sigilo +2",
+  "inmunidades": "frío",
+  "sentidos": "visión ciega 3 m, visión en la oscuridad 18 m; Percepción pasiva 14",
+  "idiomas": "dracónico",
+  "vd": "2 (450 PX; BC +2)",
+  "rasgos": {
+   "Ice Walk": "Caminar por el hielo",
+   "Multiattack": "Ataque múltiple",
+   "Rend": "Desgarro",
+   "Cold Breath (Recharge 5–6)": "Aliento gélido (recarga 5–6)"
+  }
+ },
+ "Young White Dragon": {
+  "tipo": "Dragón Grande (cromático), caótico malvado",
+  "habilidades": "Percepción +6, Sigilo +3",
+  "inmunidades": "frío",
+  "sentidos": "visión ciega 9 m, visión en la oscuridad 36 m; Percepción pasiva 16",
+  "idiomas": "común, dracónico",
+  "vd": "6 (2300 PX; BC +3)",
+  "rasgos": {
+   "Ice Walk": "Caminar por el hielo",
+   "Multiattack": "Ataque múltiple",
+   "Rend": "Desgarro",
+   "Cold Breath (Recharge 5–6)": "Aliento gélido (recarga 5–6)"
+  }
+ },
+ "Adult White Dragon": {
+  "tipo": "Dragón Enorme (cromático), caótico malvado",
+  "habilidades": "Percepción +11, Sigilo +5",
+  "inmunidades": "frío",
+  "sentidos": "visión ciega 18 m, visión en la oscuridad 36 m; Percepción pasiva 21",
+  "idiomas": "común, dracónico",
+  "vd": "13 (10 000 PX u 11 500 en la guarida; BC +5)",
+  "rasgos": {
+   "Ice Walk": "Caminar por el hielo",
+   "Legendary Resistance (3/Day, or 4/Day in Lair)": "Resistencia legendaria (3/día o 4/día en la guarida)",
+   "Multiattack": "Ataque múltiple",
+   "Rend": "Desgarro",
+   "Cold Breath (Recharge 5–6)": "Aliento gélido (recarga 5–6)",
+   "Freezing Burst": "Estallido helador",
+   "Frightful Presence": "Presencia aterradora",
+   "Pounce": "Abalanzarse"
+  }
+ },
+ "Ancient White Dragon": {
+  "tipo": "Dragón Gargantuesco (cromático), caótico malvado",
+  "habilidades": "Percepción +13, Sigilo +6",
+  "inmunidades": "frío",
+  "sentidos": "visión ciega 18 m, visión en la oscuridad 36 m; Percepción pasiva 23",
+  "idiomas": "común, dracónico",
+  "vd": "20 (25 000 PX o 33 000 en la guarida; BC +6)",
+  "rasgos": {
+   "Ice Walk": "Caminar por el hielo",
+   "Legendary Resistance (4/Day, or 5/Day in Lair)": "Resistencia legendaria (4/día o 5/día en la guarida)",
+   "Multiattack": "Ataque múltiple",
+   "Rend": "Desgarro",
+   "Cold Breath (Recharge 5–6)": "Aliento gélido (recarga 5–6)",
+   "Freezing Burst": "Estallido helador",
+   "Frightful Presence": "Presencia aterradora",
+   "Pounce": "Abalanzarse"
+  }
+ },
+ "Wight": {
+  "tipo": "Muerto viviente Mediano, neutral malvado",
+  "habilidades": "Percepción +3, Sigilo +4",
+  "resistencias": "necrótico",
+  "inmunidades": "veneno; cansancio, envenenado",
+  "equipo": "armadura de cuero tachonado",
+  "sentidos": "visión en la oscuridad 18 m; Percepción pasiva 13",
+  "idiomas": "común y otro cualquiera",
+  "vd": "3 (700 PX; BC +2)",
+  "rasgos": {
+   "Sunlight Sensitivity": "Sensibilidad a la luz solar",
+   "Multiattack": "Ataque múltiple",
+   "Necrotic Sword": "Espada necrótica",
+   "Necrotic Bow": "Arco necrótico",
+   "Life Drain": "Consumir vida"
+  }
+ },
+ "Will-o’-Wisp": {
+  "tipo": "Muerto viviente Diminuto, caótico malvado",
+  "resistencias": "ácido, contundente, cortante, frío, fuego, necrótico, perforante",
+  "inmunidades": "relámpago, veneno; agarrado, apresado, cansancio, derribado, envenenado, inconsciente, paralizado, petrificado",
+  "sentidos": "visión en la oscuridad 36 m; Percepción pasiva 12",
+  "idiomas": "común y otro cualquiera",
+  "vd": "2 (450 PX; BC +2)",
+  "rasgos": {
+   "Ephemeral": "Efímero",
+   "Illumination": "Iluminación",
+   "Incorporeal Movement": "Movimiento incorpóreo",
+   "Shock": "Descarga",
+   "Consume Life": "Devorar vida",
+   "Vanish": "Desvanecerse"
+  }
+ },
+ "Winter Wolf": {
+  "tipo": "Monstruosidad Grande, neutral malvada",
+  "habilidades": "Percepción +5, Sigilo +5",
+  "inmunidades": "frío",
+  "sentidos": "Percepción pasiva 15",
+  "idiomas": "común, gigante",
+  "vd": "3 (700 PX; BC +2)",
+  "rasgos": {
+   "Pack Tactics": "Atacar en manada",
+   "Bite": "Mordisco",
+   "Cold Breath (Recharge 5–6)": "Aliento gélido (recarga 5–6)"
+  }
+ },
+ "Worg": {
+  "tipo": "Feérico Grande, neutral malvado",
+  "habilidades": "Percepción +4",
+  "sentidos": "visión en la oscuridad 18 m; Percepción pasiva 14",
+  "idiomas": "goblin, huargo",
+  "vd": "1/2 (100 PX; BC +2)",
+  "rasgos": {
+   "Bite": "Mordisco"
+  }
+ },
+ "Wraith": {
+  "tipo": "Muerto viviente Mediano o Pequeño, neutral malvado",
+  "resistencias": "ácido, contundente, cortante, frío, fuego, perforante",
+  "inmunidades": "necrótico, veneno; agarrado, apresado, cansancio, derribado, envenenado, hechizado, inconsciente, paralizado, petrificado",
+  "sentidos": "visión en la oscuridad 18 m; Percepción pasiva 12",
+  "idiomas": "común y otros dos idiomas",
+  "vd": "5 (1800 PX; BC +3)",
+  "rasgos": {
+   "Incorporeal Movement": "Movimiento incorpóreo",
+   "Sunlight Sensitivity": "Sensibilidad a la luz solar",
+   "Life Drain": "Consumir vida",
+   "Create Specter": "Crear espectro"
+  }
+ },
+ "Wyvern": {
+  "tipo": "Dragón Grande, sin alineamiento",
+  "habilidades": "Percepción +4",
+  "sentidos": "visión en la oscuridad 36 m; Percepción pasiva 14",
+  "idiomas": "ninguno",
+  "vd": "6 (2300 PX; BC +3)",
+  "rasgos": {
+   "Multiattack": "Ataque múltiple",
+   "Bite": "Mordisco",
+   "Sting": "Aguijón"
+  }
+ },
+ "Xorn": {
+  "tipo": "Elemental Mediano, neutral",
+  "habilidades": "Percepción +6, Sigilo +6",
+  "inmunidades": "veneno; envenenado, paralizado, petrificado",
+  "sentidos": "sentir vibraciones 18 m, visión en la oscuridad 18 m; Percepción pasiva 16",
+  "idiomas": "primordial (terrano)",
+  "vd": "5 (1800 PX; BC +3)",
+  "rasgos": {
+   "Earth Glide": "Deslizarse por la tierra",
+   "Treasure Sense": "Sentir tesoros",
+   "Multiattack": "Ataque múltiple",
+   "Bite": "Mordisco",
+   "Claw": "Garra",
+   "Charge": "Carga"
+  }
+ },
+ "Zombie": {
+  "tipo": "Muerto viviente Mediano, neutral malvado",
+  "inmunidades": "veneno; cansancio, envenenado",
+  "sentidos": "visión en la oscuridad 18 m; Percepción pasiva 8",
+  "idiomas": "entiende común y otro idioma, pero no puede hablar",
+  "vd": "1/4 (50 PX; BC +2)",
+  "rasgos": {
+   "Undead Fortitude": "Fortaleza de muerto viviente",
+   "Slam": "Golpe"
+  }
+ },
+ "Ogre Zombie": {
+  "tipo": "Muerto viviente Grande, neutral malvado",
+  "inmunidades": "veneno; cansancio, envenenado",
+  "sentidos": "visión en la oscuridad 18 m; Percepción pasiva 8",
+  "idiomas": "entiende común y gigante, pero no puede hablar",
+  "vd": "2 (450 PX; BC +2)",
+  "rasgos": {
+   "Undead Fortitude": "Fortaleza de muerto viviente",
+   "Slam": "Golpe"
+  }
+ },
+ "Allosaurus": {
+  "tipo": "Bestia Grande (dinosaurio), sin alineamiento",
+  "habilidades": "Percepción +5",
+  "sentidos": "Percepción pasiva 15",
+  "idiomas": "ninguno",
+  "vd": "2 (450 PX; BC +2)",
+  "rasgos": {
+   "Bite": "Mordisco",
+   "Claws": "Garras"
+  }
+ },
+ "Ankylosaurus": {
+  "tipo": "Bestia Enorme (dinosaurio), sin alineamiento",
+  "sentidos": "Percepción pasiva 11",
+  "idiomas": "ninguno",
+  "vd": "3 (700 PX; BC +2)",
+  "rasgos": {
+   "Multiattack": "Ataque múltiple",
+   "Tail": "Cola"
+  }
+ },
+ "Ape": {
+  "tipo": "Bestia Mediana, sin alineamiento",
+  "habilidades": "Atletismo +5, Percepción +3",
+  "sentidos": "Percepción pasiva 13",
+  "idiomas": "ninguno",
+  "vd": "1/2 (100 PX; BC +2)",
+  "rasgos": {
+   "Multiattack": "Ataque múltiple",
+   "Fist": "Puñetazo",
+   "Rock (Recharge 6)": "Piedra (recarga 6)"
+  }
+ },
+ "Archelon": {
+  "tipo": "Bestia Enorme (dinosaurio), sin alineamiento",
+  "habilidades": "Sigilo +5",
+  "sentidos": "Percepción pasiva 12",
+  "idiomas": "ninguno",
+  "vd": "4 (1100 PX; BC +2)",
+  "rasgos": {
+   "Amphibious": "Anfibio",
+   "Multiattack": "Ataque múltiple",
+   "Bite": "Mordisco"
+  }
+ },
+ "Baboon": {
+  "tipo": "Bestia Pequeña, sin alineamiento",
+  "sentidos": "Percepción pasiva 11",
+  "idiomas": "ninguno",
+  "vd": "0 (10 PX; BC +2)",
+  "rasgos": {
+   "Pack Tactics": "Atacar en manada",
+   "Bite": "Mordisco"
+  }
+ },
+ "Badger": {
+  "tipo": "Bestia Diminuta, sin alineamiento",
+  "habilidades": "Percepción +3",
+  "resistencias": "veneno",
+  "sentidos": "visión en la oscuridad 9 m; Percepción pasiva 13",
+  "idiomas": "ninguno",
+  "vd": "0 (10 PX; BC +2)",
+  "rasgos": {
+   "Bite": "Mordisco"
+  }
+ },
+ "Bat": {
+  "tipo": "Bestia Diminuta, sin alineamiento",
+  "sentidos": "visión ciega 18 m; Percepción pasiva 11",
+  "idiomas": "ninguno",
+  "vd": "0 (10 PX; BC +2)",
+  "rasgos": {
+   "Bite": "Mordisco"
+  }
+ },
+ "Black Bear": {
+  "tipo": "Bestia Mediana, sin alineamiento",
+  "habilidades": "Percepción +5",
+  "sentidos": "visión en la oscuridad 18 m; Percepción pasiva 15",
+  "idiomas": "ninguno",
+  "vd": "1/2 (100 PX; BC +2)",
+  "rasgos": {
+   "Multiattack": "Ataque múltiple",
+   "Rend": "Desgarro"
+  }
+ },
+ "Blood Hawk": {
+  "tipo": "Bestia Pequeña, sin alineamiento",
+  "habilidades": "Percepción +6",
+  "sentidos": "Percepción pasiva 16",
+  "idiomas": "ninguno",
+  "vd": "1/8 (25 PX; BC +2)",
+  "rasgos": {
+   "Pack Tactics": "Atacar en manada",
+   "Beak": "Pico"
+  }
+ },
+ "Boar": {
+  "tipo": "Bestia Mediana, sin alineamiento",
+  "sentidos": "Percepción pasiva 9",
+  "idiomas": "ninguno",
+  "vd": "1/4 (50 PX; BC +2)",
+  "rasgos": {
+   "Bloodied Fury": "Furia maltrecha",
+   "Gore": "Colmillos"
+  }
+ },
+ "Brown Bear": {
+  "tipo": "Bestia Grande, sin alineamiento",
+  "habilidades": "Percepción +3",
+  "sentidos": "visión en la oscuridad 18 m; Percepción pasiva 13",
+  "idiomas": "ninguno",
+  "vd": "1 (200 PX; BC +2)",
+  "rasgos": {
+   "Multiattack": "Ataque múltiple",
+   "Bite": "Mordisco",
+   "Claw": "Garra"
+  }
+ },
+ "Camel": {
+  "tipo": "Bestia Grande, sin alineamiento",
+  "sentidos": "visión en la oscuridad 18 m; Percepción pasiva 10",
+  "idiomas": "ninguno",
+  "vd": "1/8 (25 PX; BC +2)",
+  "rasgos": {
+   "Bite": "Mordisco"
+  }
+ },
+ "Cat": {
+  "tipo": "Bestia Diminuta, sin alineamiento",
+  "habilidades": "Percepción +3, Sigilo +4",
+  "sentidos": "visión en la oscuridad 18 m; Percepción pasiva 13",
+  "idiomas": "ninguno",
+  "vd": "0 (10 PX; BC +2)",
+  "rasgos": {
+   "Jumper": "Saltador",
+   "Scratch": "Arañazo"
+  }
+ },
+ "Constrictor Snake": {
+  "tipo": "Bestia Grande, sin alineamiento",
+  "habilidades": "Percepción +2, Sigilo +4",
+  "sentidos": "visión ciega 3 m; Percepción pasiva 12",
+  "idiomas": "ninguno",
+  "vd": "1/4 (50 PX; BC +2)",
+  "rasgos": {
+   "Bite": "Mordisco",
+   "Constrict": "Constreñir"
+  }
+ },
+ "Crab": {
+  "tipo": "Bestia Diminuta, sin alineamiento",
+  "habilidades": "Sigilo +2",
+  "sentidos": "visión ciega 9 m; Percepción pasiva 9",
+  "idiomas": "ninguno",
+  "vd": "0 (10 PX; BC +2)",
+  "rasgos": {
+   "Amphibious": "Anfibio",
+   "Claw": "Pinza"
+  }
+ },
+ "Crocodile": {
+  "tipo": "Bestia Grande, sin alineamiento",
+  "habilidades": "Sigilo +2",
+  "sentidos": "Percepción pasiva 10",
+  "idiomas": "ninguno",
+  "vd": "1/2 (100 PX; BC +2)",
+  "rasgos": {
+   "Hold Breath": "Aguantar la respiración",
+   "Bite": "Mordisco"
+  }
+ },
+ "Deer": {
+  "tipo": "Bestia Mediana, sin alineamiento",
+  "habilidades": "Percepción +4",
+  "sentidos": "visión en la oscuridad 18 m; Percepción pasiva 14",
+  "idiomas": "ninguno",
+  "vd": "0 (10 PX; BC +2)",
+  "rasgos": {
+   "Agile": "Ágil",
+   "Ram": "Embestir"
+  }
+ },
+ "Dire Wolf": {
+  "tipo": "Bestia Grande, sin alineamiento",
+  "habilidades": "Percepción +5, Sigilo +4",
+  "sentidos": "visión en la oscuridad 18 m; Percepción pasiva 15",
+  "idiomas": "ninguno",
+  "vd": "1 (200 PX; BC +2)",
+  "rasgos": {
+   "Pack Tactics": "Atacar en manada",
+   "Bite": "Mordisco"
+  }
+ },
+ "Draft Horse": {
+  "tipo": "Bestia Grande, sin alineamiento",
+  "sentidos": "Percepción pasiva 10",
+  "idiomas": "ninguno",
+  "vd": "1/4 (50 PX; BC +2)",
+  "rasgos": {
+   "Hooves": "Cascos"
+  }
+ },
+ "Eagle": {
+  "tipo": "Bestia Pequeña, sin alineamiento",
+  "habilidades": "Percepción +6",
+  "sentidos": "Percepción pasiva 16",
+  "idiomas": "ninguno",
+  "vd": "0 (10 PX; BC +2)",
+  "rasgos": {
+   "Talons": "Garras"
+  }
+ },
+ "Elephant": {
+  "tipo": "Bestia Enorme, sin alineamiento",
+  "sentidos": "Percepción pasiva 10",
+  "idiomas": "ninguno",
+  "vd": "4 (1100 PX; BC +2)",
+  "rasgos": {
+   "Multiattack": "Ataque múltiple",
+   "Gore": "Colmillos",
+   "Trample": "Arrollar"
+  }
+ },
+ "Elk": {
+  "tipo": "Bestia Grande, sin alineamiento",
+  "habilidades": "Percepción +2",
+  "sentidos": "visión en la oscuridad 18 m; Percepción pasiva 12",
+  "idiomas": "ninguno",
+  "vd": "1/4 (50 PX; BC +2)",
+  "rasgos": {
+   "Ram": "Embestir"
+  }
+ },
+ "Flying Snake": {
+  "tipo": "Monstruosidad Diminuta, sin alineamiento",
+  "sentidos": "visión ciega 3 m; Percepción pasiva 11",
+  "idiomas": "ninguno",
+  "vd": "1/8 (25 PX; BC +2)",
+  "rasgos": {
+   "Flyby": "Pasar volando",
+   "Bite": "Mordisco"
+  }
+ },
+ "Frog": {
+  "tipo": "Bestia Diminuta, sin alineamiento",
+  "habilidades": "Percepción +1, Sigilo +3",
+  "sentidos": "visión en la oscuridad 9 m; Percepción pasiva 11",
+  "idiomas": "ninguno",
+  "vd": "0 (10 PX; BC +2)",
+  "rasgos": {
+   "Amphibious": "Anfibia",
+   "Standing Leap": "Saltar sin carrera",
+   "Bite": "Mordisco"
+  }
+ },
+ "Giant Ape": {
+  "tipo": "Bestia Enorme, sin alineamiento",
+  "habilidades": "Atletismo +9, Percepción +4, Supervivencia +4",
+  "sentidos": "Percepción pasiva 14",
+  "idiomas": "ninguno",
+  "vd": "7 (2900 PX; BC +3)",
+  "rasgos": {
+   "Multiattack": "Ataque múltiple",
+   "Fist": "Puñetazo",
+   "Boulder Toss (Recharge 6)": "Lanzamiento de pedrusco (recarga 6)",
+   "Leap": "Salto"
+  }
+ },
+ "Giant Badger": {
+  "tipo": "Bestia Mediana, sin alineamiento",
+  "habilidades": "Percepción +3",
+  "resistencias": "veneno",
+  "sentidos": "visión en la oscuridad 18 m; Percepción pasiva 13",
+  "idiomas": "ninguno",
+  "vd": "1/4 (50 PX; BC +2)",
+  "rasgos": {
+   "Bite": "Mordisco"
+  }
+ },
+ "Giant Bat": {
+  "tipo": "Bestia Grande, sin alineamiento",
+  "sentidos": "visión ciega 36 m; Percepción pasiva 11",
+  "idiomas": "ninguno",
+  "vd": "1/4 (50 PX; BC +2)",
+  "rasgos": {
+   "Bite": "Mordisco"
+  }
+ },
+ "Giant Boar": {
+  "tipo": "Bestia Grande, sin alineamiento",
+  "sentidos": "Percepción pasiva 8",
+  "idiomas": "ninguno",
+  "vd": "2 (450 PX; BC +2)",
+  "rasgos": {
+   "Bloodied Fury": "Furia maltrecha",
+   "Gore": "Colmillos"
+  }
+ },
+ "Giant Centipede": {
+  "tipo": "Bestia Pequeña, sin alineamiento",
+  "sentidos": "visión ciega 9 m; Percepción pasiva 8",
+  "idiomas": "ninguno",
+  "vd": "1/4 (50 PX; BC +2)",
+  "rasgos": {
+   "Bite": "Mordisco"
+  }
+ },
+ "Giant Constrictor Snake": {
+  "tipo": "Bestia Enorme, sin alineamiento",
+  "habilidades": "Percepción +2",
+  "sentidos": "visión ciega 3 m; Percepción pasiva 12",
+  "idiomas": "ninguno",
+  "vd": "2 (450 PX; BC +2)",
+  "rasgos": {
+   "Multiattack": "Ataque múltiple",
+   "Bite": "Mordisco",
+   "Constrict": "Constreñir"
+  }
+ },
+ "Giant Crab": {
+  "tipo": "Bestia Mediana, sin alineamiento",
+  "habilidades": "Sigilo +3",
+  "sentidos": "visión ciega 9 m; Percepción pasiva 9",
+  "idiomas": "ninguno",
+  "vd": "1/8 (25 PX; BC +2)",
+  "rasgos": {
+   "Amphibious": "Anfibio",
+   "Claw": "Pinza"
+  }
+ },
+ "Giant Crocodile": {
+  "tipo": "Bestia Enorme, sin alineamiento",
+  "habilidades": "Sigilo +5",
+  "sentidos": "Percepción pasiva 10",
+  "idiomas": "ninguno",
+  "vd": "5 (1800 PX; BC +3)",
+  "rasgos": {
+   "Hold Breath": "Aguantar la respiración",
+   "Multiattack": "Ataque múltiple",
+   "Bite": "Mordisco",
+   "Tail": "Cola"
+  }
+ },
+ "Giant Eagle": {
+  "tipo": "Celestial Grande, neutral bueno",
+  "habilidades": "Percepción +6",
+  "resistencias": "necrótico, radiante",
+  "sentidos": "Percepción pasiva 16",
+  "idiomas": "celestial; entiende común y primordial (aurano), pero no puede hablarlos",
+  "vd": "1 (200 PX; BC +2)",
+  "rasgos": {
+   "Multiattack": "Ataque múltiple",
+   "Rend": "Desgarro"
+  }
+ },
+ "Giant Elk": {
+  "tipo": "Celestial Enorme, neutral bueno",
+  "habilidades": "Percepción +4",
+  "resistencias": "necrótico, radiante",
+  "sentidos": "visión en la oscuridad 27 m; Percepción pasiva 14",
+  "idiomas": "celestial; entiende común, elfo y silvano, pero no puede hablarlos",
+  "vd": "2 (450 PX; BC +2)",
+  "rasgos": {
+   "Ram": "Embestir"
+  }
+ },
+ "Giant Fire Beetle": {
+  "tipo": "Bestia Pequeña, sin alineamiento",
+  "resistencias": "fuego",
+  "sentidos": "visión ciega 9 m; Percepción pasiva 8",
+  "idiomas": "ninguno",
+  "vd": "0 (10 PX; BC +2)",
+  "rasgos": {
+   "Illumination": "Iluminación",
+   "Bite": "Mordisco"
+  }
+ },
+ "Giant Frog": {
+  "tipo": "Bestia Mediana, sin alineamiento",
+  "habilidades": "Percepción +2, Sigilo +4",
+  "sentidos": "visión en la oscuridad 9 m; Percepción pasiva 12",
+  "idiomas": "ninguno",
+  "vd": "1/4 (50 PX; BC +2)",
+  "rasgos": {
+   "Amphibious": "Anfibia",
+   "Standing Leap": "Saltar sin carrera",
+   "Bite": "Mordisco",
+   "Swallow": "Engullir"
+  }
+ },
+ "Giant Goat": {
+  "tipo": "Bestia Grande, sin alineamiento",
+  "habilidades": "Percepción +3",
+  "sentidos": "visión en la oscuridad 18 m; Percepción pasiva 13",
+  "idiomas": "ninguno",
+  "vd": "1/2 (100 PX; BC +2)",
+  "rasgos": {
+   "Ram": "Embestir"
+  }
+ },
+ "Giant Hyena": {
+  "tipo": "Bestia Grande, sin alineamiento",
+  "habilidades": "Percepción +3",
+  "sentidos": "visión en la oscuridad 18 m; Percepción pasiva 13",
+  "idiomas": "ninguno",
+  "vd": "1 (200 PX; BC +2)",
+  "rasgos": {
+   "Bite": "Mordisco",
+   "Rampage (1/Day)": "Rabia (1/día)"
+  }
+ },
+ "Giant Lizard": {
+  "tipo": "Bestia Grande, sin alineamiento",
+  "sentidos": "visión en la oscuridad 18 m; Percepción pasiva 10",
+  "idiomas": "ninguno",
+  "vd": "1/4 (50 PX; BC +2)",
+  "rasgos": {
+   "Spider Climb": "Trepar cual arácnido",
+   "Bite": "Mordisco"
+  }
+ },
+ "Giant Octopus": {
+  "tipo": "Bestia Grande, sin alineamiento",
+  "habilidades": "Percepción +4, Sigilo +5",
+  "sentidos": "visión en la oscuridad 18 m; Percepción pasiva 14",
+  "idiomas": "ninguno",
+  "vd": "1 (200 PX; BC +2)",
+  "rasgos": {
+   "Water Breathing": "Respirar en el agua",
+   "Tentacles": "Tentáculos",
+   "Ink Cloud (1/Day)": "Nube de tinta (1/día)"
+  }
+ },
+ "Giant Owl": {
+  "tipo": "Celestial Grande, neutral",
+  "habilidades": "Percepción +6, Sigilo +6",
+  "resistencias": "necrótico, radiante",
+  "sentidos": "visión en la oscuridad 36 m; Percepción pasiva 16",
+  "idiomas": "celestial; entiende común, elfo y silvano, pero no puede hablarlos",
+  "vd": "1/4 (50 PX; BC +2)",
+  "rasgos": {
+   "Flyby": "Pasar volando",
+   "Talons": "Garras",
+   "Spellcasting": "Lanzamiento de conjuros"
+  }
+ },
+ "Giant Rat": {
+  "tipo": "Bestia Pequeña, sin alineamiento",
+  "habilidades": "Percepción +2",
+  "sentidos": "visión en la oscuridad 18 m; Percepción pasiva 12",
+  "idiomas": "ninguno",
+  "vd": "1/8 (25 PX; BC +2)",
+  "rasgos": {
+   "Pack Tactics": "Atacar en manada",
+   "Bite": "Mordisco"
+  }
+ },
+ "Giant Scorpion": {
+  "tipo": "Bestia Grande, sin alineamiento",
+  "sentidos": "visión ciega 18 m; Percepción pasiva 9",
+  "idiomas": "ninguno",
+  "vd": "3 (700 PX; BC +2)",
+  "rasgos": {
+   "Multiattack": "Ataque múltiple",
+   "Claw": "Pinza",
+   "Sting": "Aguijón"
+  }
+ },
+ "Giant Seahorse": {
+  "tipo": "Bestia Grande, sin alineamiento",
+  "sentidos": "Percepción pasiva 11",
+  "idiomas": "ninguno",
+  "vd": "1/2 (100 PX; BC +2)",
+  "rasgos": {
+   "Water Breathing": "Respirar en el agua",
+   "Ram": "Embestir",
+   "Bubble Dash": "Carrera burbujeante"
+  }
+ },
+ "Giant Shark": {
+  "tipo": "Bestia Enorme, sin alineamiento",
+  "habilidades": "Percepción +3",
+  "sentidos": "visión ciega 18 m; Percepción pasiva 13",
+  "idiomas": "ninguno",
+  "vd": "5 (1800 PX; BC +3)",
+  "rasgos": {
+   "Water Breathing": "Respirar en el agua",
+   "Multiattack": "Ataque múltiple",
+   "Bite": "Mordisco"
+  }
+ },
+ "Giant Spider": {
+  "tipo": "Bestia Grande, sin alineamiento",
+  "habilidades": "Percepción +4, Sigilo +7",
+  "sentidos": "visión en la oscuridad 18 m; Percepción pasiva 14",
+  "idiomas": "ninguno",
+  "vd": "1 (200 PX; BC +2)",
+  "rasgos": {
+   "Spider Climb": "Trepar cual arácnido",
+   "Web Walker": "Caminar por telarañas",
+   "Bite": "Mordisco",
+   "Web (Recharge 5–6)": "Telaraña (recarga 5–6)"
+  }
+ },
+ "Giant Toad": {
+  "tipo": "Bestia Grande, sin alineamiento",
+  "sentidos": "visión en la oscuridad 18 m; Percepción pasiva 10",
+  "idiomas": "ninguno",
+  "vd": "1 (200 PX; BC +2)",
+  "rasgos": {
+   "Amphibious": "Anfibio",
+   "Standing Leap": "Saltar sin carrera",
+   "Bite": "Mordisco",
+   "Swallow": "Engullir"
+  }
+ },
+ "Giant Venomous Snake": {
+  "tipo": "Bestia Mediana, sin alineamiento",
+  "habilidades": "Percepción +2",
+  "sentidos": "visión ciega 3 m; Percepción pasiva 12",
+  "idiomas": "ninguno",
+  "vd": "1/4 (50 PX; BC +2)",
+  "rasgos": {
+   "Bite": "Mordisco"
+  }
+ },
+ "Giant Vulture": {
+  "tipo": "Monstruosidad Grande, neutral malvada",
+  "habilidades": "Percepción +3",
+  "resistencias": "necrótico",
+  "sentidos": "visión en la oscuridad 18 m; Percepción pasiva 13",
+  "idiomas": "entiende común, pero no puede hablar",
+  "vd": "1 (200 PX; BC +2)",
+  "rasgos": {
+   "Pack Tactics": "Atacar en manada",
+   "Gouge": "Picotazo"
+  }
+ },
+ "Giant Wasp": {
+  "tipo": "Bestia Mediana, sin alineamiento",
+  "sentidos": "Percepción pasiva 10",
+  "idiomas": "ninguno",
+  "vd": "1/2 (100 PX; BC +2)",
+  "rasgos": {
+   "Flyby": "Pasar volando",
+   "Sting": "Aguijón"
+  }
+ },
+ "Giant Weasel": {
+  "tipo": "Bestia Mediana, sin alineamiento",
+  "habilidades": "Acrobacias +5, Percepción +3, Sigilo +5",
+  "sentidos": "visión en la oscuridad 18 m; Percepción pasiva 13",
+  "idiomas": "ninguno",
+  "vd": "1/8 (25 PX; BC +2)",
+  "rasgos": {
+   "Bite": "Mordisco"
+  }
+ },
+ "Giant Wolf Spider": {
+  "tipo": "Bestia Mediana, sin alineamiento",
+  "habilidades": "Percepción +3, Sigilo +7",
+  "sentidos": "visión ciega 3 m, visión en la oscuridad 18 m; Percepción pasiva 13",
+  "idiomas": "ninguno",
+  "vd": "1/4 (50 PX; BC +2)",
+  "rasgos": {
+   "Spider Climb": "Trepar cual arácnido",
+   "Bite": "Mordisco"
+  }
+ },
+ "Goat": {
+  "tipo": "Bestia Mediana, sin alineamiento",
+  "habilidades": "Percepción +2",
+  "sentidos": "visión en la oscuridad 18 m; Percepción pasiva 12",
+  "idiomas": "ninguno",
+  "vd": "0 (10 PX; BC +2)",
+  "rasgos": {
+   "Ram": "Embestir"
+  }
+ },
+ "Hawk": {
+  "tipo": "Bestia Diminuta, sin alineamiento",
+  "habilidades": "Percepción +6",
+  "sentidos": "Percepción pasiva 16",
+  "idiomas": "ninguno",
+  "vd": "0 (10 PX; BC +2)",
+  "rasgos": {
+   "Talons": "Garras"
+  }
+ },
+ "Hippopotamus": {
+  "tipo": "Bestia Grande, sin alineamiento",
+  "habilidades": "Percepción +3",
+  "sentidos": "Percepción pasiva 13",
+  "idiomas": "ninguno",
+  "vd": "4 (1100 PX; BC +2)",
+  "rasgos": {
+   "Hold Breath": "Aguantar la respiración",
+   "Multiattack": "Ataque múltiple",
+   "Bite": "Mordisco"
+  }
+ },
+ "Hunter Shark": {
+  "tipo": "Bestia Grande, sin alineamiento",
+  "habilidades": "Percepción +2",
+  "sentidos": "visión ciega 18 m; Percepción pasiva 12",
+  "idiomas": "ninguno",
+  "vd": "2 (450 PX; BC +2)",
+  "rasgos": {
+   "Water Breathing": "Respirar en el agua",
+   "Bite": "Mordisco"
+  }
+ },
+ "Hyena": {
+  "tipo": "Bestia Mediana, sin alineamiento",
+  "habilidades": "Percepción +3",
+  "sentidos": "visión en la oscuridad 18 m; Percepción pasiva 13",
+  "idiomas": "ninguno",
+  "vd": "0 (10 PX; BC +2)",
+  "rasgos": {
+   "Pack Tactics": "Atacar en manada",
+   "Bite": "Mordisco"
+  }
+ },
+ "Jackal": {
+  "tipo": "Bestia Pequeña, sin alineamiento",
+  "habilidades": "Percepción +5, Sigilo +4",
+  "sentidos": "visión en la oscuridad 27 m; Percepción pasiva 15",
+  "idiomas": "ninguno",
+  "vd": "0 (10 PX; BC +2)",
+  "rasgos": {
+   "Bite": "Mordisco"
+  }
+ },
+ "Killer Whale": {
+  "tipo": "Bestia Enorme, sin alineamiento",
+  "habilidades": "Percepción +3, Sigilo +4",
+  "sentidos": "visión ciega 36 m; Percepción pasiva 13",
+  "idiomas": "ninguno",
+  "vd": "3 (700 PX; BC +2)",
+  "rasgos": {
+   "Hold Breath": "Aguantar la respiración",
+   "Bite": "Mordisco"
+  }
+ },
+ "Lion": {
+  "tipo": "Bestia Grande, sin alineamiento",
+  "habilidades": "Percepción +3, Sigilo +4",
+  "sentidos": "visión en la oscuridad 18 m; Percepción pasiva 13",
+  "idiomas": "ninguno",
+  "vd": "1 (200 PX; BC +2)",
+  "rasgos": {
+   "Pack Tactics": "Atacar en manada",
+   "Running Leap": "Saltar con carrera",
+   "Multiattack": "Ataque múltiple",
+   "Rend": "Desgarro",
+   "Roar": "Rugido"
+  }
+ },
+ "Lizard": {
+  "tipo": "Bestia Diminuta, sin alineamiento",
+  "sentidos": "visión en la oscuridad 9 m; Percepción pasiva 9",
+  "idiomas": "ninguno",
+  "vd": "0 (10 PX; BC +2)",
+  "rasgos": {
+   "Spider Climb": "Trepar cual arácnido",
+   "Bite": "Mordisco"
+  }
+ },
+ "Mammoth": {
+  "tipo": "Bestia Enorme, sin alineamiento",
+  "sentidos": "Percepción pasiva 10",
+  "idiomas": "ninguno",
+  "vd": "6 (2300 PX; BC +3)",
+  "rasgos": {
+   "Multiattack": "Ataque múltiple",
+   "Gore": "Colmillos",
+   "Trample": "Arrollar"
+  }
+ },
+ "Mastiff": {
+  "tipo": "Bestia Mediana, sin alineamiento",
+  "habilidades": "Percepción +5",
+  "sentidos": "visión en la oscuridad 18 m; Percepción pasiva 15",
+  "idiomas": "ninguno",
+  "vd": "1/8 (25 PX; BC +2)",
+  "rasgos": {
+   "Bite": "Mordisco"
+  }
+ },
+ "Mule": {
+  "tipo": "Bestia Mediana, sin alineamiento",
+  "sentidos": "Percepción pasiva 10",
+  "idiomas": "ninguno",
+  "vd": "1/8 (25 PX; BC +2)",
+  "rasgos": {
+   "Beast of Burden": "Bestia de carga",
+   "Hooves": "Cascos"
+  }
+ },
+ "Octopus": {
+  "tipo": "Bestia Pequeña, sin alineamiento",
+  "habilidades": "Percepción +2, Sigilo +6",
+  "sentidos": "visión en la oscuridad 9 m; Percepción pasiva 12",
+  "idiomas": "ninguno",
+  "vd": "0 (10 PX; BC +2)",
+  "rasgos": {
+   "Compression": "Compresión",
+   "Water Breathing": "Respirar en el agua",
+   "Tentacles": "Tentáculos",
+   "Ink Cloud (1/Day)": "Nube de tinta (1/día)"
+  }
+ },
+ "Owl": {
+  "tipo": "Bestia Diminuta, sin alineamiento",
+  "habilidades": "Percepción +5, Sigilo +5",
+  "sentidos": "visión en la oscuridad 36 m; Percepción pasiva 15",
+  "idiomas": "ninguno",
+  "vd": "0 (10 PX; BC +2)",
+  "rasgos": {
+   "Flyby": "Pasar volando",
+   "Talons": "Garras"
+  }
+ },
+ "Panther": {
+  "tipo": "Bestia Mediana, sin alineamiento",
+  "habilidades": "Percepción +4, Sigilo +7",
+  "sentidos": "visión en la oscuridad 18 m; Percepción pasiva 14",
+  "idiomas": "ninguno",
+  "vd": "1/4 (50 PX; BC +2)",
+  "rasgos": {
+   "Rend": "Desgarro",
+   "Nimble Escape": "Huida veloz"
+  }
+ },
+ "Piranha": {
+  "tipo": "Bestia Diminuta, sin alineamiento",
+  "sentidos": "visión en la oscuridad 18 m; Percepción pasiva 8",
+  "idiomas": "ninguno",
+  "vd": "0 (10 PX; BC +2)",
+  "rasgos": {
+   "Water Breathing": "Respirar en el agua",
+   "Bite": "Mordisco"
+  }
+ },
+ "Plesiosaurus": {
+  "tipo": "Bestia Grande (dinosaurio), sin alineamiento",
+  "habilidades": "Percepción +3, Sigilo +4",
+  "sentidos": "Percepción pasiva 13",
+  "idiomas": "ninguno",
+  "vd": "2 (450 PX; BC +2)",
+  "rasgos": {
+   "Hold Breath": "Aguantar la respiración",
+   "Bite": "Mordisco"
+  }
+ },
+ "Polar Bear": {
+  "tipo": "Bestia Grande, sin alineamiento",
+  "habilidades": "Percepción +5, Sigilo +4",
+  "resistencias": "frío",
+  "sentidos": "visión en la oscuridad 18 m; Percepción pasiva 15",
+  "idiomas": "ninguno",
+  "vd": "2 (450 PX; BC +2)",
+  "rasgos": {
+   "Multiattack": "Ataque múltiple",
+   "Rend": "Desgarro"
+  }
+ },
+ "Pony": {
+  "tipo": "Bestia Mediana, sin alineamiento",
+  "sentidos": "Percepción pasiva 10",
+  "idiomas": "ninguno",
+  "vd": "1/8 (25 PX; BC +2)",
+  "rasgos": {
+   "Hooves": "Cascos"
+  }
+ },
+ "Pteranodon": {
+  "tipo": "Bestia Mediana (dinosaurio), sin alineamiento",
+  "habilidades": "Percepción +1",
+  "sentidos": "Percepción pasiva 11",
+  "idiomas": "ninguno",
+  "vd": "1/4 (50 PX; BC +2)",
+  "rasgos": {
+   "Flyby": "Pasar volando",
+   "Bite": "Mordisco"
+  }
+ },
+ "Rat": {
+  "tipo": "Bestia Diminuta, sin alineamiento",
+  "habilidades": "Percepción +2",
+  "sentidos": "visión en la oscuridad 9 m; Percepción pasiva 12",
+  "idiomas": "ninguno",
+  "vd": "0 (10 PX; BC +2)",
+  "rasgos": {
+   "Agile": "Ágil",
+   "Bite": "Mordisco"
+  }
+ },
+ "Raven": {
+  "tipo": "Bestia Diminuta, sin alineamiento",
+  "habilidades": "Percepción +3",
+  "sentidos": "Percepción pasiva 13",
+  "idiomas": "ninguno",
+  "vd": "0 (10 PX; BC +2)",
+  "rasgos": {
+   "Mimicry": "Imitación",
+   "Beak": "Pico"
+  }
+ },
+ "Reef Shark": {
+  "tipo": "Bestia Mediana, sin alineamiento",
+  "habilidades": "Percepción +2",
+  "sentidos": "visión ciega 9 m; Percepción pasiva 12",
+  "idiomas": "ninguno",
+  "vd": "1/2 (100 PX; BC +2)",
+  "rasgos": {
+   "Pack Tactics": "Atacar en manada",
+   "Water Breathing": "Respirar en el agua",
+   "Bite": "Mordisco"
+  }
+ },
+ "Rhinoceros": {
+  "tipo": "Bestia Grande, sin alineamiento",
+  "sentidos": "Percepción pasiva 11",
+  "idiomas": "ninguno",
+  "vd": "2 (450 PX; BC +2)",
+  "rasgos": {
+   "Gore": "Cornada"
+  }
+ },
+ "Riding Horse": {
+  "tipo": "Bestia Grande, sin alineamiento",
+  "sentidos": "Percepción pasiva 10",
+  "idiomas": "ninguno",
+  "vd": "1/4 (50 PX; BC +2)",
+  "rasgos": {
+   "Hooves": "Cascos"
+  }
+ },
+ "Saber-Toothed Tiger": {
+  "tipo": "Bestia Grande, sin alineamiento",
+  "habilidades": "Percepción +5, Sigilo +7",
+  "sentidos": "visión en la oscuridad 18 m; Percepción pasiva 15",
+  "idiomas": "ninguno",
+  "vd": "2 (450 PX; BC +2)",
+  "rasgos": {
+   "Running Leap": "Saltar con carrera",
+   "Multiattack": "Ataque múltiple",
+   "Rend": "Desgarro",
+   "Nimble Escape": "Huida veloz"
+  }
+ },
+ "Scorpion": {
+  "tipo": "Bestia Diminuta, sin alineamiento",
+  "sentidos": "visión ciega 3 m; Percepción pasiva 9",
+  "idiomas": "ninguno",
+  "vd": "0 (10 PX; BC +2)",
+  "rasgos": {
+   "Sting": "Aguijón"
+  }
+ },
+ "Seahorse": {
+  "tipo": "Bestia Diminuta, sin alineamiento",
+  "habilidades": "Percepción +2, Sigilo +5",
+  "sentidos": "Percepción pasiva 12",
+  "idiomas": "ninguno",
+  "vd": "0 (0 PX; BC +2)",
+  "rasgos": {
+   "Water Breathing": "Respirar en el agua",
+   "Bubble Dash": "Carrera burbujeante"
+  }
+ },
+ "Spider": {
+  "tipo": "Bestia Diminuta, sin alineamiento",
+  "habilidades": "Sigilo +4",
+  "sentidos": "visión en la oscuridad 9 m; Percepción pasiva 10",
+  "idiomas": "ninguno",
+  "vd": "0 (10 PX; BC +2)",
+  "rasgos": {
+   "Spider Climb": "Trepar cual arácnido",
+   "Web Walker": "Caminar por telarañas",
+   "Bite": "Mordisco"
+  }
+ },
+ "Swarm of Bats": {
+  "tipo": "Enjambre Grande de bestias Diminutas, sin alineamiento",
+  "resistencias": "contundente, cortante, perforante",
+  "inmunidades": "agarrado, apresado, asustado, aturdido, derribado, hechizado, paralizado, petrificado",
+  "sentidos": "visión ciega 18 m; Percepción pasiva 11",
+  "idiomas": "ninguno",
+  "vd": "1/4 (50 PX; BC +2)",
+  "rasgos": {
+   "Swarm": "Enjambre",
+   "Bites": "Mordiscos"
+  }
+ },
+ "Swarm of Insects": {
+  "tipo": "Enjambre Mediano de bestias Diminutas, sin alineamiento",
+  "resistencias": "contundente, cortante, perforante",
+  "inmunidades": "agarrado, apresado, asustado, aturdido, derribado, hechizado, paralizado, petrificado",
+  "sentidos": "visión ciega 9 m; Percepción pasiva 8",
+  "idiomas": "ninguno",
+  "vd": "1/2 (100 PX; BC +2)",
+  "rasgos": {
+   "Spider Climb": "Trepar cual arácnido",
+   "Swarm": "Enjambre",
+   "Bites": "Mordiscos"
+  }
+ },
+ "Swarm of Piranhas": {
+  "tipo": "Enjambre Mediano de bestias Diminutas, sin alineamiento",
+  "resistencias": "contundente, cortante, perforante",
+  "inmunidades": "agarrado, apresado, asustado, aturdido, derribado, hechizado, paralizado, petrificado",
+  "sentidos": "visión en la oscuridad 18 m; Percepción pasiva 8",
+  "idiomas": "ninguno",
+  "vd": "1 (200 PX; BC +2)",
+  "rasgos": {
+   "Swarm": "Enjambre",
+   "Water Breathing": "Respirar en el agua",
+   "Bites": "Mordiscos"
+  }
+ },
+ "Swarm of Rats": {
+  "tipo": "Enjambre Mediano de bestias Diminutas, sin alineamiento",
+  "resistencias": "contundente, cortante, perforante",
+  "inmunidades": "agarrado, apresado, asustado, aturdido, derribado, hechizado, paralizado, petrificado",
+  "sentidos": "visión en la oscuridad 9 m; Percepción pasiva 10",
+  "idiomas": "ninguno",
+  "vd": "1/4 (50 PX; BC +2)",
+  "rasgos": {
+   "Swarm": "Enjambre",
+   "Bites": "Mordiscos"
+  }
+ },
+ "Swarm of Ravens": {
+  "tipo": "Enjambre Mediano de bestias Diminutas, sin alineamiento",
+  "habilidades": "Percepción +5",
+  "resistencias": "contundente, cortante, perforante",
+  "inmunidades": "agarrado, apresado, asustado, aturdido, derribado, hechizado, paralizado, petrificado",
+  "sentidos": "Percepción pasiva 15",
+  "idiomas": "ninguno",
+  "vd": "1/4 (50 PX; BC +2)",
+  "rasgos": {
+   "Swarm": "Enjambre",
+   "Beaks": "Picos",
+   "Cacophony (Recharge 6)": "Cacofonía (recarga 6)"
+  }
+ },
+ "Swarm of Venomous Snakes": {
+  "tipo": "Enjambre Mediano de bestias Diminutas, sin alineamiento",
+  "resistencias": "contundente, cortante, perforante",
+  "inmunidades": "agarrado, apresado, asustado, aturdido, derribado, hechizado, paralizado, petrificado",
+  "sentidos": "visión ciega 3 m; Percepción pasiva 10",
+  "idiomas": "ninguno",
+  "vd": "2 (450 PX; BC +2)",
+  "rasgos": {
+   "Swarm": "Enjambre",
+   "Bites": "Mordiscos"
+  }
+ },
+ "Tiger": {
+  "tipo": "Bestia Grande, sin alineamiento",
+  "habilidades": "Percepción +3, Sigilo +7",
+  "sentidos": "visión en la oscuridad 18 m; Percepción pasiva 13",
+  "idiomas": "ninguno",
+  "vd": "1 (200 PX; BC +2)",
+  "rasgos": {
+   "Rend": "Desgarro",
+   "Nimble Escape": "Huida veloz"
+  }
+ },
+ "Triceratops": {
+  "tipo": "Bestia Enorme (dinosaurio), sin alineamiento",
+  "sentidos": "Percepción pasiva 10",
+  "idiomas": "ninguno",
+  "vd": "5 (1800 PX; BC +3)",
+  "rasgos": {
+   "Multiattack": "Ataque múltiple",
+   "Gore": "Cornada"
+  }
+ },
+ "Tyrannosaurus Rex": {
+  "tipo": "Bestia Enorme (dinosaurio), sin alineamiento",
+  "habilidades": "Percepción +4",
+  "sentidos": "Percepción pasiva 14",
+  "idiomas": "ninguno",
+  "vd": "8 (3900 PX; BC +3)",
+  "rasgos": {
+   "Multiattack": "Ataque múltiple",
+   "Bite": "Mordisco",
+   "Tail": "Cola"
+  }
+ },
+ "Venomous Snake": {
+  "tipo": "Bestia Diminuta, sin alineamiento",
+  "sentidos": "visión ciega 3 m; Percepción pasiva 10",
+  "idiomas": "ninguno",
+  "vd": "1/8 (25 PX; BC +2)",
+  "rasgos": {
+   "Bite": "Mordisco"
+  }
+ },
+ "Vulture": {
+  "tipo": "Bestia Mediana, sin alineamiento",
+  "habilidades": "Percepción +3",
+  "sentidos": "Percepción pasiva 13",
+  "idiomas": "ninguno",
+  "vd": "0 (10 PX; BC +2)",
+  "rasgos": {
+   "Pack Tactics": "Atacar en manada",
+   "Beak": "Pico"
+  }
+ },
+ "Warhorse": {
+  "tipo": "Bestia Grande, sin alineamiento",
+  "sentidos": "Percepción pasiva 11",
+  "idiomas": "ninguno",
+  "vd": "1/2 (100 PX; BC +2)",
+  "rasgos": {
+   "Hooves": "Cascos"
+  }
+ },
+ "Weasel": {
+  "tipo": "Bestia Diminuta, sin alineamiento",
+  "habilidades": "Acrobacias +5, Percepción +3, Sigilo +5",
+  "sentidos": "visión en la oscuridad 18 m; Percepción pasiva 13",
+  "idiomas": "ninguno",
+  "vd": "0 (10 PX; BC +2)",
+  "rasgos": {
+   "Bite": "Mordisco"
+  }
+ },
+ "Wolf": {
+  "tipo": "Bestia Mediana, sin alineamiento",
+  "habilidades": "Percepción +5, Sigilo +4",
+  "sentidos": "visión en la oscuridad 18 m; Percepción pasiva 15",
+  "idiomas": "ninguno",
+  "vd": "1/4 (50 PX; BC +2)",
+  "rasgos": {
+   "Pack Tactics": "Atacar en manada",
+   "Bite": "Mordisco"
+  }
+ }
+}

@@ -1,0 +1,16 @@
+KayKit asset packs used in web/modelos/*.glb and web/caras/kaykit/*.webp
+
+  - KayKit : Adventurers Character Pack (1.0)
+  - KayKit Character Pack : Skeletons (1.0)
+  - KayKit : Dungeon Remastered (1.0)
+  - KayKit : Halloween Bits (1.0)
+
+Created/distributed by Kay Lousberg (www.kaylousberg.com)
+
+License: Creative Commons Zero, CC0
+http://creativecommons.org/publicdomain/zero/1.0/
+
+"This content is free to use in personal, educational and commercial projects."
+
+The figures were posed and merged into one file, and the portraits were rendered from
+those same figures. Crediting Kay Lousberg is not mandatory, but it is done here.

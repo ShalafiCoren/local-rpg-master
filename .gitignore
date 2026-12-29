@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+
+# partidas guardadas, registros y cachés que genera el juego
+/partidas/
+*.log
+*.sqlite3
+*.sqlite3-journal
+
+# modelos de texto que pone cada uno
+/modelos/
+*.gguf

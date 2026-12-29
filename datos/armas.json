@@ -1,0 +1,511 @@
+[
+ {
+  "nombre": "Club",
+  "categoria": "simple_cuerpo",
+  "dano": "1d4",
+  "tipo_dano": "Bludgeoning",
+  "propiedades": [
+   "Light"
+  ],
+  "dominio": "Slow",
+  "peso_lb": 2,
+  "precio": 1,
+  "moneda": "sp"
+ },
+ {
+  "nombre": "Dagger",
+  "categoria": "simple_cuerpo",
+  "dano": "1d4",
+  "tipo_dano": "Piercing",
+  "propiedades": [
+   "Finesse",
+   "Light",
+   "Thrown (Range 20/60)"
+  ],
+  "dominio": "Nick",
+  "peso_lb": 1,
+  "precio": 2,
+  "moneda": "gp"
+ },
+ {
+  "nombre": "Greatclub",
+  "categoria": "simple_cuerpo",
+  "dano": "1d8",
+  "tipo_dano": "Bludgeoning",
+  "propiedades": [
+   "Two-Handed"
+  ],
+  "dominio": "Push",
+  "peso_lb": 10,
+  "precio": 2,
+  "moneda": "sp"
+ },
+ {
+  "nombre": "Handaxe",
+  "categoria": "simple_cuerpo",
+  "dano": "1d6",
+  "tipo_dano": "Slashing",
+  "propiedades": [
+   "Light",
+   "Thrown (Range 20/60)"
+  ],
+  "dominio": "Vex",
+  "peso_lb": 2,
+  "precio": 5,
+  "moneda": "gp"
+ },
+ {
+  "nombre": "Javelin",
+  "categoria": "simple_cuerpo",
+  "dano": "1d6",
+  "tipo_dano": "Piercing",
+  "propiedades": [
+   "Thrown (Range 30/120)"
+  ],
+  "dominio": "Slow",
+  "peso_lb": 2,
+  "precio": 5,
+  "moneda": "sp"
+ },
+ {
+  "nombre": "Light Hammer",
+  "categoria": "simple_cuerpo",
+  "dano": "1d4",
+  "tipo_dano": "Bludgeoning",
+  "propiedades": [
+   "Light",
+   "Thrown (Range 20/60)"
+  ],
+  "dominio": "Nick",
+  "peso_lb": 2,
+  "precio": 2,
+  "moneda": "gp"
+ },
+ {
+  "nombre": "Mace",
+  "categoria": "simple_cuerpo",
+  "dano": "1d6",
+  "tipo_dano": "Bludgeoning",
+  "propiedades": [],
+  "dominio": "Sap",
+  "peso_lb": 4,
+  "precio": 5,
+  "moneda": "gp"
+ },
+ {
+  "nombre": "Quarterstaff",
+  "categoria": "simple_cuerpo",
+  "dano": "1d6",
+  "tipo_dano": "Bludgeoning",
+  "propiedades": [
+   "Versatile (1d8)"
+  ],
+  "dominio": "Topple",
+  "peso_lb": 4,
+  "precio": 2,
+  "moneda": "sp"
+ },
+ {
+  "nombre": "Sickle",
+  "categoria": "simple_cuerpo",
+  "dano": "1d4",
+  "tipo_dano": "Slashing",
+  "propiedades": [
+   "Light"
+  ],
+  "dominio": "Nick",
+  "peso_lb": 2,
+  "precio": 1,
+  "moneda": "gp"
+ },
+ {
+  "nombre": "Spear",
+  "categoria": "simple_cuerpo",
+  "dano": "1d6",
+  "tipo_dano": "Piercing",
+  "propiedades": [
+   "Thrown (Range 20/60)",
+   "Versatile (1d8)"
+  ],
+  "dominio": "Sap",
+  "peso_lb": 3,
+  "precio": 1,
+  "moneda": "gp"
+ },
+ {
+  "nombre": "Dart",
+  "categoria": "simple_distancia",
+  "dano": "1d4",
+  "tipo_dano": "Piercing",
+  "propiedades": [
+   "Finesse",
+   "Thrown (Range 20/60)"
+  ],
+  "dominio": "Vex",
+  "peso_lb": 0.25,
+  "precio": 5,
+  "moneda": "cp"
+ },
+ {
+  "nombre": "Light Crossbow",
+  "categoria": "simple_distancia",
+  "dano": "1d8",
+  "tipo_dano": "Piercing",
+  "propiedades": [
+   "Ammunition (Range 80/320; Bolt)",
+   "Loading",
+   "Two-Handed"
+  ],
+  "dominio": "Slow",
+  "peso_lb": 5,
+  "precio": 25,
+  "moneda": "gp"
+ },
+ {
+  "nombre": "Shortbow",
+  "categoria": "simple_distancia",
+  "dano": "1d6",
+  "tipo_dano": "Piercing",
+  "propiedades": [
+   "Ammunition (Range 80/320; Arrow)",
+   "Two-Handed"
+  ],
+  "dominio": "Vex",
+  "peso_lb": 2,
+  "precio": 25,
+  "moneda": "gp"
+ },
+ {
+  "nombre": "Sling",
+  "categoria": "simple_distancia",
+  "dano": "1d4",
+  "tipo_dano": "Bludgeoning",
+  "propiedades": [
+   "Ammunition (Range 30/120; Bullet)"
+  ],
+  "dominio": "Slow",
+  "peso_lb": 0.0,
+  "precio": 1,
+  "moneda": "sp"
+ },
+ {
+  "nombre": "Battleaxe",
+  "categoria": "marcial_cuerpo",
+  "dano": "1d8",
+  "tipo_dano": "Slashing",
+  "propiedades": [
+   "Versatile (1d10)"
+  ],
+  "dominio": "Topple",
+  "peso_lb": 4,
+  "precio": 10,
+  "moneda": "gp"
+ },
+ {
+  "nombre": "Flail",
+  "categoria": "marcial_cuerpo",
+  "dano": "1d8",
+  "tipo_dano": "Bludgeoning",
+  "propiedades": [],
+  "dominio": "Sap",
+  "peso_lb": 2,
+  "precio": 10,
+  "moneda": "gp"
+ },
+ {
+  "nombre": "Glaive",
+  "categoria": "marcial_cuerpo",
+  "dano": "1d10",
+  "tipo_dano": "Slashing",
+  "propiedades": [
+   "Heavy",
+   "Reach",
+   "Two-Handed"
+  ],
+  "dominio": "Graze",
+  "peso_lb": 6,
+  "precio": 20,
+  "moneda": "gp"
+ },
+ {
+  "nombre": "Greataxe",
+  "categoria": "marcial_cuerpo",
+  "dano": "1d12",
+  "tipo_dano": "Slashing",
+  "propiedades": [
+   "Heavy",
+   "Two-Handed"
+  ],
+  "dominio": "Cleave",
+  "peso_lb": 7,
+  "precio": 30,
+  "moneda": "gp"
+ },
+ {
+  "nombre": "Greatsword",
+  "categoria": "marcial_cuerpo",
+  "dano": "2d6",
+  "tipo_dano": "Slashing",
+  "propiedades": [
+   "Heavy",
+   "Two-Handed"
+  ],
+  "dominio": "Graze",
+  "peso_lb": 6,
+  "precio": 50,
+  "moneda": "gp"
+ },
+ {
+  "nombre": "Halberd",
+  "categoria": "marcial_cuerpo",
+  "dano": "1d10",
+  "tipo_dano": "Slashing",
+  "propiedades": [
+   "Heavy",
+   "Reach",
+   "Two-Handed"
+  ],
+  "dominio": "Cleave",
+  "peso_lb": 6,
+  "precio": 20,
+  "moneda": "gp"
+ },
+ {
+  "nombre": "Lance",
+  "categoria": "marcial_cuerpo",
+  "dano": "1d10",
+  "tipo_dano": "Piercing",
+  "propiedades": [
+   "Heavy",
+   "Reach",
+   "Two-Handed (unless mounted)"
+  ],
+  "dominio": "Topple",
+  "peso_lb": 6,
+  "precio": 10,
+  "moneda": "gp"
+ },
+ {
+  "nombre": "Longsword",
+  "categoria": "marcial_cuerpo",
+  "dano": "1d8",
+  "tipo_dano": "Slashing",
+  "propiedades": [
+   "Versatile (1d10)"
+  ],
+  "dominio": "Sap",
+  "peso_lb": 3,
+  "precio": 15,
+  "moneda": "gp"
+ },
+ {
+  "nombre": "Maul",
+  "categoria": "marcial_cuerpo",
+  "dano": "2d6",
+  "tipo_dano": "Bludgeoning",
+  "propiedades": [
+   "Heavy",
+   "Two-Handed"
+  ],
+  "dominio": "Topple",
+  "peso_lb": 10,
+  "precio": 10,
+  "moneda": "gp"
+ },
+ {
+  "nombre": "Morningstar",
+  "categoria": "marcial_cuerpo",
+  "dano": "1d8",
+  "tipo_dano": "Piercing",
+  "propiedades": [],
+  "dominio": "Sap",
+  "peso_lb": 4,
+  "precio": 15,
+  "moneda": "gp"
+ },
+ {
+  "nombre": "Pike",
+  "categoria": "marcial_cuerpo",
+  "dano": "1d10",
+  "tipo_dano": "Piercing",
+  "propiedades": [
+   "Heavy",
+   "Reach",
+   "Two-Handed"
+  ],
+  "dominio": "Push",
+  "peso_lb": 18,
+  "precio": 5,
+  "moneda": "gp"
+ },
+ {
+  "nombre": "Rapier",
+  "categoria": "marcial_cuerpo",
+  "dano": "1d8",
+  "tipo_dano": "Piercing",
+  "propiedades": [
+   "Finesse"
+  ],
+  "dominio": "Vex",
+  "peso_lb": 2,
+  "precio": 25,
+  "moneda": "gp"
+ },
+ {
+  "nombre": "Scimitar",
+  "categoria": "marcial_cuerpo",
+  "dano": "1d6",
+  "tipo_dano": "Slashing",
+  "propiedades": [
+   "Finesse",
+   "Light"
+  ],
+  "dominio": "Nick",
+  "peso_lb": 3,
+  "precio": 25,
+  "moneda": "gp"
+ },
+ {
+  "nombre": "Shortsword",
+  "categoria": "marcial_cuerpo",
+  "dano": "1d6",
+  "tipo_dano": "Piercing",
+  "propiedades": [
+   "Finesse",
+   "Light"
+  ],
+  "dominio": "Vex",
+  "peso_lb": 2,
+  "precio": 10,
+  "moneda": "gp"
+ },
+ {
+  "nombre": "Trident",
+  "categoria": "marcial_cuerpo",
+  "dano": "1d8",
+  "tipo_dano": "Piercing",
+  "propiedades": [
+   "Thrown (Range 20/60)",
+   "Versatile (1d10)"
+  ],
+  "dominio": "Topple",
+  "peso_lb": 4,
+  "precio": 5,
+  "moneda": "gp"
+ },
+ {
+  "nombre": "Warhammer",
+  "categoria": "marcial_cuerpo",
+  "dano": "1d8",
+  "tipo_dano": "Bludgeoning",
+  "propiedades": [
+   "Versatile (1d10)"
+  ],
+  "dominio": "Push",
+  "peso_lb": 5,
+  "precio": 15,
+  "moneda": "gp"
+ },
+ {
+  "nombre": "War Pick",
+  "categoria": "marcial_cuerpo",
+  "dano": "1d8",
+  "tipo_dano": "Piercing",
+  "propiedades": [
+   "Versatile (1d10)"
+  ],
+  "dominio": "Sap",
+  "peso_lb": 2,
+  "precio": 5,
+  "moneda": "gp"
+ },
+ {
+  "nombre": "Whip",
+  "categoria": "marcial_cuerpo",
+  "dano": "1d4",
+  "tipo_dano": "Slashing",
+  "propiedades": [
+   "Finesse",
+   "Reach"
+  ],
+  "dominio": "Slow",
+  "peso_lb": 3,
+  "precio": 2,
+  "moneda": "gp"
+ },
+ {
+  "nombre": "GP Hand Crossbow",
+  "categoria": "marcial_distancia",
+  "dano": "1d6",
+  "tipo_dano": "Piercing",
+  "propiedades": [
+   "Ammunition (Range 30/120; Bolt)",
+   "Light",
+   "Loading"
+  ],
+  "dominio": "Vex",
+  "peso_lb": 3,
+  "precio": 75,
+  "moneda": "gp"
+ },
+ {
+  "nombre": "Heavy Crossbow",
+  "categoria": "marcial_distancia",
+  "dano": "1d10",
+  "tipo_dano": "Piercing",
+  "propiedades": [
+   "Ammunition (Range 100/400; Bolt)",
+   "Heavy",
+   "Loading",
+   "Two-Handed"
+  ],
+  "dominio": "Push",
+  "peso_lb": 18,
+  "precio": 50,
+  "moneda": "gp"
+ },
+ {
+  "nombre": "Longbow",
+  "categoria": "marcial_distancia",
+  "dano": "1d8",
+  "tipo_dano": "Piercing",
+  "propiedades": [
+   "Ammunition (Range 150/600; Arrow)",
+   "Heavy",
+   "Two-Handed"
+  ],
+  "dominio": "Slow",
+  "peso_lb": 2,
+  "precio": 50,
+  "moneda": "gp"
+ },
+ {
+  "nombre": "Musket",
+  "categoria": "marcial_distancia",
+  "dano": "1d12",
+  "tipo_dano": "Piercing",
+  "propiedades": [
+   "Ammunition (Range 40/120; Bullet)",
+   "Loading",
+   "Two-Handed"
+  ],
+  "dominio": "Slow",
+  "peso_lb": 10,
+  "precio": 500,
+  "moneda": "gp"
+ },
+ {
+  "nombre": "Pistol",
+  "categoria": "marcial_distancia",
+  "dano": "1d10",
+  "tipo_dano": "Piercing",
+  "propiedades": [
+   "Ammunition (Range 30/90; Bullet)",
+   "Loading"
+  ],
+  "dominio": "Vex",
+  "peso_lb": 3,
+  "precio": 250,
+  "moneda": "gp"
+ }
+]
