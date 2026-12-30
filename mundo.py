@@ -52,7 +52,7 @@ if AQUI not in sys.path:                    # con `python -P` no entra solo
     sys.path.insert(0, AQUI)
 from banco import Banco, corre                                        # noqa: E402
 
-PARTIDAS = os.path.join('C:', os.sep, 'xavier', 'work', 'rol')
+PARTIDAS = os.path.join(AQUI, 'partidas')
 
 AMBITOS = ('mundo', 'criatura', 'lugar')
 
